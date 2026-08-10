@@ -1,0 +1,104 @@
+{
+  "label": "Handicaps",
+  "entries": {
+    "mjGThioHcup0SLQ0": {
+      "name": "Totkrank",
+      "description": "<article class=\"hindrance\" data-id=\"mjGThioHcup0SLQ0\" data-severity=\"either\" data-split-here=\"Ailment\">\n  \n  <p>\n    Pech, Abstammung, der Kontakt mit einer fremden Spezies, die Auswirkung einer Hightech-Biowaffe oder das Betreten fremder neuer Welten können gelegentlich zu entsetzlichen und lebensbedrohlichen Krankheiten führen.\n  </p>\n  <p>\n    Was auch immer die Ursache sein mag, dein Reisender leidet an einer chronischen und bisher unheilbaren Krankheit irgendeiner Art. Bei einem leichten Handicap erleidest du einen Abzug von -1 auf Proben zum Widerstand gegen Erschöpfung aus jedweder Quelle. Bei einem schweren Handicap beträgt der Abzug -2.\n  </p>\n  <p>\n    Ein Kritischer Fehlschlag bei einer diesbezüglichen Konstitutionsprobe bedeutet, dass es immer schlimmer wird. Wenn dein Entdecker die leichte Version hat, wird sein Handicap schwer. Wenn er bereits die schwere Version hat, erhält er sofort einen Punkt Entschlossenheit, wird aber irgendwann in dieser Sitzung sterben. Lege gemeinsam mit der Spielleiterin fest, wie die Reise enden soll: als mutiges Opfer oder umgeben von Freunden mit Blick auf die Herrlichkeit eines fremden und schönen Planeten.\n  </p>\n  <p>\n    Wenn dein Charakter schließlich stirbt, erhalten die anderen Charaktere einen Punkt Entschlossenheit und schöpfen Stärke aus dem mutigen Tod ihres treuen Gefährten.\n  </p>\n  <p>\n    Ein Charakter kann das leichte Handicap durch einen Aufstieg entfernen (oder ein schweres Handicap zu einem leichten abschwächen). Arbeite mit der SL zusammen, um einen erzählerischen Grund für die Besserung zu finden: eine Wunderheilung, außerirdisches Wissen oder ein strenges Programm aus Diät, Bewegung und Behandlung könnten zu einer wundersamen Erholung führen.\n  </p>\n</article>",
+      "effects": {
+        "Ailment Resist Fatigue (Minor)": {
+          "name": "Totkrank Widerstand gegen Erschöpfung (leicht)"
+        },
+        "Ailment Resist Fatigue (Major)": {
+          "name": "Totkrank Widerstand gegen Erschöpfung (schwer)"
+        }
+      }
+    },
+    "hGb5OJslBvU7Ke6z": {
+      "name": "Amourös",
+      "description": "<article class=\"hindrance\" data-id=\"hGb5OJslBvU7Ke6z\" data-severity=\"minor\" data-split-here=\"Amorous\">\n      \n  <p>\n    Der Charakter verliebt sich leicht in ein hübsches Gesicht. Vielleicht ist es Wollust oder Lüsternheit, vielleicht hat er aber auch einfach nur einen scharfen Blick für natürliche Schönheit.\n  </p>\n  <p>\n    Amouröse Charaktere erleiden einen zusätzlichen Abzug von -2 auf Herausfordern von Charakteren mit dem Talent Attraktiv oder Sehr Attraktiv.\n  </p>\n</article>"
+    },
+    "QWYxzVFPCxhcDOLc": {
+      "name": "Atmosphärische Abhängigkeit",
+      "description": "<section class=\"description\">\n  \n    <p>\n    Der Charakter ist von einer seltenen oder einzigartigen Atmosphäre abhängig. Jede andere Atmosphäre setzt zum Überleben ein Kreislaufatemgerät oder einen Raumanzug voraus. Ein leichtes Handicap zwingt einen Helden ohne diese Ausrüstung jede Stunde eine Konstitutionsprobe zu bestehen oder eine Stufe Erschöpfung zu erleiden, die zum Tod führen kann. Als schweres Handicap wird die Probe jede Minute durchgeführt.\n  </p>\n    <p>\n    In der richtigen Atmosphäre verbessert sich die Erschöpfung alle 10 Minuten um eine Stufe.\n  </p>\n  </section>"
+    },
+    "Ny1LdTuVoMjaVmVz": {
+      "name": "Kugelfang",
+      "description": "<article class=\"hindrance\" data-id=\"Ny1LdTuVoMjaVmVz\" data-severity=\"minor\" data-split-here=\"Bullet Magnet\">\n            \n  <p>\n    Es gibt Leute, die sind immer zur falschen Zeit am falschen Ort. Dieser glücklose Reisende wird bei einem Treffer auf @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor03rules0.JournalEntryPage.03innocentbyst00]{Unbeteiligte} bei einer 1-2 für einschüssige Waffen und einer 1-3 für Schrotflinten oder vollautomatisches Feuer getroffen.\n  </p>\n</article>"
+    },
+    "OpFWwWkOqqgCkM0o": {
+      "name": "Kybernetische Abstoßung",
+      "description": "<article class=\"hindrance\" data-id=\"OpFWwWkOqqgCkM0o\" data-severity=\"minor\" data-split-here=\"Cyber Resistant\"> \n\n          \n  <p>\n    Cyberware verträgt sich nicht gut mit dem Körper dieses Charakters. Sein Stresslimit für Cyberware sinkt um 2.\n  </p>\n</article>"
+    },
+    "WqcTGLGhCNHGr3sn": {
+      "name": "Kybernetische Empfindlichkeit",
+      "description": "<article class=\"hindrance\" data-id=\"WqcTGLGhCNHGr3sn\" data-severity=\"minor\" data-split-here=\"Cyber Sensitive\">\n            \n  <p>\n    Der Körper des Helden ist empfindlich, reagiert seltsam oder ist resistent gegen kybernetische Implantate. Chirurgen ziehen -2 von ihren Proben ab, wenn sie versuchen, Cyberware zu installieren.\n  </p>\n</article>"
+    },
+    "jLN65TDwwwFtUwbK": {
+      "name": "Kybernetische Nebenwirkungen",
+      "description": "<article class=\"hindrance\" data-id=\"jLN65TDwwwFtUwbK\" data-severity=\"major\" data-split-here=\"Cyber Side Effect (Major)The character gains up to\">\n            \n  <p>\n    Der Charakter erhält Cyberware-Implantate im Wert von bis zu ₡10.000, aber bei der Installation ist etwas schief gelaufen: er muss ein permanentes Ergebnis auf der Tabelle\n    <strong>@UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom04cyberw.JournalEntryPage.04cyberwaresid00]{Cyberware-Nebenwirkungen}</strong>\n    ermitteln (wiederhole Ergebnisse für Innere Blutungen).\n  </p>\n</article>"
+    },
+    "POjALRPO6WShFnpH": {
+      "name": "Schutzbefohlener",
+      "description": "<article class=\"hindrance\" data-id=\"POjALRPO6WShFnpH\" data-severity=\"either\" data-split-here=\"Dependent\">\n        \n  <p>\n    Dein Charakter hat eine Person, der er sich vollkommen verschrieben hat. Er wird alles tun, um sie zu beschützen. Dies kann eine Ehefrau oder ein Ehemann sein, ein Kind, ein Kollege oder sogar ein Haustier.\n  </p>\n  <p>\n    Diese Person ist ein Widerstandsfähiger Statist, der ständig in Schwierigkeiten gerät, Team-Geheimnisse ausplaudert oder dem Helden auf andere Arten viel Ärger einbrockt. Natürlich könnte der oder die Schutzbefohlene dem Helden manchmal aber auch das Leben retten.\n  </p>\n  <p>\n    Wenn die Person jemals stirbt, erhält dein Held einen Punkt Entschlossenheit, und einen weiteren, wenn er für Gerechtigkeit sorgt … oder sich rächt! Danach solltest du zusammen mit der SL einen neuen Schutzbefohlenen erschaffen oder das Handicap mit Aufstiegen auslösen. Der Schützling erscheint bei einem schweren Handicap relativ häufig in der Kampagne und nur ab und zu bei einem leichten.\n  </p>\n</article>"
+    },
+    "bBIEINQth6582HFV": {
+      "name": "Ehemalige Drohne",
+      "description": "<article class=\"hindrance\" data-id=\"bBIEINQth6582HFV\" data-severity=\"major\" data-split-here=\"Ex-Drone\">\n                  \n  <p>\n    Zu irgendeinem Zeitpunkt wurde der Charakter in den Schwarm einer anderen Spezies aufgenommen. Die Einschleusung kann biologisch oder technologisch erfolgt sein, aber die Erfahrung hat die ehemalige Drohne sowohl körperlich als auch geistig gezeichnet.\n  </p>\n  <p>\n    Der Verlust des kollektiven Verstandes setzt den Helden unter ständigen mentalen Stress, wann immer er sich allein oder isoliert fühlt. Er zieht -2 von Willenskraftproben ab, wenn er keinen Verbündeten im Umkreis von 5\" (10 Meter) hat.\n  </p>\n</article>",
+      "effects": {
+        "Ex-Drone (Mental Stress)": {
+          "name": "Ehemalige Drohne (Mentaler Stress)"
+        }
+      }
+    },
+    "3NO2Uu3W7w5i8vDi": {
+      "name": "FTL-Übelkeit",
+      "description": "<article class=\"hindrance\" data-id=\"3NO2Uu3W7w5i8vDi\" data-severity=\"either\" data-split-here=\"FTL Sickness\">\n        \n  <p>\n    Der Reisende reagiert ziemlich negativ auf die bizarren Verformungseffekte des Hyperraums. Nach jeder überlichtschnellen Reise leidet er unter einer Stufe Erschöpfung, die erst nach 24 Stunden abklingt. FTL-Übelkeit kann Charaktere Ausschalten, aber nicht den Tod verursachen.\n  </p>\n  <p>\n    Als schweres Handicap muss der Held eine Konstitutionsprobe bestehen (nachdem er Erschöpfung erlitten hat) oder wird Entkräftet. Ein Kritischer Fehlschlag führt zu einem Herzanfall (siehe die <strong>@UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor04theadv.JournalEntryPage.04fear0000000000#furchttabelle]{Furchttabelle}</strong>).\n  </p>\n  <p>\n    <strong>Anmerkung:</strong> Dieses Handicap kann nur in Kampagnen gewählt werden, in denen FTL-Reisen üblich sind.\n  </p>\n</article>"
+    },
+    "5RCieHk6Hk233sBS": {
+      "name": "Low Tech/High Tech",
+      "description": "<article class=\"hindrance\" data-id=\"5RCieHk6Hk233sBS\" data-severity=\"either\" data-split-here=\"Low Tech-High Tech\">\n        \n  <p>\n    Der Charakter stammt aus einer Kultur, deren Technologie dem galaktischen Durchschnitt ein paar Generationen voraus oder hinterher ist. Das macht den Umgang mit Computern und anderen Geräten auf einer anderen Stufe als der gewohnten schwierig, sodass er einen Abzug von -2 auf Elektronik- und Hackenproben erleidet (-4 bei einem schweren Handicap).\n  </p>\n  <p>\n    Das ist etwas anderes als Zwei linke Hände. Der Charakter ist nicht technikfeindlich, er ist nur an andere Paradigmen oder Betriebssysteme gewöhnt. Die Abzüge werden ignoriert, wenn er Geräte aus seiner eigenen Welt oder Tech-Stufe benutzt.\n  </p>\n</article>",
+      "effects": {
+        "Low Tech/High Tech (Minor)": {
+          "name": "Low Tech/High Tech (leicht)"
+        },
+        "Low Tech/High Tech (Major)": {
+          "name": "Low Tech/High Tech (schwer)"
+        }
+      }
+    },
+    "zJdopelHOjwBtfp0": {
+      "name": "Niedergravitations-/​Schwerelosigkeitsweltler",
+      "description": "<article class=\"hindrance\" data-id=\"zJdopelHOjwBtfp0\" data-severity=\"major\" data-split-here=\"Low-Zero-G Worlder\">\n                  \n  <p>\n    Der Charakter stammt von einer Welt mit leichter Schwerkraft, wodurch seine Muskeln im Vergleich zu den meisten anderen Spezies schwach sind. Er zieht -1 von Stärkeproben und Nahkampf-Schadenswürfen ab. Dieser Abzug ist kumulativ mit dem @UUID[Compendium.swade-core-rules.swade-racial-abilities.Item.APELsFXsFJvZsIwc]{Attributsabzug} der Abstammung, wenn der Charakter beides hat.\n  </p>\n</article>",
+      "effects": {
+        "Low/Zero-G Worlder (Weak)": {
+          "name": "Niedergravitations-/Schwerelosigkeitsweltler (schwach)"
+        }
+      }
+    },
+    "3Z9Rgu7cOf8imcrJ": {
+      "name": "Programmiert",
+      "description": "<p>Das Wesen muss eine Reihe von Befehlen befolgen, die ihm von seinem Schöpfer zugewiesen wurden. Der programmierte Charakter kann ein Roboter oder ein synthetisches Wesen sein, oder es kann sich um ein organisches oder energetisches Wesen handeln, das durch Technologie oder Gedankenkontrolle gelenkt wird.</p><p>Unabhängig von ihrer Herkunft ist Programmiert nicht vergleichbar mit Angetrieben oder einem Schwur; die Anweisungen können nicht verweigert werden, es sei denn, der Charakter steht vor einer widersprüchlichen Wahl. In diesem Fall wählt er den Weg, der denjenigen, denen er dient, am wenigsten schadet.</p><p>Die Anweisungen können einfach sein, wie z.B. „diene der Besatzung des Raumschiffs, folge dabei der Kommandokette und Asimovs Drei Gesetzen der Robotik“, oder komplexer, wie z.B. „patrouilliere in der Stadt und verhafte jeden, der eine Straftat begeht“.</p>"
+    },
+    "LmZrQJp9PUc8sbNo": {
+      "name": "Rebellisch",
+      "description": "<article class=\"hindrance\" data-id=\"LmZrQJp9PUc8sbNo\" data-severity=\"minor\" data-split-here=\"Rebellious\">\n            \n  <p>\n    Dein Reisender kann nicht gut mit Autoritätspersonen umgehen. Vielleicht hat er während des Krieges gelernt, für sich selbst zu sorgen, oder er kam einfach nicht mit herrischen Leuten zurecht. Wie auch immer, er reißt das Maul auf, missachtet direkte Befehle oder sitzt einfach nur da, aber unabhängig davon, wie sich seine Respektlosigkeit äußert, sie ist für jeden Beobachter offensichtlich. Es überrascht nicht, dass sich der Charakter dadurch bei denjenigen unbeliebt macht, die meinen, sie hätten das Sagen.\n  </p>\n  <p>\n    Zusätzlich zu den offensichtlichen Nachteilen zieht dein Held -2 von Überredenproben ab, wenn er versucht, eine Autoritätsperson zu beeinflussen.\n  </p>\n</article>",
+      "effects": {
+        "Rebellious": {
+          "name": "Rebellisch"
+        }
+      }
+    },
+    "E3qI3nZ2mjKF79WV": {
+      "name": "Aufopferungsvoll",
+      "description": "<article class=\"hindrance\" data-id=\"E3qI3nZ2mjKF79WV\" data-severity=\"either\" data-split-here=\"Selfless\">\n        \n  <p>\n    Du denkst zuerst an andere als an dich selbst. Du schläfst auf dem Boden, um jemand anderen das Bett zu überlassen. Du tust so, als wärst du satt, um deinen Freunden den letzten Bissen Fleisch zu geben. Du stehst vor deinen Freunden, wenn die Plasmagranate explodiert. Du kaufst das Buch, das alle anderen in deiner Rollenspielrunde lesen ... ein wahrer Held!\n  </p>\n  <p>\n    Das Ausmaß und die Häufigkeit deiner Aufopferung bestimmen, ob es sich um ein schweres Handicap handelt.\n  </p>\n</article>"
+    },
+    "fiZETLXa2yikwylf": {
+      "name": "Pechvogel",
+      "description": "<article class=\"hindrance\" data-id=\"fiZETLXa2yikwylf\" data-severity=\"either\" data-split-here=\"Trouble Magnet\">\n        \n  <p>\n    Bei diesem Helden läuft nichts reibungslos. Würfelt ein Charakter mit diesem leichten Handicap einen Kritischen Fehlschlag, fallen die Konsequenzen auf eine von der SL festgelegte Art und Weise schlimmer aus. So blamiert sich ein Pilot etwa nicht nur beim Andocken des Schiffes am Raumhafen, er zerkratzt dabei auch die kostbare Jacht des örtlichen Syndikatsbosses. Bei einem Kritischen Fehlschlag mit einer Hartlichtwaffe trifft er sich selbst mit einer Steigerung, etc.\n  </p>\n  <p>\n    Ein schweres Handicap hat eine andere Wirkung. Jedes Mal, wenn die SL einen „zufälligen Charakter“ auswählen muss, der von etwas getroffen, angegriffen oder anderweitig negativ beeinflusst wird, ist es dieser arme Reisende.\n  </p>\n</article>"
+    },
+    "eePucecjt5FSblwO": {
+      "name": "Null-G-Übelkeit",
+      "description": "<article class=\"hindrance\" data-id=\"eePucecjt5FSblwO\" data-severity=\"minor\" data-split-here=\"Zero-G Sickness\">\n            \n  <p>\n    Das Fehlen der Schwerkraft lässt diesen Reisenden ins Schleudern geraten. Ihm wird schwindelig und er übergibt sich gelegentlich, was automatisch eine Stufe Erschöpfung hervorruft, wenn er sich in der Schwerelosigkeit befindet und nicht in irgendeiner Weise zurückgehalten wird. Die Erschöpfung durch Schwerelosigkeit kann Charaktere Ausschalten, aber nicht zum Tod führen und erholt sich nach einer Stunde in jeder anderen Art von Schwerkraft.\n  </p>\n  <p>\n    <strong>Anmerkungen:</strong>\n    Dieses Handicap kann nur in Kampagnen gewählt werden, in denen die Helden eine beträchtliche Zeit in Schwerelosigkeit verbringen.\n  </p>\n</article>"
+    }
+  }
+}

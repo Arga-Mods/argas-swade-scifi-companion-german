@@ -1,0 +1,121 @@
+/* Begrüßungsfenster im SciFi-Look. Das Hintergrundbild wird aus dem
+   Originalmodul verlinkt und bewusst nicht mitgeliefert. */
+
+.application.dialog.arga-scifi-welcome {
+  --arga-sfc-accent: #72a7b7;
+  --arga-sfc-text: #e9f1f8;
+  --arga-sfc-dark: #2d3642;
+  border: 1px solid var(--arga-sfc-accent);
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+}
+
+/* Zentrierung ohne Messung: Foundry misst die Höhe beim Öffnen, bevor Inhalt
+   und Bild geladen sind, und setzt das Fenster dadurch zu tief. `!important`,
+   weil Foundry `left`/`top` direkt am Element setzt; register.js entfernt die
+   Klasse, sobald am Fenstertitel gezogen wird. */
+.application.dialog.arga-scifi-welcome.arga-sfc-zentriert {
+  left: 50% !important;
+  top: 50% !important;
+  transform: translate(-50%, -50%);
+}
+
+.application.dialog.arga-scifi-welcome .window-header {
+  background: linear-gradient(180deg, #3b4a58 0%, #1c232b 100%);
+  border-bottom: 1px solid var(--arga-sfc-accent);
+}
+
+.application.dialog.arga-scifi-welcome .window-title {
+  color: var(--arga-sfc-text);
+  letter-spacing: 0.05em;
+}
+
+/* Hintergrundbild des Fensters. */
+.application.dialog.arga-scifi-welcome .window-content {
+  position: relative;
+  padding: 1.2rem 1.2rem 1.2rem;
+  background: #1d3a48 url("../../swade-scifi-companion/assets/layout/sfc_background.webp") center / cover no-repeat;
+  color: var(--arga-sfc-text);
+}
+
+/* Dunkle Halbtransparenz unter dem Text – das Hintergrundbild ist fleckig,
+   ohne sie liest sich heller Text darauf unruhig. */
+.application.dialog.arga-scifi-welcome .arga-sfc-panel {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid rgba(114, 167, 183, 0.55);
+  border-radius: 6px;
+  background: rgba(25, 27, 32, 0.62);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
+}
+
+.application.dialog.arga-scifi-welcome .arga-sfc-panel img {
+  display: block;
+  margin: 0 auto;
+  border: none;
+}
+
+.application.dialog.arga-scifi-welcome .arga-sfc-title {
+  text-align: center;
+  font-size: 1.35em;
+  font-weight: bold;
+  color: #b5d0e6;
+}
+
+.application.dialog.arga-scifi-welcome .arga-sfc-center {
+  text-align: center;
+}
+
+.application.dialog.arga-scifi-welcome .arga-sfc-original {
+  text-align: center;
+  font-weight: bold;
+}
+
+.application.dialog.arga-scifi-welcome hr {
+  width: 100%;
+  margin: 0;
+  border: none;
+  border-top: 1px solid rgba(114, 167, 183, 0.5);
+}
+
+.application.dialog.arga-scifi-welcome .arga-sfc-dismiss {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+/* Knopfleiste: liegt bei DialogV2 mit im Fensterinhalt, also ebenfalls über
+   dem Bild. `pre-line` lässt das "\n" in der Beschriftung zum Zeilenumbruch
+   werden, sodass die beiden langen Knöpfe zweizeilig stehen. */
+.application.dialog.arga-scifi-welcome .form-footer {
+  position: relative;
+  z-index: 2;
+  margin-top: 0.8rem;
+}
+
+.application.dialog.arga-scifi-welcome .form-footer button {
+  white-space: pre-line;
+  line-height: 1.25;
+  font-size: 0.95em;
+  padding: 0.35rem 0.5rem;
+  background: rgba(45, 54, 66, 0.85);
+  border: 1px solid var(--arga-sfc-accent);
+  color: var(--arga-sfc-text);
+}
+
+/* „Schließen" braucht nur seine eigene Breite – der Platz gehört den beiden
+   langen Beschriftungen, die sonst dreizeilig umbrechen. */
+.application.dialog.arga-scifi-welcome .form-footer button[data-action="close"]:not(:only-child) {
+  flex: 0 0 auto;
+  padding-inline: 1.4rem;
+}
+
+.application.dialog.arga-scifi-welcome .form-footer button:hover {
+  background: rgba(114, 167, 183, 0.35);
+  box-shadow: 0 0 8px rgba(114, 167, 183, 0.6);
+}

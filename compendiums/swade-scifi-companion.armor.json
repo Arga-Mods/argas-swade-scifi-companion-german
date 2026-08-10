@@ -1,0 +1,183 @@
+{
+  "label": "Rüstungen",
+  "mapping": {
+    "description": "system.description",
+    "notes": "system.notes",
+    "category": {
+      "path": "system.category",
+      "converter": "categoryTranslation"
+    },
+    "grants": {
+      "path": "system.grants",
+      "converter": "scifiGrantsTranslation"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "jWMRH2R2e0eb3003": {
+      "name": "Sturmangriffsrüstung (Klasse II)",
+      "description": "<p><span>Mods:</span> Integrierte Ausrüstung (Granatwerfer), 3× Panzerung, Sprungrucksack, Traumaset.</p><p><span>Waffen:</span></p><ul><li>Granatwerfer (Pivotlafette): Reichweite 24/48/96, Granatenschaden.</li></ul>",
+      "effects": {
+        "Assault Suit (Worn)": {
+          "name": "Sturmangriffsrüstung (getragen)"
+        },
+        "PA Powered": {
+          "name": "Servorüstung aktiv"
+        }
+      }
+    },
+    "HXMOMBZMoKnl6000": {
+      "name": "Körperpanzerung",
+      "description": "<p><em><strong>Anmerkungen</strong></em>: Deckt Torso, Arme und Beine ab. Leichte, gepanzerte Kleidung aus komplexen Polymeren.</p>"
+    },
+    "jWMRH2R2e0eb3000": {
+      "name": "Frachtlader (Klasse I)",
+      "description": "<p>Mods: Integrierte Ausrüstung (Materieschneider), Klauen, Offene Kanzel, 3× Stärke, Verringerte Bewegungsweite.</p><p><span>Waffen:</span></p><ul><li>@UUID[Compendium.swade-scifi-companion.gear.Item.jK1LwLDpiLwb0020]{Materieschneider (Nahkampf)}</li></ul>",
+      "notes": "Gewicht: 100 kg",
+      "effects": {
+        "Cargo Loader (Worn)": {
+          "name": "Frachtlader (getragen)"
+        },
+        "PA Powered": {
+          "name": "Servorüstung aktiv"
+        }
+      }
+    },
+    "jWMRH2R2e0eb3004": {
+      "name": "Kommandorüstung (Klasse II)",
+      "description": "<p><span>Mods:</span> Kommandostation, 2× Panzerung, Scanner, Sprungrucksack, Stabilisator, Traumaset, Zerbrechlich.</p><p><span>Waffen:</span></p><ul><li>Mittleres Maschinengewehr (Pivotlafette): Reichweite 30/60/120, Schaden 2W8+1, FR 3, PB 2, keine Schwere Waffe, Punktverteidigung, Reaktionsfeuer.</li></ul>",
+      "effects": {
+        "Command Suit (Worn)": {
+          "name": "Kommandorüstung (getragen)"
+        },
+        "PA Powered": {
+          "name": "Servorüstung aktiv"
+        }
+      }
+    },
+    "HXMOMBZMoKnl6001": {
+      "name": "Eindämmungsanzug",
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Eindämmungsanzüge ermöglichen es Energiewesen, Waffen und Ausrüstung normal zu benutzen. Der Anzug ist nicht luftdicht und kleinere Verletzungen verursachen keine kurzfristigen Probleme, aber jedes Mal, wenn der Träger Wunden erleidet, wirf 1W6 und addiere die Anzahl der Wunden, die durch diesen Angriff verursacht wurden. Wenn das Ergebnis 7 oder höher ist, funktioniert der Anzug nicht mehr.</p>"
+    },
+    "jWMRH2R2e0eb3001": {
+      "name": "Tiefseetaucheranzug (Klasse II)",
+      "description": "<p><span>Mods:</span> 2× Druckdüsen, 2× Integrierte Ausrüstung (Gyrojet-Gewehr, Vibro-Schwert), Klauen, 2× Robustheit.</p><p><span>Waffen:</span></p><ul><li>Vibro-Schwert (Nahkampf): Stä+W8+W6, PB 2.</li><li>Gyrojet-Gewehr (Pivotlafette): Explosivgeschosse, Reichweite 24/48/96, Schaden 3W6 (I), SW.</li></ul></td></tr></tbody></table>",
+      "effects": {
+        "Deep Sea Exploration Suit (Worn)": {
+          "name": "Tiefseetaucheranzug (getragen)"
+        },
+        "PA Powered": {
+          "name": "Servorüstung aktiv"
+        }
+      }
+    },
+    "jWMRH2R2e0eb3005": {
+      "name": "Feuerunterstützungsrüstung (Klasse II)",
+      "description": "<p><span>Mods:</span> Flugkörperabwehr / Elektronische Gegenmaßnahmen, 3× Panzerung, Scanner, Stabilisator, Traumaset.</p><p><span>Waffen:</span></p><ul><li>Mittleres Maschinengewehr (Pivotlafette): Reichweite 30/60/120, Schaden 2W8+1, FR 3, PB 2, keine Schwere Waffe, Punktverteidigung, Reaktionsfeuer.</li><li>Zweifach gekoppelte leichte Autokanone (Festmontiert Front): Reichweite 50/100/200, Schaden 3W8 (I), PB 4, FR 4, SW, Punktverteidigung, Reaktionsfeuer.</li></ul>",
+      "effects": {
+        "Fire Support Suit (Worn)": {
+          "name": "Feuerunterstützungsrüstung (getragen)"
+        },
+        "PA Powered": {
+          "name": "Servorüstung aktiv"
+        }
+      }
+    },
+    "jWMRH2R2e0eb3006": {
+      "name": "Flugrüstung (Klasse I)",
+      "description": "<p><span>Mods:</span> 2× Fliegen (96 km/h), Flugkörperabwehr / Elektronische Gegenmaßnahmen, Panzerung, Scanner, Zerbrechlich.</p>",
+      "effects": {
+        "Flight Suit (Worn)": {
+          "name": "Flugrüstung (getragen)"
+        },
+        "PA Powered": {
+          "name": "Servorüstung aktiv"
+        }
+      }
+    },
+    "HXMOMBZMoKnl6006": {
+      "name": "Kraftfeld, Persönlich",
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Wird normalerweise von einem Gürtel oder einer Uhr projiziert und ist so gebaut, dass es ein Wesen der Größe 2 oder weniger umgibt. Kraftfelder sind kumulativ zu getragener Rüstung und können als begrenzte freie Aktion aktiviert oder deaktiviert werden. Erleidet der Benutzer drei oder mehr Wunden durch einen Treffer, ist die Batterie verbraucht und muss aufgeladen werden.</p>"
+    },
+    "HXMOMBZMoKnl6002": {
+      "name": "Infanterie-Kampfanzugshelm",
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Deckt Kopf und Gesicht ab.</p>"
+    },
+    "HXMOMBZMoKnl6003": {
+      "name": "Infanterie-Kampfanzug",
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Deckt Torso, Arme und Beine vollständig ab.</p>"
+    },
+    "jWMRH2R2e0eb3007": {
+      "name": "Marathonrüstung (Klasse I)",
+      "description": "<p>Mods:</span> 3× Erhöhte Bewegungsweite, Panzerung, Zerbrechlich.</p></p>",
+      "effects": {
+        "Longstrider Suit (Worn)": {
+          "name": "Marathonrüstung (getragen)"
+        },
+        "PA Powered": {
+          "name": "Servorüstung aktiv"
+        }
+      }
+    },
+    "jWMRH2R2e0eb3002": {
+      "name": "Rettungsanzug (Klasse I)",
+      "description": "<p><span>Mods:</span> Integrierte Ausrüstung (Materieschneider), Klauen, Scanner, Traumaset, Zerbrechlich.</p><p><span>Waffen:</span></p><ul><li>@UUID[Compendium.swade-scifi-companion.gear.Item.jK1LwLDpiLwb0020]{Materieschneider (Nahkampf)}</li></ul>",
+      "effects": {
+        "Rescue Suit (Worn)": {
+          "name": "Rettungsanzug (getragen)"
+        },
+        "PA Powered": {
+          "name": "Servorüstung aktiv"
+        }
+      }
+    },
+    "jWMRH2R2e0eb3008": {
+      "name": "Kundschafterrüstung (Klasse I)",
+      "description": "<p><span>Mods:</span> Erhöhte Bewegungsweite, Panzerung, 2× Scanner, Tarnsystem, Zerbrechlich.</p>",
+      "effects": {
+        "Scout Suit (Worn)": {
+          "name": "Kundschafterrüstung (getragen)"
+        },
+        "PA Powered": {
+          "name": "Servorüstung aktiv"
+        }
+      }
+    },
+    "NbbLARxw43AaF5uF": {
+      "name": "Schilddrohne",
+      "description": "<p><strong>Anmerkungen:</strong> Wird als begrenzte freie Aktion aktiviert, woraufhin sie schwebt und den Träger schützt, als ob er einen eigenen Schild tragen würde. Es können mehrere Drohnen eingesetzt werden, doch die Effekte sind nicht kumulativ. Mehr als eine Schilddrohne zu nutzen, schützt aber vor allen Angriffen auf einer einzigen Aktionskarte und nicht nur vor der Hälfte.</p>"
+    },
+    "HXMOMBZMoKnl6004": {
+      "name": "Smart Sleeve",
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Deckt Torso, Arme und Beine ab. Gewährt eine Freie Wiederholung der Konstitutionsprobe gegen Verbluten. Kann unter anderen Panzerungen getragen werden; siehe Regeln für @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor02gear00.JournalEntryPage.02armornotes0000]{mehrere übereinander getragene Rüstungen}.</p>"
+    },
+    "HXMOMBZMoKnl6007": {
+      "name": "Raumanzug",
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Versiegelung, Ganzkörper. Schützt vor dem Vakuum des Weltraums und liefert 12 Stunden Luft.</p>"
+    },
+    "HXMOMBZMoKnl6008": {
+      "name": "Raumanzug, Gepanzerter",
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Versiegelung, Ganzkörper. Schützt vor dem Vakuum des Weltraums und liefert 24 Stunden Luft. Wenn der Träger eine Wunde erleidet, ohne dass diese Weggesteckt wird, verliert der Anzug ohne einen Klebeflicken seine Versiegelung (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02commongear0000]{Alltägliche Ausrüstung}).</p>"
+    },
+    "HXMOMBZMoKnl6009": {
+      "name": "Raumanzug, Kampf-",
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Versiegelung, Ganzkörper. Schützt vor dem Vakuum des Weltraums und liefert 48 Stunden Luft. Es schließt Risse von Wunden selbst, ohne seine Versiegelung zu verlieren.</p>"
+    },
+    "HXMOMBZMoKnl6005": {
+      "name": "Synthetikgewebe-Anzug",
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Deckt Torso, Arme und Beine ab. Schutzkleidung aus synthetischen Materialien.</p>"
+    },
+    "jWMRH2R2e0eb3009": {
+      "name": "Raumrüstung (Klasse II)",
+      "description": "<p><span>Mods:</span> Fliegen, Integrierte Ausrüstung (Granatwerfer), Magnetpads, 2× Panzerung, Selbstversiegelung, Traumaset, Verringerte Bewegungsweite.</p><p><span>Waffen:</span></p><ul><li>Granatwerfer (Pivotlafette): Reichweite 24/48/96, Granatenschaden.</li></ul>",
+      "effects": {
+        "Zero-G Suit (Worn)": {
+          "name": "Raumrüstung (getragen)"
+        },
+        "PA Powered": {
+          "name": "Servorüstung aktiv"
+        }
+      }
+    }
+  }
+}

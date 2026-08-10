@@ -1,0 +1,881 @@
+{
+  "label": "Tabellen",
+  "entries": {
+    "Y3BQQEQyiWBRTmqE": {
+      "name": "Kritischer Fehlschlag bei der Astronavigation",
+      "results": {
+        "Y3BQQEQyiWBRT000": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Zerstörter Hyperraumantrieb:</strong> Der FTL-Antrieb wird von einem verirrten Schuss bzw. abbrechenden Trümmern getroffen oder überlädt sich einfach und brennt durch. Er muss vollständig ersetzt werden. </p></article>"
+        },
+        "Y3BQQEQyiWBRT001": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Durchgeschüttelt:</strong> Der FTL-Antrieb hat eine Fehlfunktion, die das Schiff vom Bug bis zum Heck heftig durchschüttelt und ihm W4 Wunden zufügt. </p></article>"
+        },
+        "Y3BQQEQyiWBRT002": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Trümmerfeld:</strong> Das Schiff verlässt den Hyperraum und gerät in ein unentdecktes Trümmerfeld! Das Schiff erleidet W4 Wunden und der Pilot muss drei aufeinanderfolgende, um -4 erschwerte Pilotenproben bestehen, um dem Feld zu entkommen. Jeder Fehlschlag verursacht einen weiteren Treffer und eine zusätzliche Wunde am Schiff. </p></article>"
+        },
+        "Y3BQQEQyiWBRT003": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Schwarzes Loch:</strong> Das Schiff wird von einem unbekannten Schwarzen Loch aus dem Hyperraum gezogen! Der Pilot muss eine um -8 erschwerte Pilotenprobe bestehen oder das Schiff erleidet W4+1 Wunden und wird an einem unbekannten Ort aus dem Hyperraum geworfen (siehe <strong>Verloren,</strong> unten). </p></article>"
+        },
+        "Y3BQQEQyiWBRT004": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Begegnung:</strong> Das Schiff begegnet Kreaturen, Schiffen oder anderen Wesen im Hyperraum oder an dessen Ausgang. Würfle noch einmal, wenn Begegnungen im Hyperraum in deinem Setting nicht möglich sind. </p></article>"
+        },
+        "Y3BQQEQyiWBRT005": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Korrumpierte Daten:</strong> Die relevanten Daten sind korrumpiert und verdoppeln die Transitzeit. Das Team kann den Hyperraum verlassen und es noch einmal versuchen, aber wenn es keine um -4 erschwerte Probe auf Naturwissenschaften (Astronavigation) besteht, erscheinen sie im unbekannten Raum und sind <strong>Verloren</strong> (siehe unten). </p></article>"
+        },
+        "Y3BQQEQyiWBRT006": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Verloren:</strong> Das Schiff verlässt den Hyperraum in einem unbekannten und gefährlichen Bereich des Weltraums. Ohne die richtigen Daten kann der Astronavigation-Computer keinen Kurs zurück in den bekannten Raum berechnen. Die Besatzung muss ein Abenteuer bestehen, um den Weg zurück nach Hause zu finden. </p></article>"
+        },
+        "Y3BQQEQyiWBRT007": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Fehlfunktion:</strong> Der Computer der Astronavigation stürzt ab, wird von einem verirrten Schuss oder Trümmerteilen getroffen oder muss neu gestartet werden. Um ihn wieder in Betrieb zu nehmen, ist eine um -4 erschwerte Probe auf Reparieren (eine Aktion) und eine um -2 erschwerte Probe auf Elektronik (eine Aktion) in einem der folgenden Züge erforderlich. </p></article>"
+        },
+        "Y3BQQEQyiWBRT008": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Abkürzung:</strong> Der Astronavigation-Computer nimmt eine unerwartete Route, die die Transitzeit halbiert und +4 auf zukünftige Sprünge zum Zielort addiert (unabhängig von der Herkunft). </p></article>"
+        },
+        "Y3BQQEQyiWBRT009": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Schatz:</strong> Der Sprung geht schief, bringt das Schiff aber zu einem Schatz: ein Raumschiff voller Treibstoff oder wertvoller Fracht, ein Piratenversteck oder einen Asteroiden aus Diamanten. </p></article>"
+        }
+      }
+    },
+    "AndGYhPXvizhAzFL": {
+      "name": "Schmetterlingseffekt - Chronomant",
+      "results": {
+        "AndGYhPXvizhA000": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Grundlegende Verschiebung:</strong> Der Tölpel fällt rückwärts durch die Zeit und erzeugt einen echten Schmetterlingseffekt, der einen Aspekt der Welt grundlegend verändert. Vielleicht kam ein anderer Weltführer an die Macht, der Hauptansprechpartner der Gruppe hat nun ein anderes Geschlecht oder eine andere Spezies oder die Farbe Blau existiert nicht mehr. </p></article>"
+        },
+        "AndGYhPXvizhA001": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Zeitstottern:</strong> Wirf im Kampf alle verbliebenen Aktionskarten von Verbündeten ab; die Antagonisten behalten ihre und handeln normal. Außerhalb des Kampfes stecken der Chronomant und seine Verbündeten in einer rekursiven Schleife fest und spielen die aktuelle Szene immer wieder ab, bis sich der Zeitstrahl irgendwie heilt. Erzähle das Erlebnis und wie es gelöst wurde, dann sind alle für die nächsten 24 Stunden Entkräftet. </p></article>"
+        },
+        "AndGYhPXvizhA002": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Visionen:</strong> Visionen vieler möglicher zukünftiger Ausgänge überwältigen den Chronomanten und lassen ihn Betäubt zurück. </p></article>"
+        },
+        "AndGYhPXvizhA003": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Temporaler Riss:</strong> Ein Riss in der Raumzeit lässt ein feindseliges Wesen hindurchschlüpfen. Die SL sollte eine Bedrohung wählen, die der Szene hinzugefügt wird: Xenos, Dinosaurier, einen alten Feind (vielleicht schon lange tot!), „verschollene“ römische Legionäre, etc. Sie stehen der seltsamen Situation zumindest anfangs feindselig gegenüber und vertrauen niemandem. </p></article>"
+        },
+        "AndGYhPXvizhA004": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Zurück in der Zeit:</strong> Die gesamte Begegnung ist nur ein möglicher Ausgang, den der Chronomant beobachtet hat. Beginne die Begegnung noch einmal von vorne. Nur der Chronomant weiß, was in der vorherigen Realität passiert ist. </p></article>"
+        }
+      }
+    },
+    "4rUO4aDuAdDUzrzT": {
+      "name": "Cyberware-Nebenwirkungen",
+      "results": {
+        "4rUO4aDuAdDUz000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Systemüberlastung:</strong> Die körperliche oder geistige Widerstandsfähigkeit des Patienten nimmt ab. Er verringert seine Willenskraft oder Konstitution nach seiner Wahl um einen Würfeltyp. </p></article>"
+        },
+        "4rUO4aDuAdDUz001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Neurale Interferenz:</strong> Das Implantat stört die Nerven, Synapsen oder Gedanken des Charakters. Er erhält das Handicap Zögerlich. </p></article>"
+        },
+        "4rUO4aDuAdDUz002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Neuraler Block:</strong> Der „Kampf-oder-Flucht“-Instinkt des Charakters ist beeinträchtigt. Er zieht -2 von Willenskraftproben ab, um sich von Angeschlagen zu erholen. </p></article>"
+        },
+        "4rUO4aDuAdDUz003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Angestrengte Atmung:</strong> Die rasselnden Atemzüge des Charakters ziehen -1 von Bewegungsweite und Heimlichkeitsproben ab. </p></article>"
+        },
+        "4rUO4aDuAdDUz004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Komplikationen:</strong> Das Implantat ist unangenehm und verursacht schwache körperliche oder geistige Irritationen. Erhöhe den Stress des Implantats um +1. </p></article>"
+        },
+        "4rUO4aDuAdDUz005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Phantomkrämpfe:</strong> Der Charakter leidet gelegentlich unter mysteriösen Krämpfen oder plötzlichen Schmerzen. Er wird Verwundbar, wenn seine Aktionskarte Kreuz ist. </p></article>"
+        },
+        "4rUO4aDuAdDUz006": {
+          "description": "<article class=\"swadesfc\"><p><strong>Migräne:</strong> Das Implantat verursacht starke Kopfschmerzen. Jeder Kritische Fehlschlag verursacht eine Stufe Erschöpfung (die nicht zu Ausgeschaltet führen kann) für einen Tag. </p></article>"
+        },
+        "4rUO4aDuAdDUz007": {
+          "description": "<article class=\"swadesfc\"><p><strong>Paranoia:</strong> Das Implantat lässt das Opfer nervös und paranoid werden. Es erhält das Handicap Misstrauisch (schwer). </p></article>"
+        },
+        "4rUO4aDuAdDUz008": {
+          "description": "<article class=\"swadesfc\"><p><strong>Erhöhtes Feedback:</strong> Die Signale sind zu intensiv für das Nervensystem dieses Helden. Er wird reizbar, emotional oder übermäßig empfindlich und erhält das Handicap Dünnhäutig (schwer). </p></article>"
+        },
+        "4rUO4aDuAdDUz009": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gedächtnisverlust:</strong> Das Kurz- oder Langzeitgedächtnis (wähle eins) des Charakters wird lückenhaft und unzuverlässig. Abgesehen von den Auswirkungen auf das Rollenspiel (er vergisst Versammlungszeiten, wie man neue Ausrüstung benutzt, etc.), erleiden Proben auf Verstand und Allgemeinwissen einen Abzug von -2. </p></article>"
+        },
+        "4rUO4aDuAdDUz010": {
+          "description": "<article class=\"swadesfc\"><p><strong>Schüttelkrämpfe:</strong> Unkontrollierbares Zittern kann das Nervensystem des Charakters in Mitleidenschaft ziehen. Er wird Abgelenkt, wenn seine Aktionskarte Kreuz ist. </p></article>"
+        },
+        "4rUO4aDuAdDUz011": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gewalttätige Episoden:</strong> Der Cyberkrieger hat Schwierigkeiten, seinen Kampfrausch zu kontrollieren. Er erhält das Handicap Blutrünstig. </p></article>"
+        },
+        "4rUO4aDuAdDUz012": {
+          "description": "<article class=\"swadesfc\"><p><strong>Innere Blutungen:</strong> Ein chirurgisches Werkzeug wurde im Inneren vergessen, das Implantat reißt an inneren Organen oder der Chirurg hat während der Operation versehentlich eine Arterie verletzt. Der Patient erhält das Handicap Totkrank (schwer), bis das Implantat entfernt wird. </p></article>"
+        }
+      }
+    },
+    "3rh8NE4ObwPMRB2y": {
+      "name": "Außenposten: Vorteil",
+      "results": {
+        "3rh8NE4ObwPMR000": {
+          "description": "<article class=\"swadesfc\"> <p> <strong>Exotischer Ort:</strong> Der Außenposten befindet sich an einem ungewöhnlichen Ort, z.B. in einer außerirdischen Ruine, einer verlassenen Bergbaukolonie auf einem treibenden Asteroiden oder einem treibenden Raumschiff, das von seinen Erbauern längst vergessen wurde. </p> <p> Wundersame Gegenstände tauchen manchmal aus den mysteriösen Tiefen des Außenpostens (oder der Umgebung) auf. Immer wenn die Gruppe den Außenposten aufrüstet, generierst oder wählst du einen exotischen Gegenstand aus Kapitel 12. Der Gegenstand kann von den Abenteurern nach Belieben benutzt oder verkauft werden. </p> <p> Wenn Arkane Hintergründe erlaubt sind, reduzieren Mitglieder, die über diese Talente verfügen, die Kosten für Mächte, die in der Basis aktiviert werden, um 1. </p> </article>"
+        },
+        "3rh8NE4ObwPMR001": {
+          "description": "<article class=\"swadesfc\"> <strong>Angesehen:</strong> Die Struktur und ihr Gelände werden zutiefst verehrt und respektiert. Sie kann der Schauplatz einer großen Schlacht oder eines heroischen Opfers sein, die Überreste einer legendären Weltraumforscherin beherbergen oder das ehemalige Heim einer angesehenen Organisation. Die meisten Bürger haben eine freundliche Einstellung gegenüber den Gruppenmitgliedern, die dafür bekannt sind, aus diesen heiligen Hallen heraus zu operieren, und alle Gruppenmitglieder beginnen jede Spielsitzung mit einem zusätzlichen Benny. </article>"
+        },
+        "3rh8NE4ObwPMR002": {
+          "description": "<article class=\"swadesfc\"> <strong>Inspirierend:</strong> Der Außenposten inspiriert die Menschen, die dort leben. Man kann von dort auf einen wirbelnden Nebel blicken, erlesene außerirdische Artefakte bewundern, in einem unberührten utopischen Wald spazieren gehen oder Statuen oder Trophäen für die mutigen Entdecker bestaunen. Die Willenskraft aller Gruppenmitglieder steigt um einen Würfeltyp. Der Bonus verfällt, wenn ein Charakter die Gruppe verlässt. </article>"
+        },
+        "3rh8NE4ObwPMR003": {
+          "description": "<article class=\"swadesfc\"> <p> <strong>Mentor:</strong> Der Außenposten wird von einer außergewöhnlichen Person verwaltet: einer außerordentlich vorausschauenden künstlichen Intelligenz, einem erprobten Entdecker oder sogar einer fernen und mysteriösen außerirdischen „Präsenz“. </p> <p> Die SL sollte einen passenden Wildcard-Charakter erschaffen und ihn oder sie verwenden, um die Gruppe bei ihren Abenteuern zu unterstützen. Bestimmt zu Beginn einer Sitzung zufällig einen Spielercharakter. Wiederholt dies, bis jeder Spieler einmal an der Reihe war und beginnt dann von vorne. Der Charakter kann eine kurze Geschichte über die Weisung oder Inspiration durch den Mentor erzählen, um Entschlossenheit zu erhalten, die bei einer Aktion verwendet werden muss, die für die Anekdote relevant ist. Wenn die Entschlossenheit am Ende des Abenteuers nicht verwendet wurde, verliert der Spieler sie. </p> </article>"
+        },
+        "3rh8NE4ObwPMR004": {
+          "description": "<article class=\"swadesfc\"> <strong>Produktiv:</strong> Der Außenposten produziert außergewöhnlichen Wohlstand irgendeiner Art. Die Mitglieder werden an den Erträgen beteiligt und erhalten einen monatlichen Bonus in Höhe ihres Startkapitals mal ihrem Rang (2× bei Fortgeschritten, 3× bei Veteran usw.). Der Außenposten wird von anderen begehrt und kann das häufige Ziel von Piraten, mächtigen Konzernen oder begehrlichen Rivalen sein. </article>"
+        },
+        "3rh8NE4ObwPMR005": {
+          "description": "<article class=\"swadesfc\"> <p> <strong>Bekannt:</strong> Der Außenposten ist für etwas berühmt. Vielleicht ist er dafür bekannt, dass er ein neutraler Ort für verschiedene Völker ist, das Nervenzentrum eines mächtigen Imperiums oder das Zentrum einer verehrten Gesellschaft von Entdeckern oder galaktischen Freiheitskämpfern. </p> <p> Alle Teammitglieder steigern eine Eigenschaft ihrer Wahl um einen Würfeltyp. Der Bonus kann sich aus der Begegnung mit kulturellen Phänomenen, außergewöhnlichen Trainingsgeräten oder Tutoren ergeben oder aus den hohen Anforderungen, die die Leute an diejenigen stellen, die diesen Ort repräsentieren. </p> </article>"
+        }
+      }
+    },
+    "ITsaYPUxv8YA1vdw": {
+      "name": "Außenposten: Komplikation",
+      "results": {
+        "ITsaYPUxv8YA1000": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Umstritten:</strong> Ein mächtiger Rivale will den Außenposten für sich. Er versucht die ganze Zeit, ihn durch List, Gewalt, Erpressung, Lügen oder sogar Gerichtsverfahren in seinen Besitz zu bekommen. Der Feind könnte ein Megakonzern, ein korrupter Beamter, ein feindliches Imperium oder ein Entdecker von rivalisierenden Welten oder Organisationen sein. </p> <p> Die Gruppe erhält das Handicap Feind (leicht). Der Feind könnte mächtig sein, aber nur gelegentlich auftauchen, oder er ist weniger stark, tritt aber häufiger in Erscheinung. </p> </article>"
+        },
+        "ITsaYPUxv8YA1001": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Gefährlich:</strong> Der Außenposten fällt auseinander. Möglicherweise ist er alt, wurde schlecht gebaut, weist zahlreiche Risse auf oder liegt zu nahe an einer massiven Quelle von Strahlung oder fremder Energie. Dies führt zu häufigen und scheinbar unzusammenhängenden Problemen; die Bewohner sind oft krank, die Computer werden korrumpiert und die Hauptenergie fällt zeitweise aus. </p> <p> Beim Auswürfeln von @UUID[Compendium.swade-scifi-companion.tables.RollTable.vBAI1f5fTdvsk55n]{Begegnungen} wird ein Ergebnis von 2 bis 5 stattdessen als Fehlfunktion auf dieser Tabelle behandelt. </p> </article>"
+        },
+        "ITsaYPUxv8YA1002": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Verflucht:</strong> Der Außenposten erfüllt die Einheimischen und Gäste mit Grauen. Vielleicht erinnert er an schreckliche Tragödien, ist auf den Überresten einer zerstörten Welt erbaut oder die letzte Bastion eines vergessenen Volkes, einer Sache oder eines Prinzips. </p> <p> Teammitglieder haben das Handicap Pech. Würfle erneut, bis du ein anderes Ergebnis erhältst, falls der Vorteil des Außenpostens Angesehen ist. </p> </article>"
+        },
+        "ITsaYPUxv8YA1003": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Eindringlinge:</strong> Der Außenposten wird häufig von Feinden oder Schädlingen heimgesucht. Die Eindringlinge finden gelegentlich ihren Weg hinein, um Ärger zu machen, Ausrüstung zu stehlen oder sogar anzugreifen. Tödliche Xeno-Formen dringen durch die Lüftungsschächte ein, Wesen aus reiner Energie werden von seinem Energiekern angezogen oder die Geister der fremden Welt, auf der er gebaut ist, spuken in seinen Hallen. </p> <p>Die SL sollte gemeinsam mit den Spielern entscheiden, welche Natur die Bedrohung hat.</p> </article>"
+        },
+        "ITsaYPUxv8YA1004": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Abgelegen:</strong> Der Außenposten befindet sich an einem weit entfernten Ort. Er kann sich am äußeren Rand der bekannten Welten, unterirdisch oder unter Wasser auf einem abgelegenen Planeten oder in einer unwirtlichen Region mit gefährlichem Klima befinden. </p> <p> Wo auch immer der Ort ist, das Reisen zum Stützpunkt ist oft gefährlich, besonders für diejenigen, die nicht auf die Herausforderungen vorbereitet sind. Die SL und die Spieler sollten die genaue Natur dieser Komplikation zusammen erarbeiten. </p> </article>"
+        },
+        "ITsaYPUxv8YA1005": {
+          "description": "<article class=\"swadesfc\"><strong>Seltsame Technologie:</strong> Der Außenposten wurde mit außerirdischer, veralteter oder fortgeschrittener Technologie errichtet, die das übliche Verständnis der Teammitglieder übersteigt. Die Nutzung eines seiner Systeme führt zu einem Abzug von -2. </article>"
+        }
+      }
+    },
+    "vBAI1f5fTdvsk55n": {
+      "name": "Außenposten: Begegnungen",
+      "results": {
+        "vBAI1f5fTdvsk000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Doppelter Ärger:</strong> Würfle zweimal und verwende beide Ergebnisse!</p></article>"
+        },
+        "vBAI1f5fTdvsk001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Alles ruhig:</strong> Dieses Mal stört nichts den Außenposten oder seine Besitzer.</p></article>"
+        },
+        "vBAI1f5fTdvsk002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Fehlfunktion:</strong> Ein wichtiges System funktioniert nicht mehr korrekt. Eine beliebige Aufwertung nach Wahl der SL (oder zufällig ermittelt), kann 30 Tage lang nicht benutzt werden, während das Personal Reparaturen durchführt. Ein Spielercharakter kann einen ganzen Tag lang selbst daran arbeiten und eine Reparierenprobe ablegen, die den Ausfall der Aufwertung für jeden Erfolg und jede Steigerung um einen Tag reduziert.</p></article>"
+        },
+        "vBAI1f5fTdvsk003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Invasion:</strong> Fremde kommen in das Gebiet und bedrohen den Außenposten direkt. Außerirdische dringen aus dem Hyperraum ein, ein bewohnter Exoplanet driftet in das System oder entfernte Feinde starten schließlich eine schwere Offensive in der Gegend.</p></article>"
+        },
+        "vBAI1f5fTdvsk004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Allianz:</strong> Wie bei der Invasion oben, aber die Neuankömmlinge sind nicht feindselig ... solange sie besänftigt werden. Ein gegenseitiger Verteidigungspakt gegen deren mächtigen Feinde, Zugeständnisse an ihre einzigartige Kultur oder sogar ein diplomatischer Ehebund können Voraussetzung dafür sein, dass die Dinge nicht aus dem Ruder laufen.</p></article>"
+        },
+        "vBAI1f5fTdvsk005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Aufruhr:</strong> Ehemals gutartige Kreaturen oder Verbündete werden plötzlich gewalttätig. Dahinter könnte ein Feind stecken, der die Ereignisse manipuliert, eine unerwartete Veränderung in der Umgebung, die das Verhalten beeinflusste, oder ein tatsächlicher Verstoß des Außenpostens, der korrigiert werden muss.</p></article>"
+        },
+        "vBAI1f5fTdvsk006": {
+          "description": "<article class=\"swadesfc\"><p><strong>Mangel:</strong> Lieferkettenprobleme, Missmanagement oder ein Unfall führen dazu, dass dem Außenposten lebenswichtige Ausrüstung fehlt. Die Helden müssen einen Ort finden, an dem sie das Benötigte finden, dorthin reisen und es dann kaufen, handeln oder stehlen, bevor die Personen, die sie zurückgelassen haben, leiden.</p></article>"
+        },
+        "vBAI1f5fTdvsk007": {
+          "description": "<article class=\"swadesfc\"><p><strong>Plünderer:</strong> Eine Gruppe von Plünderern überfällt Basen und Schiffe der Region. Ihr Erfolg kann auf eine kleine Armada gestohlener Schiffe, auf Angriffe von einer geheimen Basis aus oder auf heimtückische Beziehungen zu einer der rivalisierenden Mächte in der Gegend zurückzuführen sein.</p></article>"
+        },
+        "vBAI1f5fTdvsk008": {
+          "description": "<article class=\"swadesfc\"><p><strong>Befall:</strong> Tödliche Kreaturen infiltrieren die Basis. Es könnten Würmer sein, die die Energie aus dem Reaktor saugen, oder primitive Insektoiden, die den Außenposten als Stock nutzen wollen. Die Helden müssen den Außenposten von dem Befall befreien, bevor die Xenos ihn zerstören können.</p></article>"
+        },
+        "vBAI1f5fTdvsk009": {
+          "description": "<article class=\"swadesfc\"><p><strong>Katastrophe:</strong> Ein Asteroid, eine exotische Sonneneruption oder eine andere Naturkatastrophe steuert auf den Außenposten zu. Sie ist absehbar und unmittelbar bevorstehend; und sie wird verheerend werden, wenn die Helden keine Lösung finden, bevor es zu spät ist.</p></article>"
+        },
+        "vBAI1f5fTdvsk010": {
+          "description": "<article class=\"swadesfc\"><p><strong>Besucher:</strong> Unerwünschte Wesen machen es sich auf dem Außenposten gemütlich. Es kann sich um ein einzelnes schelmisches Wesen mit kosmischen Kräften handeln, um Geflüchtete, die versuchen, skrupellosen Jägern zu entkommen, oder um bösartige Außerirdische, welche die regulären Bewohner der Basis imitieren können. Es liegt an den Helden, einen Weg zu finden, die lästigen Neuankömmlinge loszuwerden.</p></article>"
+        },
+        "vBAI1f5fTdvsk011": {
+          "description": "<article class=\"swadesfc\"><p><strong>Artefakt:</strong> Die Helden entdecken ein Relikt einer uralten Zivilisation in oder unter dem Außenposten (siehe Kapitel 12 für einige Ideen). Das Objekt könnte von Natur aus gefährlich sein, eine bösartige Kreatur enthalten oder unerwünschte Aufmerksamkeit von mächtigen Wesen auf sich ziehen, die das Relikt für ihre eigenen Zwecke nutzen wollen.</p></article>"
+        },
+        "vBAI1f5fTdvsk012": {
+          "description": "<article class=\"swadesfc\"><p><strong>Diplomatisches Dilemma:</strong> Zwischen einigen (potenziellen oder konkreten) Verbündeten oder Nachbarn des Außenpostens bricht ein Streit aus. Die Gruppe ist gezwungen, sich auf die Seite des einen zu stellen und sich den anderen zum Feind zu machen, oder eine einzigartige Lösung zu finden, um beide zu beschwichtigen, vielleicht indem sie eine Verschwörung aufdeckt, die die Fraktionen überhaupt erst gegeneinander aufgebracht hat.</p></article>"
+        },
+        "vBAI1f5fTdvsk013": {
+          "description": "<article class=\"swadesfc\"><p><strong>Umsturz:</strong> Die Machtstrukturen der Welt, des Systems, des Konzerns oder der Galaxie verändern sich nach einem Meuchelmord, Putsch oder einer Wahl radikal. Die neue Regierung steht im Widerspruch zu den üblichen Methoden des Außenpostens. Die Helden müssen einen Weg finden, den Status quo wiederherzustellen oder zu überleben, indem sie sich den Forderungen ihrer neuen Meister widersetzen.</p></article>"
+        }
+      }
+    },
+    "HgJFObduWeVFl1Rq": {
+      "name": "Servorüstungen, Kritischer Treffer",
+      "results": {
+        "HgJFObduWeVFl000": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Abschaltung:</strong> Der Anzug erleidet eine katastrophale Fehlfunktion und schaltet sich komplett ab. Der Benutzer kann den Anzug verlassen, aber er funktioniert erst wieder, wenn er repariert wurde. </p></article>"
+        },
+        "HgJFObduWeVFl001": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Waffe:</strong> Eine eingebaute oder angebrachte Waffe wird außer Gefecht gesetzt. Wenn der Anzug keine integrierten Waffen hat, wird dies stattdessen als Gestelltreffer behandelt. </p></article>"
+        },
+        "HgJFObduWeVFl002": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Fortbewegung:</strong> Die Bewegungsweite des Anzugs wird um -2 bis zu einem Minimum von 1 reduziert. </p></article>"
+        },
+        "HgJFObduWeVFl003": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Gestell:</strong> Der Anzug absorbiert den Treffer ohne zusätzliche Wirkung. </p></article>"
+        },
+        "HgJFObduWeVFl004": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Servos:</strong> Die Stärke des Anzugs wird um -2 Würfeltypen reduziert. </p></article>"
+        },
+        "HgJFObduWeVFl005": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Energie:</strong> Der Anzug verliert vorübergehend die Energie, siehe <strong>Kein Saft</strong>. Sie kann mit einer um -2 erschwerten Probe auf Elektronik oder Reparieren als begrenzte Aktion wiederhergestellt werden. </p></article>"
+        },
+        "HgJFObduWeVFl006": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Strukturelle Integrität:</strong> Der Anzug verliert -4 Punkte Panzerung. </p></article>"
+        }
+      }
+    },
+    "rwf9HbuJplLYyYA0": {
+      "name": "Beute",
+      "results": {
+        "rwf9HbuJplLYy000": {
+          "description": "<article class=\"swadesfc\"><p>2-10</p><p> <strong>Krimskrams:</strong> Gewöhnliche Waren, die für einen schmalen Betrag verkauft werden können. Multipliziere die Zahl auf der Karte mit ₡100, um den Basiswert der Beute zu erhalten. </p></article>"
+        },
+        "rwf9HbuJplLYy001": {
+          "description": "<article class=\"swadesfc\"><p>Bube</p><p> <strong>Bergungsgut:</strong> Werden die Teile verwendet, gewähren sie einmal +2 auf die Probe bei der Reparatur eines Fahrzeugs. Der Schrott kann alternativ für [[/r 1d10*1000]]{1W10 × ₡1.000} verkauft werden. </p></article>"
+        },
+        "rwf9HbuJplLYy002": {
+          "description": "<article class=\"swadesfc\"><p>Dame</p><p> <strong>Schatz:</strong> Ein einzelner wertvoller Gegenstand oder ein Haufen seltener Waren im Wert von [[/r 1d10*10000]]{1W10 × ₡10.000}. </p></article>"
+        },
+        "rwf9HbuJplLYy003": {
+          "description": "<article class=\"swadesfc\"><p>König</p><p> <strong>Hort:</strong> Eine Ladung extrem wertvoller Gegenstände oder ein unbezahlbarer Schatz für [[/r 1d10*100000]]{1W10 × ₡100.000}! </p></article>"
+        },
+        "rwf9HbuJplLYy004": {
+          "description": "<article class=\"swadesfc\"><p>Ass</p><p> <strong>Relikt:</strong> Die SL würfelt auf der Tabelle <strong>@UUID[Compendium.swade-scifi-companion.tables.RollTable.FMyiOhe3czOnG319]{Relikte}</strong> oder wählt ein Ergebnis, das zur Situation passt. </p></article>"
+        },
+        "rwf9HbuJplLYy005": {
+          "description": "<article class=\"swadesfc\"><p>Joker</p><p> <strong>Jackpot:</strong> Die Gruppe findet ein Relikt wie oben und zieht dann zwei weitere Karten für Beute. </p></article>"
+        }
+      }
+    },
+    "FMyiOhe3czOnG319": {
+      "name": "Relikte",
+      "results": {
+        "FMyiOhe3czOnG000": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.X1NUR7bKvmGJd8yY]{Der Rächer}</p></article>"
+        },
+        "FMyiOhe3czOnG001": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.vv9yNVLhufwwlMM1]{Kanopische Hülle}</p></article>"
+        },
+        "FMyiOhe3czOnG002": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.7uB9wJVcUTpBiaxp]{Konstrukt Alpha}</p></article>"
+        },
+        "FMyiOhe3czOnG003": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.QRJv2SIIbrnDnkmp]{Kosmisches Leuchtfeuer}</p></article>"
+        },
+        "FMyiOhe3czOnG004": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.cMrwqQZrCrI5OByz]{Diffusionssensor}</p></article>"
+        },
+        "FMyiOhe3czOnG005": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.ziTyRjcVgNhrzncU]{Koffer mit exotischer Materie}</p></article>"
+        },
+        "FMyiOhe3czOnG006": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.0wqEp1n1RDRmiBS4]{Harmonieprojektor}</p></article>"
+        },
+        "FMyiOhe3czOnG007": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.aBd0ZhrW3RpKkCaP]{Mysteriöse Koordinaten}</p></article>"
+        },
+        "FMyiOhe3czOnG008": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.Xq9JTvhbADYwnaHJ]{Erinnerungsemitter}</p></article>"
+        },
+        "FMyiOhe3czOnG009": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.R5x6ZmOxKlOrv8fS]{Mutagen Zeta}</p></article>"
+        },
+        "FMyiOhe3czOnG010": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.0RLVHSlU1aMel4Yo]{Neutronenobelisk}</p></article>"
+        },
+        "FMyiOhe3czOnG011": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.7H0SkO1EelxsuQ7s]{Protomaterie}</p></article>"
+        },
+        "FMyiOhe3czOnG012": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.Zeuj18cGyzcd0fKF]{Wiederherstellungsmatrix}</p></article>"
+        },
+        "FMyiOhe3czOnG013": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.6ODzfGoLQeZh8FFw]{Universeller Verstärker}</p></article>"
+        },
+        "FMyiOhe3czOnG014": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.z0D10iINAWRB36Cc]{Reif der Herrschaft}</p></article>"
+        },
+        "FMyiOhe3czOnG015": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.K3xmsltOio0IP9Ge]{Sternenstrudeljuwel}</p></article>"
+        },
+        "FMyiOhe3czOnG016": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.9USBnSH12DULouW1]{Tetrakubus}</p></article>"
+        },
+        "FMyiOhe3czOnG017": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.pi9T26xIDl5THFMV]{Wurmloch-Adapter}</p></article>"
+        },
+        "FMyiOhe3czOnG018": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.HQf3kTtSKCpHYDVz]{Nullantrieb}</p></article>"
+        },
+        "FMyiOhe3czOnG019": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.tables.RollTable.5Bb6bOZspVZxw297]{Spitzenrelikt}</p></article>"
+        }
+      }
+    },
+    "5Bb6bOZspVZxw297": {
+      "name": "Spitzenrelikte",
+      "results": {
+        "5Bb6bOZspVZxw000": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.5klW8L89pTN0ofRj]{Allverderben}</p> </article>"
+        },
+        "5Bb6bOZspVZxw001": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.mQaTGxOvP3yIqs9P]{Fraktale Stadt}</p> </article>"
+        },
+        "5Bb6bOZspVZxw002": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.xhEnh84iqSfG7x1b]{Fragment von Ka'han}</p> </article>"
+        },
+        "5Bb6bOZspVZxw003": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.k7UQz8zelHCT0hJP]{Heilknoten}</p> </article>"
+        },
+        "5Bb6bOZspVZxw004": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.jQe3TKy5BLubfPp9]{Geisterklinge}</p> </article>"
+        },
+        "5Bb6bOZspVZxw005": {
+          "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.relics.Item.zLGZgv1nqWDQtwbT]{Transdimensionales Labyrinth}</p> </article>"
+        }
+      }
+    },
+    "iWuj651fsevRY0tc": {
+      "name": "Robotermacken",
+      "results": {
+        "iWuj651fsevRY000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Antrieb:</strong> Die Beine, Ketten, Räder oder das Fortbewegungssystem des Roboters sind beschädigt. Verringere seine Bewegungsweite um 2 und reduziere seinen Sprintwürfel um einen Würfeltyp (mindestens W4).</p></article>"
+        },
+        "iWuj651fsevRY001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Durchgebrannt:</strong> Eine zufällig bestimmte Eigenschaft des Roboters wird um einen Würfeltyp gesenkt (mindestens W4).</p></article>"
+        },
+        "iWuj651fsevRY002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vermackt:</strong> Der Roboter ist Erschöpft.</p></article>"
+        },
+        "iWuj651fsevRY003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Energieabfluss:</strong> Die Batterie des Roboters ist beschädigt und muss ersetzt werden. Er hat genug Energie, um zu sprechen, kann sich aber nicht bewegen oder andere Funktionen ausführen.</p></article>"
+        },
+        "iWuj651fsevRY004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Leichtes Handicap:</strong> Die KI des Roboters entwickelt ein seltsames neues Verhalten. Wähle ein neues leichtes Handicap, vielleicht eine neue Sichtweise auf den Zweck des Wesens oder seine Programmierung.</p></article>"
+        },
+        "iWuj651fsevRY005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Schweres Handicap:</strong> Der Roboter gehorcht nicht mehr seiner Hauptfunktion (oder interpretiert sie vielleicht neu). Wähle ein neues schweres Handicap, das nur der Roboter kennt und für alle gefährlich ist, die ihm in die Quere kommen.</p></article>"
+        }
+      }
+    },
+    "SjfWutU8Sla12bxM": {
+      "name": "Settingregel, Cliffhanger",
+      "results": {
+        "UHmrgbedLqfmVoxw": {
+          "description": "<p><strong>Gefangen:</strong> Ein vorübergehender Rückschlag zwingt die Gruppe zur Kapitulation, führt aber schnell zu einer neuen Gelegenheit für ein Abenteuer! Die Gruppe wurde gefangen genommen und muss nun aus einem tödlichen Gewölbe entkommen, in einer wilden Arena um ihr Leben kämpfen oder einen Weg aus einer finsteren Todesfalle finden! Jeder in der Gruppe füllt seine Start-Bennys auf und gewinnt Entschlossenheit ... nachdem sie gefangen genommen und in eine neue Situation gebracht wurden (ein Gefängnis, eine Arena, etc.).</p>"
+        },
+        "US9k15RFJIp0E7Aq": {
+          "description": "<p><strong>Katastrophe:</strong> Eine schreckliche Explosion, ein kolossaler Erdrutsch, ein gewaltiger Sturm oder eine andere gewaltige Katastrophe ereignet sich und bedroht nicht nur die Gruppe, sondern auch die Einheimischen! Der Feind flüchtet, und die Helden gewinnen Entschlossenheit, wenn sie die meisten der unschuldigen Umstehenden retten können, die von der Katastrophe betroffen sind.</p>"
+        },
+        "UteJfa8CqPebKsMP": {
+          "description": "<p><strong>Umweltgefahren:</strong> Das Gebäude fängt Feuer, giftiges Gas entweicht in die Rakete oder das Schiff beginnt zu sinken. Gefährliche Auswirkungen sind die Folge, oder die Gruppe muss eine Dramatische Aufgabe erfüllen, um eine Katastrophe zu verhindern! Jeder Spielercharakter erhält sofort zwei Bennys.</p>"
+        },
+        "IOZ3bYEhAI6LTxts": {
+          "description": "<p><strong>Vom Regen in die Traufe:</strong> Eine neue Bedrohung taucht auf und vernichtet oder verfolgt alle bestehenden Bedrohungen! Die neue Bedrohung kann ein Monster sein, eine entschlossene Gruppe neuer Feinde oder ein alter Feind, der die Gruppe verfolgt hat und diesen verwundbaren Moment für einen Angriff nutzt! Die Helden füllen ihren Benny-Vorrat sofort auf ihren Startwert auf.</p>"
+        },
+        "AHPOM4paejwXqILC": {
+          "description": "<p><strong>Gefährliches Portal:</strong> Ein neuer Weg öffnet sich. Der aktuelle Gegner wird zurückgelassen, aber der Weg führt die Helden auf einem erheblichen Umweg von ihrem aktuellen Ziel weg. Jeder in der Gruppe erhält sofort zwei Bennys.</p>"
+        },
+        "EDKSjc3EYFXufANp": {
+          "description": "<p><strong>Verstärkung:</strong> Der Feind erhält Verstärkung, in der Regel Lakaien, die denen entsprechen, die den Kampf begonnen haben, aber die Charaktere erhalten jeweils drei Bennys, um sich der neuen Bedrohung zu stellen.</p>"
+        }
+      }
+    },
+    "qyd2ydsez8q2ufs0": {
+      "name": "Settingregel, Dissonanz",
+      "results": {
+        "qyd2ydsez8q2u000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Keine Wirkung</strong></p></article>"
+        },
+        "qyd2ydsez8q2u001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Flashbacks:</strong> Das vergangene Leben und die Gestalt des Charakters ziehen bei Stress an ihm vorbei. Jedes Mal, wenn er Angeschlagen wird, verwirren ihn lebhafte Flashbacks und er muss -2 von den Erholungsproben gegen Angeschlagen abziehen.</p><p> Wenn ein Charakter dieses Ergebnis ein zweites Mal erhält, behandle es als Handicap (leicht), siehe unten.</p></article>"
+        },
+        "qyd2ydsez8q2u002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Verfremdung:</strong> Der Geist trennt sich vorübergehend vom Körper, verwirrt durch intensive Sehnsüchte und Erinnerungen an eine andere Form oder ein anderes Leben. Immer wenn er Abgelenkt oder Verwundbar ist, muss er eine Willenskraftprobe bestehen, um diesen Zustand zu beseitigen, anstatt ihn automatisch zu entfernen. Dies ist eine begrenzte freie Aktion.</p><p> Wenn ein Charakter dieses Ergebnis ein zweites Mal erhält, behandle es als Handicap (leicht), siehe unten.</p></article>"
+        },
+        "qyd2ydsez8q2u003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Handicap (leicht):</strong> Eine negative Spur des Wirtes bleibt zurück. Der Charakter muss ein neues leichtes Handicap nehmen, das diese alte Persönlichkeit darstellt.</p></article>"
+        },
+        "qyd2ydsez8q2u004": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Handicap (schwer):</strong> Wie oben, aber der Charakter muss ein schweres Handicap wählen.</p></article>"
+        },
+        "qyd2ydsez8q2u005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Koordinationsverfremdung:</strong> Bestimmte Synapsen zwischen Geist und Körper verschlechtern sich. Bestimme zufällig eine Fertigkeit, die höher ist als das verbundene Attribut, und reduziere dann die Fertigkeit des Wirts dauerhaft um einen Würfeltyp.</p></article>"
+        },
+        "qyd2ydsez8q2u006": {
+          "description": "<article class=\"swadesfc\"><p><strong>Physische Verschlechterung:</strong> Der Charakter hat nicht mehr die Disziplin, die der Wirt hatte, und der Körper beginnt, seine Fitness zu verlieren. Bestimme zufällig ein körperliches Attribut des Wirts und reduziere dieses dauerhaft um einen Würfeltyp.</p></article>"
+        },
+        "qyd2ydsez8q2u007": {
+          "description": "<article class=\"swadesfc\"><p> <strong>Zerschlagen:</strong> Der Geist und der Körper des Charakters werden desynchronisiert. Er zieht -4 von allen Fertigkeitswürfen ab, wenn Geist, Muskeln und Erinnerungen aufeinander prallen. Die einzige Möglichkeit, diesen Zustand zu beheben, ist, einen neuen Wirt zu finden.</p></article>"
+        }
+      }
+    },
+    "EcjN4kx55LyOpJnS": {
+      "name": "Settingregel, Angebot & Nachfrage",
+      "results": {
+        "EcjN4kx55LyOp000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Keine:</strong> Die Ware ist reichlich vorhanden und nur die Hälfte ihres Wertes wert.</p></article>"
+        },
+        "EcjN4kx55LyOp001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Niedrig:</strong> Die Ware ist 75% ihres Listenwertes wert.</p></article>"
+        },
+        "EcjN4kx55LyOp002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Normal:</strong> Die Ware ist ihren Listenpreis wert.</p></article>"
+        },
+        "EcjN4kx55LyOp003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Hoch:</strong> Die Ware ist 50% mehr wert als üblich.</p></article>"
+        },
+        "EcjN4kx55LyOp004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Sehr hoch:</strong> Die Ware ist doppelt so viel wert wie üblich.</p></article>"
+        },
+        "EcjN4kx55LyOp005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Extrem:</strong> Die Ware ist dreimal so viel wert wie üblich.</p></article>"
+        },
+        "EcjN4kx55LyOp006": {
+          "description": "<article class=\"swadesfc\"><p><strong>Verzweifelt:</strong> Die Ware ist das Fünffache ihres Listenpreises wert.</p></article>"
+        }
+      }
+    },
+    "Lf5eSkiiTKbGLXE7": {
+      "name": "Teknikmodifikationen",
+      "description": "<p>Die Teknik kann an einer Waffe der Wahl des Charakters angebracht werden und funktioniert sowohl bei Nah- als auch Fernkampfwaffen.</p>",
+      "results": {
+        "r9dnPh9F5mZ62woI": {
+          "description": "<p>Zusätzliche Eigenschaft der Teknik: +2 Schaden, +4 PB</p>"
+        },
+        "2ihdRmpEEQgqRlf0": {
+          "description": "<p>Zusätzliche Eigenschaft der Teknik: +W6 Schaden, +2 PB</p>"
+        },
+        "5ev6oP6MM3CJIKyh": {
+          "description": "<p>Zusätzliche Eigenschaft der Teknik: +W6 Schaden, Bonusschaden ist W10</p>"
+        },
+        "lBmodm2dJWkre5Me": {
+          "description": "<p>Zusätzliche Eigenschaft der Teknik: @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#brandwaffe]{Brandwaffe}, Bonusschaden ist 2W6</p>"
+        },
+        "HE95Blr1HFQf45nx": {
+          "description": "<p>Zusätzliche Eigenschaft der Teknik: @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#uberladen]{Überladen}</p>"
+        },
+        "CJB1xXEZa6cWsU2R": {
+          "description": "<p>Zusätzliche Eigenschaft der Teknik: Parade +2</p>"
+        },
+        "z947o4jCuPWubBuK": {
+          "description": "<p>Zusätzliche Eigenschaft der Teknik: @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#zerfleischen]{Zerfleischen}</p>"
+        },
+        "OL4H1xvPMqKFW0Av": {
+          "description": "<p>Zusätzliche Eigenschaft der Teknik: @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#wegstossen]{Wegstoßen}</p>"
+        }
+      }
+    },
+    "DOHX3VBkFL35Pomv": {
+      "name": "Fahrzeug-Tabellen: Außer Kontrolle",
+      "results": {
+        "DOHX3VBkFL35P000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Heftige Kollision:</strong> Jeder im Fahrzeug ist Abgelenkt. Es erleidet W4 Wunden und einen kritischen Fahrzeugtreffer.</p></article>"
+        },
+        "DOHX3VBkFL35P001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Leichte Kollision:</strong> Das Fahrzeug erleidet eine Wunde und einen kritischen Fahrzeugtreffer.</p></article>"
+        },
+        "DOHX3VBkFL35P002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Abgelenkt:</strong> Bodenfahrzeuge kommen ins Schleudern oder rutschen. Flugzeuge oder Raumschiffe überziehen, gleiten ab, überschlagen sich oder führen eine unerwartete Rolle aus. Jeder an Bord ist bis zum Ende des nächsten Zugs Abgelenkt.</p></article>"
+        },
+        "DOHX3VBkFL35P003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Verwundbar:</strong> Das Fahrzeug und jeder an Bord ist bis zum Ende seines nächsten Zugs Verwundbar.</p></article>"
+        },
+        "DOHX3VBkFL35P004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Macke:</strong> Etwas wird durch die grobe Behandlung losgerissen oder bricht. Würfle auf der <strong>Systemtabelle</strong> unten.</p></article>"
+        }
+      }
+    },
+    "4ut0VvMRxI6iCWEc": {
+      "name": "Fahrzeug-Tabellen: Systemtabelle",
+      "results": {
+        "4ut0VvMRxI6iC000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Hüllenbruch:</strong> Wenn das Fahrzeug versiegelt ist, wird diese Versiegelung durchbrochen. Die Besatzung, die nicht in versiegelten Anzügen steckt, muss mit den Umgebungsbedingungen zurechtkommen, denen sie ausgesetzt ist. Wenn ein Hüllenbruch keine Auswirkungen auf das Fahrzeug hat, behandle es stattdessen als Elektroniktreffer.</p></article>"
+        },
+        "4ut0VvMRxI6iC001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Elektronik:</strong> Die SL wählt ein dramaturgisch passendes elektronisches System aus, das für den aktuellen Kampf relevant ist: FTL, wenn die Helden versuchen, von ihren Feinden wegzuspringen, Kommunikation, wenn die Helden eine Koordination mit anderen Schiffen oder Teilen des eigenen Schiffes benötigen, elektronische Gegenmaßnahmen, wenn der Feind über zahlreiche Lenkraketen verfügt, KI, wenn die Besatzung darauf angewiesen ist, und so weiter. Der Treffer sollte nicht trivial sein, er sollte dramatische Auswirkungen auf die Situation haben und die Ingenieure der Gruppe zu eiligen Reparaturversuchen zwingen.</p></article>"
+        },
+        "4ut0VvMRxI6iC002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Antrieb:</strong> Die Höchstgeschwindigkeit des Fahrzeugs sinkt um 1 (dies kann ein Schiff auf 0 reduzieren).</p></article>"
+        },
+        "4ut0VvMRxI6iC003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Waffen:</strong> Die SL bestimmt zufällig eine Waffe, die von den Spielercharakteren bemannt wird. Wenn es keine gibt, würfelst du nach dem Zufallsprinzip unter den NSC-Schützen. Wenn das Fahrzeug keine Waffen hat, gilt dies stattdessen als Antriebstreffer.</p></article>"
+        }
+      }
+    },
+    "gaT9gjvPzEVkO878": {
+      "name": "Fahrzeug-Tabellen: Kritische Fahrzeugtreffer",
+      "results": {
+        "gaT9gjvPzEVkO000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Kratzer und Beulen:</strong> Der Angriff verursacht nur einen Kratzer im Lack oder geht direkt durch die Karosserie, ohne jemanden oder etwas Wichtiges zu treffen. Es entsteht kein dauerhafter Schaden.</p></article>"
+        },
+        "gaT9gjvPzEVkO001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Lenkung/Bodenhaftung:</strong> Die Räder, Ketten, Segel, Schubdüsen und so weiter wurden getroffen. Verringere die Manövrierfähigkeit jedes Mal um eins, wenn es zu diesem Treffer kommt (der maximale Abzug ist -4).</p></article>"
+        },
+        "gaT9gjvPzEVkO002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Antrieb:</strong> Der Motor, das Hauptsegel, der Boiler oder ähnliches wurde getroffen. Die Höchstgeschwindigkeit sinkt um 1 (dies kann ein Schiff auf 0 reduzieren).</p></article>"
+        },
+        "gaT9gjvPzEVkO003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Rumpf:</strong> Das Fahrzeug erleidet einen Karosserietreffer ohne besondere Auswirkungen.</p></article>"
+        },
+        "gaT9gjvPzEVkO004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Besatzung:</strong> Ein zufälliges Besatzungsmitglied (bzw. [[d4]] Besatzungsmitglieder bei Flächenangriffen) erleiden [[d4–1]] Wunden.</p></article>"
+        },
+        "gaT9gjvPzEVkO005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Waffe:</strong> Eine zufällige Waffe wird zerstört. Wenn es keine Waffe gibt, ist dies ein Rumpf-Treffer.</p></article>"
+        },
+        "gaT9gjvPzEVkO006": {
+          "description": "<article class=\"swadesfc\"><p><strong>System:</strong> Das Fahrzeug verliert ein elektronisches System, die Airbags, oder ein anderes System, das die SL bestimmt oder auf der Tabelle unten auswürfelt. Wenn es keine besonderen Merkmale hat, gilt dies als Rumpf-Treffer.</p></article>"
+        }
+      }
+    },
+    "IUu9QNiJRcbSHguz": {
+      "name": "Weltenschaffer, Zufällige Welt",
+      "description": "<article class=\"swadesfc\"><p>@UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom10worldm.JournalEntryPage.10chapterten0000]{Weltenschaffer}</p></article>"
+    },
+    "Rg1sidSVWlPy0z7y": {
+      "name": "Weltenschaffer, Tabelle 1: Planetare Schwerkraft",
+      "results": {
+        "Rg1sidSVWlPy0000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Planetare Schwerkraft</strong></p><p>Null</p></article>"
+        },
+        "Rg1sidSVWlPy0001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Planetare Schwerkraft</strong></p><p>Niedrig</p></article>"
+        },
+        "Rg1sidSVWlPy0002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Planetare Schwerkraft</strong></p><p>Normal</p></article>"
+        },
+        "Rg1sidSVWlPy0003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Planetare Schwerkraft</strong></p><p>Schwer</p></article>"
+        },
+        "Rg1sidSVWlPy0004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Planetare Schwerkraft</strong></p><p>Superschwer</p></article>"
+        }
+      }
+    },
+    "07PfcvEIppeJBYqC": {
+      "name": "Weltenschaffer, Tabelle 2: Vorherrschendes Gelände",
+      "results": {
+        "07PfcvEIppeJB000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschendes Gelände</strong></p><p>Arktis</p><p>-30°</p></article>"
+        },
+        "07PfcvEIppeJB001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschendes Gelände</strong></p><p>Gemäßigte Ebenen</p><p>10°</p></article>"
+        },
+        "07PfcvEIppeJB002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschendes Gelände</strong></p><p>Gemäßigte Wälder</p><p>16°</p></article>"
+        },
+        "07PfcvEIppeJB003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschendes Gelände</strong></p><p>Dschungel</p><p>21°</p></article>"
+        },
+        "07PfcvEIppeJB004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschendes Gelände</strong></p><p>Marschland/Sumpf</p><p>18°</p></article>"
+        },
+        "07PfcvEIppeJB005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschendes Gelände</strong></p><p>Wüste</p><p>30°</p></article>"
+        },
+        "07PfcvEIppeJB006": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschendes Gelände</strong></p><p>Wasser</p><p>10°</p></article>"
+        },
+        "07PfcvEIppeJB007": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschendes Gelände</strong></p><p>Künstlich (wie eine Raumstation oder eine Dyson-Sphäre)</p><p>21°</p></article>"
+        }
+      }
+    },
+    "Iptsk89CROw4PMPg": {
+      "name": "Weltenschaffer, Tabelle 3: Atmosphäre",
+      "results": {
+        "Iptsk89CROw4P000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Atmosphäre</strong></p><p>Keine</p><p>[[-100 + (1d10*-25)]] Temperaturanpassung</p></article>"
+        },
+        "Iptsk89CROw4P001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Atmosphäre</strong></p><p>Dünn</p><p>[[-5*1d20]] Temperaturanpassung</p></article>"
+        },
+        "Iptsk89CROw4P002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Atmosphäre</strong></p><p>Normal</p><p>[[-10 + 1d20]] Temperaturanpassung</p></article>"
+        },
+        "Iptsk89CROw4P003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Atmosphäre</strong></p><p>Dicht</p><p>[[5*1d20]] Temperaturanpassung</p></article>"
+        },
+        "Iptsk89CROw4P004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Atmosphäre</strong></p><p>Gefährlich; würfle erneut auf dieser Tabelle für die Temperaturanpassung</p></article>"
+        }
+      }
+    },
+    "SliIYRzR6anTGmBu": {
+      "name": "Weltenschaffer, Tabelle 4: Bevölkerungsdichte",
+      "results": {
+        "SliIYRzR6anTG000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Bevölkerungsdichte</strong></p><p>Extrem spärlich</p></article>"
+        },
+        "SliIYRzR6anTG001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Bevölkerungsdichte</strong></p><p>Sehr spärlich</p></article>"
+        },
+        "SliIYRzR6anTG002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Bevölkerungsdichte</strong></p><p>Spärlich</p></article>"
+        },
+        "SliIYRzR6anTG003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Bevölkerungsdichte</strong></p><p>Unterdurchschnittlich</p></article>"
+        },
+        "SliIYRzR6anTG004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Bevölkerungsdichte</strong></p><p>Durchschnittlich</p></article>"
+        },
+        "SliIYRzR6anTG005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Bevölkerungsdichte</strong></p><p>Überdurchschnittlich</p></article>"
+        },
+        "SliIYRzR6anTG006": {
+          "description": "<article class=\"swadesfc\"><p><strong>Bevölkerungsdichte</strong></p><p>Dicht</p></article>"
+        },
+        "SliIYRzR6anTG007": {
+          "description": "<article class=\"swadesfc\"><p><strong>Bevölkerungsdichte</strong></p><p>Sehr dicht</p></article>"
+        },
+        "SliIYRzR6anTG008": {
+          "description": "<article class=\"swadesfc\"><p><strong>Bevölkerungsdichte</strong></p><p>Extrem dicht</p></article>"
+        }
+      }
+    },
+    "nn6h0i2YBsIETJak": {
+      "name": "Weltenschaffer, Tabelle 5: Vorherrschende Regierungsform",
+      "results": {
+        "nn6h0i2YBsIET000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Anarchie</p></article>"
+        },
+        "nn6h0i2YBsIET001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Firmen/Konzerne</p></article>"
+        },
+        "nn6h0i2YBsIET002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Bürokratie</p></article>"
+        },
+        "nn6h0i2YBsIET003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Republikanische Demokratie</p></article>"
+        },
+        "nn6h0i2YBsIET004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Autokratie</p></article>"
+        },
+        "nn6h0i2YBsIET005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Konföderation</p></article>"
+        },
+        "nn6h0i2YBsIET006": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Oligarchie</p></article>"
+        },
+        "nn6h0i2YBsIET007": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Monarchie</p></article>"
+        },
+        "nn6h0i2YBsIET008": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Theokratie</p></article>"
+        },
+        "nn6h0i2YBsIET009": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Psikratie</p></article>"
+        },
+        "nn6h0i2YBsIET010": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Diktatur</p></article>"
+        },
+        "nn6h0i2YBsIET011": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Feudal</p></article>"
+        },
+        "nn6h0i2YBsIET012": {
+          "description": "<article class=\"swadesfc\"><p><strong>Vorherrschende Regierungsform</strong></p><p>Meritokratie</p></article>"
+        }
+      }
+    },
+    "HM8EQnh4KGjPRiI2": {
+      "name": "Weltenschaffer, Tabelle 6: Autorität",
+      "results": {
+        "HM8EQnh4KGjPR000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Autorität</strong></p><p>Nichtexistent</p></article>"
+        },
+        "HM8EQnh4KGjPR001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Autorität</strong></p><p>Nachsichtig</p></article>"
+        },
+        "HM8EQnh4KGjPR002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Autorität</strong></p><p>Durchschnittlich</p></article>"
+        },
+        "HM8EQnh4KGjPR003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Autorität</strong></p><p>Streng</p></article>"
+        },
+        "HM8EQnh4KGjPR004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Autorität</strong></p><p>Totalitär</p></article>"
+        }
+      }
+    },
+    "eHk0zHTaKm3MqAYM": {
+      "name": "Weltenschaffer, Tabelle 7A: Gebräuche",
+      "results": {
+        "eHk0zHTaKm3Mq000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Tätowierung notwendig/verboten</p></article>"
+        },
+        "eHk0zHTaKm3Mq001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Rasierte Köpfe/Haarschnitt verboten</p></article>"
+        },
+        "eHk0zHTaKm3Mq002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Seltsame Frisuren</p></article>"
+        },
+        "eHk0zHTaKm3Mq003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Auffällige Kleidung</p></article>"
+        },
+        "eHk0zHTaKm3Mq004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Ungewöhnliche Kosmetika oder Schmuckstücke</p></article>"
+        },
+        "eHk0zHTaKm3Mq005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Ungewöhnliche sanitäre Angewohnheiten</p></article>"
+        },
+        "eHk0zHTaKm3Mq006": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Nur mit der Familie essen/nie mit der Familie essen</p></article>"
+        },
+        "eHk0zHTaKm3Mq007": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Ehe durch bestimmte Gruppe arrangiert</p></article>"
+        },
+        "eHk0zHTaKm3Mq008": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Wohnen am Arbeitsort</p></article>"
+        },
+        "eHk0zHTaKm3Mq009": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Außenseiter dürfen keine einheimischen Häuser besuchen</p></article>"
+        },
+        "eHk0zHTaKm3Mq010": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Vegetarier/Karnivoren</p></article>"
+        },
+        "eHk0zHTaKm3Mq011": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Kinder werden nach Ereignissen benannt</p></article>"
+        },
+        "eHk0zHTaKm3Mq012": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Handeln notwendig/verboten</p></article>"
+        },
+        "eHk0zHTaKm3Mq013": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Besondere Rituale im Erwachsenenalter</p></article>"
+        },
+        "eHk0zHTaKm3Mq014": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Privat/Gemeinschaftlich/Getrennt lebend</p></article>"
+        },
+        "eHk0zHTaKm3Mq015": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Besonderes Ritual vor den Mahlzeiten</p></article>"
+        },
+        "eHk0zHTaKm3Mq016": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Schwur der Armut/Stille/Keuschheit/anderes</p></article>"
+        },
+        "eHk0zHTaKm3Mq017": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Ehe erforderlich/begrenzt/verboten</p></article>"
+        },
+        "eHk0zHTaKm3Mq018": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Ungewöhnliche Begrüßungen und Verabschiedungen</p></article>"
+        },
+        "eHk0zHTaKm3Mq019": {
+          "description": "<article class=\"swadesfc\"><p><strong>Gebräuche</strong></p><p>Waffen verboten/beschränkt/erforderlich</p></article>"
+        }
+      }
+    },
+    "Lpuvu3ckY8fUhAiF": {
+      "name": "Weltenschaffer, Tabelle 7B: Brauchtumsgruppen",
+      "results": {
+        "Lpuvu3ckY8fUh000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Brauchtumsgruppen</strong></p><p>Männer</p></article>"
+        },
+        "Lpuvu3ckY8fUh001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Brauchtumsgruppen</strong></p><p>Frauen</p></article>"
+        },
+        "Lpuvu3ckY8fUh002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Brauchtumsgruppen</strong></p><p>Gelehrte oder Wissenschaftler</p></article>"
+        },
+        "Lpuvu3ckY8fUh003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Brauchtumsgruppen</strong></p><p>Priester oder andere religiöse Persönlichkeiten</p></article>"
+        },
+        "Lpuvu3ckY8fUh004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Brauchtumsgruppen</strong></p><p>Adelige/die gesellschaftliche Elite</p></article>"
+        },
+        "Lpuvu3ckY8fUh005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Brauchtumsgruppen</strong></p><p>Arbeiter/Unternehmensmitarbeiter</p></article>"
+        },
+        "Lpuvu3ckY8fUh006": {
+          "description": "<article class=\"swadesfc\"><p><strong>Brauchtumsgruppen</strong></p><p>Bürger</p></article>"
+        },
+        "Lpuvu3ckY8fUh007": {
+          "description": "<article class=\"swadesfc\"><p><strong>Brauchtumsgruppen</strong></p><p>Militär</p></article>"
+        },
+        "Lpuvu3ckY8fUh008": {
+          "description": "<article class=\"swadesfc\"><p><strong>Brauchtumsgruppen</strong></p><p>Andere Spezies</p></article>"
+        }
+      }
+    },
+    "rHMKb8iEYMOJ5DWT": {
+      "name": "Weltenschaffer, Tabelle 8: Technologiestufe",
+      "results": {
+        "rHMKb8iEYMOJ5000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Technologiestufe</strong></p><p>Steinzeit (-8)</p></article>"
+        },
+        "rHMKb8iEYMOJ5001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Technologiestufe</strong></p><p>Mittelalter (-6)</p></article>"
+        },
+        "rHMKb8iEYMOJ5002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Technologiestufe</strong></p><p>Renaissance (-4)</p></article>"
+        },
+        "rHMKb8iEYMOJ5003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Technologiestufe</strong></p><p>Erde im 21. Jahrhundert (-2)</p></article>"
+        },
+        "rHMKb8iEYMOJ5004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Technologiestufe</strong></p><p>Leicht unterdurchschnittlich für das Setting (-1)</p></article>"
+        },
+        "rHMKb8iEYMOJ5005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Technologiestufe</strong></p><p>Durchschnittlich für das Setting</p></article>"
+        },
+        "rHMKb8iEYMOJ5006": {
+          "description": "<article class=\"swadesfc\"><p><strong>Technologiestufe</strong></p><p>Leicht über dem Durchschnitt für das Setting (+2)</p></article>"
+        },
+        "rHMKb8iEYMOJ5007": {
+          "description": "<article class=\"swadesfc\"><p><strong>Technologiestufe</strong></p><p>Signifikant höher als der Durchschnitt des Settings (+4)</p></article>"
+        },
+        "rHMKb8iEYMOJ5008": {
+          "description": "<article class=\"swadesfc\"><p><strong>Technologiestufe</strong></p><p>Fortgeschrittene und größtenteils unverständliche Technologie (+6)</p></article>"
+        }
+      }
+    },
+    "oKCmxMUioxcjE7pr": {
+      "name": "Weltenschaffer, Tabelle 9: Raumhafen",
+      "results": {
+        "oKCmxMUioxcjE000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Raumhafen</strong></p><p> <strong>Keine:</strong> Der Planet hat keinerlei Raumhafenanlagen. </p></article>"
+        },
+        "oKCmxMUioxcjE001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Raumhafen</strong></p><p> <strong>Grundlegend:</strong> Ein gutes Dutzend Landeplätze, die den Elementen ausgesetzt sind. Die Einrichtungen bestehen aus ein paar Hütten, in denen die Einwanderungs- und Zollbehörde untergebracht ist, einem Restaurant und Schlafgelegenheiten. Während Treibstoff leicht verfügbar ist, kann die kleine technische Crew nur Routinewartungen vornehmen und hat keine Möglichkeit, irgendwelche Reparaturen durchzuführen. </p></article>"
+        },
+        "oKCmxMUioxcjE002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Raumhafen</strong></p><p> <strong>Klein:</strong> Kann etwa hundert Schiffe versorgen. Einrichtungen zur Wartung von Schiffen und zur Durchführung grundlegender Reparaturen, kann aber keine kritischen Treffer reparieren. Ein paar Restaurants und Bars, bewohnte Gebiete sind in der Nähe. </p></article>"
+        },
+        "oKCmxMUioxcjE003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Raumhafen</strong></p><p> <strong>Groß:</strong> Kann bis zu 1.000 Schiffe auf einmal aufnehmen. Die Plätze reichen von Betonlandeflächen bis hin zu voll gesicherten Hangars, die Preise variieren entsprechend. Die Wartungsmannschaft kann jeden Schaden warten und reparieren. Die meisten verfügen über eine kleine Stadt innerhalb ihrer Grenzen, einschließlich Einrichtungen für Aliens mit besonderen atmosphärischen, gravitativen oder diätetischen Voraussetzungen. </p></article>"
+        },
+        "oKCmxMUioxcjE004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Raumhafen</strong></p><p> <strong>Ausgedehnt:</strong> Ausgedehnte Komplexe, die Hunderte von Quadratkilometern bedecken und Tausende von Raumschiffen gleichzeitig abfertigen können. Die Hangars reichen von kostengünstigen Betonflächen bis hin zu gedeckten Landebahnen mit angeschlossenen Wohnungen. Die Einrichtungen sind für jedes Budget und jede Spezies geeignet. </p></article>"
+        }
+      }
+    },
+    "gD8T89CqODiedn2Y": {
+      "name": "Weltenschaffer, Tabelle 10: Dilemma",
+      "results": {
+        "gD8T89CqODied000": {
+          "description": "<article class=\"swadesfc\"><p><strong>Dilemma</strong></p><p> <strong>Bürgerkrieg:</strong> Die mächtigste Nation, der mächtigste Stamm oder die mächtigste Gruppe des Planeten befindet sich in einem erbitterten Bürgerkrieg. </p></article>"
+        },
+        "gD8T89CqODied001": {
+          "description": "<article class=\"swadesfc\"><p><strong>Dilemma</strong></p><p> <strong>Verlorenes Artefakt:</strong> Ein mächtiger Gegenstand wurde entweder auf dem Planeten gefunden, ist dort verschwunden oder es wird gemunkelt, dass er irgendwo auf seiner riesigen Oberfläche versteckt ist. </p></article>"
+        },
+        "gD8T89CqODied002": {
+          "description": "<article class=\"swadesfc\"><p><strong>Dilemma</strong></p><p> <strong>Vermisste Verbündete:</strong> Die Verbündeten der Helden sind verschwunden. Wenn der Planet besiedelt ist, wissen die Einheimischen entweder nichts oder sind an dem Verschwinden beteiligt. </p></article>"
+        },
+        "gD8T89CqODied003": {
+          "description": "<article class=\"swadesfc\"><p><strong>Dilemma</strong></p><p> <strong>Erobert:</strong> Ein bedeutender Teil der Bevölkerung des Planeten wurde von einer außerirdischen Bedrohung oder einem Imperium erobert. </p></article>"
+        },
+        "gD8T89CqODied004": {
+          "description": "<article class=\"swadesfc\"><p><strong>Dilemma</strong></p><p> <strong>Seuchenplanet:</strong> Der gesamte Planet ist von einer schrecklichen Seuche befallen. Er muss abgeriegelt werden, sonst breitet sich die Krankheit auf andere Bevölkerungen aus. </p></article>"
+        },
+        "gD8T89CqODied005": {
+          "description": "<article class=\"swadesfc\"><p><strong>Dilemma</strong></p><p> <strong>Zusammenbruch:</strong> Die wichtigsten Zivilisationen des Planeten stehen am Rande des Zusammenbruchs, entweder durch Umweltzerstörung, Ressourcenmangel oder einen vollständigen Zusammenbruch der Autorität. </p></article>"
+        },
+        "gD8T89CqODied006": {
+          "description": "<article class=\"swadesfc\"><p><strong>Dilemma</strong></p><p> <strong>Auslöschungsereignis:</strong> Der Planet ist dem Untergang geweiht. Vielleicht befindet er sich in der Bahn eines Asteroiden, der die Welt auslöscht, im Radius eines sterbenden Sterns oder wird von einem riesigen und schrecklichen Krieg heimgesucht, der den Großteil der verbliebenen Bevölkerung bedroht. </p></article>"
+        },
+        "gD8T89CqODied007": {
+          "description": "<article class=\"swadesfc\"><p><strong>Dilemma</strong></p><p> <strong>Diplomatisches Dilemma:</strong> Der Status des Planeten innerhalb einer größeren Föderation steht auf dem Spiel, oder vielleicht streiten sich verschiedene Entitäten um den Besitz oder den Zugang zu seinen Menschen oder Reichtümern. Die Interaktion mit dem Planeten erfordert eine vorsichtige Berührung, damit es nicht zu intergalaktischen Zwischenfällen kommt. </p></article>"
+        },
+        "gD8T89CqODied008": {
+          "description": "<article class=\"swadesfc\"><p><strong>Dilemma</strong></p><p> <strong>Boom Planet:</strong> Der Planet boomt. Ressourcen und Möglichkeiten sind im Überfluss vorhanden. Die Einheimischen können am Wohlstand teilhaben, er kann von einigen wenigen Eliten kontrolliert werden oder es kann gefährlich sein, ihn zu ernten, abzubauen oder anderweitig auszubeuten. </p></article>"
+        },
+        "gD8T89CqODied009": {
+          "description": "<article class=\"swadesfc\"><p><strong>Dilemma</strong></p><p> <strong>Würfle noch zweimal:</strong> Wiederhole dieses Ergebnis, wenn du erneut würfelst. </p></article>"
+        }
+      }
+    }
+  }
+}

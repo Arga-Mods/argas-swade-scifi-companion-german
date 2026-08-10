@@ -1,0 +1,20 @@
+/* Anzeige-Korrekturen für lange deutsche Namen in der Inhaltsübersicht dieses
+   Moduls. `div.entry` kann ohne min-width nicht schmaler werden als sein
+   längstes Wort; „Niedergravitations-/Schwerelosigkeitsweltler" ist für den
+   Browser ein einziges Wort, weil vor einem Schrägstrich nicht getrennt werden
+   darf (Unicode-Regel LB13). Der Textblock rutscht sonst unter das Vorschaubild. */
+
+.swadesfc-compendium .toc .toc-entry .entry,
+.swadesfc-wrapper .compendium-toc .toc .toc-entry .entry {
+  min-width: 0;
+}
+
+.swadesfc-compendium .toc .toc-entry .entry .name,
+.swadesfc-compendium .toc .journal .pages .name,
+.swadesfc-wrapper .compendium-toc .toc .toc-entry .entry .name,
+.swadesfc-wrapper .compendium-toc .toc .journal .pages .name {
+  overflow-wrap: anywhere;
+}
+
+/* Die Schriftgröße bleibt unverändert; in den beiden längsten Namen steht
+   hinter dem „/" ein unsichtbares Trennzeichen (U+200B). */

@@ -1,0 +1,781 @@
+{
+  "label": "Fähigkeiten",
+  "mapping": {
+    "description": "system.description",
+    "category": {
+      "path": "system.category",
+      "converter": "categoryTranslation"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "gJzfq9abV6UPI000": {
+      "name": "Rundumsicht (1)",
+      "description": "<p>Knollige oder facettierte Augen, unabhängige Augenstiele oder eine andere ungewöhnliche Anordnung verleihen der Art ein uneingeschränktes Sichtfeld, das sie 1 Punkt Überzahlbonus ignorieren lässt.</p>"
+    },
+    "gJzfq9abV6UPI001": {
+      "name": "Säureblut (1)",
+      "description": "<p>Das Blut und/oder die Eingeweide der Wesen sind stark säurehaltig. Wenn ein Vertreter der Spezies eine Wunde erleidet, muss jeder innerhalb einer KFS Wegspringen oder er erleidet 2W6 Schaden. Wenn das Wesen zwei oder mehr Wunden durch einen Angriff erleidet, erhöht sich der Schaden auf 3W6. Die Spezies selbst ist immun gegen Säure und säurebasierte Angriffe.</p>"
+    },
+    "ZtPS3UtrGDZwMygV": {
+      "name": "Säureblut (1)",
+      "description": "<p>Das Blut und/oder die Eingeweide der Wesen sind stark säurehaltig. Wenn ein Vertreter der Spezies eine Wunde erleidet, muss jeder innerhalb einer KFS Wegspringen oder er erleidet 2W6 Schaden. Wenn das Wesen zwei oder mehr Wunden durch einen Angriff erleidet, erhöht sich der Schaden auf 3W6. Die Spezies selbst ist immun gegen Säure und säurebasierte Angriffe.</p>"
+    },
+    "gJzfq9abV6UPI002": {
+      "name": "Zusätzliche Aktion (1)",
+      "description": "<p>Die Spezies ist entweder geistig oder körperlich schnell und kann für 4 Punkte die Abzüge für Mehrfachaktionen um -2 verringern, wenn alle Aktionen körperlich oder geistig sind. Für 5 Punkte kann sie -2 Punkte Abzüge für Mehrfachaktionen auch bei gemischten Aktionen ignorieren.</p>"
+    },
+    "gJzfq9abV6UPI003": {
+      "name": "Fremdartige Gestalt (1)",
+      "description": "<p>Größe und Form des Wesens sind mit den meisten Ausrüstungsgegenständen und Fahrzeugen, die im Setting verwendet werden, nicht kompatibel. Sie können nur angepasste Panzerungen tragen und ziehen -1 von Eigenschaftsproben ab, wenn sie nicht angepasste Ausrüstung und Fahrzeuge benutzen. Gegenstände können für 100% der Basiskosten (SL-Entscheidung) an den Charakter angepasst werden. Wenn die Kreatur auch noch @UUID[Compendium.swade-core-rules.swade-racial-abilities.Item.BIGWsFXsFJvZsIwc]{Wuchtig} ist, benutze nur jene Eigenart.</p>"
+    },
+    "gJzfq9abV6UPI004": {
+      "name": "Atmosphärische Abhängigkeit (1)",
+      "description": "<p>Die Art benötigt eine seltene Atmosphäre, um zu überleben. Jede andere Atmosphäre ist gefährlich und erfordert jede Stunde eine Konstitutionsprobe, um eine Stufe Erschöpfung zu vermeiden, die zum Tod führen kann. Diese Probe wird jede Minute für -2 Punkte oder jede Runde für -4 Punkte durchgeführt. Aufenthalt in der richtigen Atmosphäre ermöglicht es dem Wesen, sich alle 10 Minuten um eine Stufe Erschöpfung zu erholen.</p>"
+    },
+    "gJzfq9abV6UPI005": {
+      "name": "Biss (1)",
+      "description": "<p>Die Spezies hat Reißzähne, die Stä+W4 Schaden verursachen und gegen niedergerungene Feinde eingesetzt werden können. Verbessere den Biss auf W6 Schaden und / oder PB 2 für jeweils +1 Punkt. Siehe @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor03rules0.JournalEntryPage.03naturalweapo00]{Natürliche Waffen}.</p>"
+    },
+    "gJzfq9abV6UPI006": {
+      "name": "Blutlos (1)",
+      "description": "<p>Wenn Angehörige dieser Spezies verbluten würden, stabilisieren sie sich automatisch, ohne dass sie würfeln müssen. Zerfleischende Waffen verursachen bei ihnen keinen zusätzlichen Schaden.</p>"
+    },
+    "gJzfq9abV6UPI007": {
+      "name": "Odemangriff (1)",
+      "description": "<p>Die Spezies kann Feuer, Kälte, Säure oder andere Energie ausatmen, indem sie eine Athletikprobe als begrenzte Aktion ablegt. Dieser Angriff verwendet die Kegelschablone, man kann vor ihm Wegspringen und er verursacht 2W6 Schaden (3W6 mit einer Steigerung bei der Athletikprobe). Ein Kritischer Fehlschlag beim Angriff verursacht Erschöpfung. Ein Odemangriff mit Feuerausprägung hat automatisch eine Chance, jemanden in Brand zu setzen (siehe @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor04theadv.JournalEntryPage.04fire0000000000]{Feuer}). Andere Typen von Odemangriffen können geeignete Effekte der @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor05powers.JournalEntryPage.05powermodifie00]{Machtmodifikatoren} zu den aufgeführten Kosten verwenden. Kalter Atem kann zum Beispiel für +1 Punkt Bremsen.</p>"
+    },
+    "gJzfq9abV6UPI008": {
+      "name": "Tarnung (1)",
+      "description": "<p>Die Haut oder das Exoskelett des Wesens ermöglicht es ihm, mühelos mit seiner natürlichen Umgebung zu verschmelzen. Wähle für einen Punkt einen Geländetyp, in den es sich einfügen kann: Arktis, Aquatisch, Wüste, Wald, Hügel/Berge, Dschungel, Gebirge, Sumpf, Stadt oder Untergrund. Für 2 Punkte kann es seine Farbe ändern, um sich jedem Geländetyp anzupassen (SL-Entscheidung). Während es getarnt ist, erhält es auf Heimlichkeitsproben +2 (+4, wenn es völlig bewegungslos ist). Der Bonus wird halbiert, wenn die Hälfte oder mehr der Haut des Charakters von Kleidung bedeckt ist (es sei denn, diese ist ebenfalls passend zur Umgebung getarnt); ist der Charakter vollständig bedeckt, erhält er keinen Bonus.</p>",
+      "effects": {
+        "0v08fWbQJTNQ7Dcn": {
+          "name": "Tarnung - In Bewegung"
+        },
+        "UAyO4tRDUwlAcIIp": {
+          "name": "Tarnung - Bewegungslos"
+        }
+      }
+    },
+    "gJzfq9abV6UPI009": {
+      "name": "Kann nicht heilen (1)",
+      "description": "<p>Die Spezies hat keine Fähigkeit zur Natürlichen Heilung oder zur Selbstreparatur, kann aber ansonsten normal geheilt werden.</p>"
+    },
+    "d6i1crnkjrg1K2st": {
+      "name": "Centaux Wuchtig",
+      "description": "<p>Centaux sind groß und haben eine ungewöhnliche Körperform. Sie ziehen -2 von Eigenschaftsproben ab, wenn sie Ausrüstungsgegenstände benutzen, die nicht speziell für sie entworfen wurden, und können nicht die Rüstung oder Kleidung anderer tragen. Ausrüstung, Nahrung und Kleidung kosten das Doppelte des angegebenen Preises.</p>"
+    },
+    "4969og7zul2p65Od": {
+      "name": "Centaux Offensichtlich",
+      "description": "<p>Centaux sind groß, laut und fallen leicht auf. Sie ziehen -1 bei Heimlichkeitsproben ab.</p>",
+      "effects": {
+        "cXpj30uo2LZX4r0Z": {
+          "name": "Centaux Offensichtlich"
+        }
+      }
+    },
+    "8dwcm9iofb7OxXFb": {
+      "name": "Centaux Bewegungsweite +2",
+      "description": "<p>Die Bewegungsweite der Centaux wird um +2 erhöht und ihr Sprintwürfel wird um einen Würfeltyp erhöht.</p>",
+      "effects": {
+        "gQ3ypGcuqXELqmv5": {
+          "name": "Centaux Bewegungsweite +2"
+        }
+      }
+    },
+    "lj1ppaxi4pAQJxIg": {
+      "name": "Centaux Größe +2",
+      "description": "<p>Der humanoide Teil eines Centaux ist ein muskulöser Mensch, während der untere Körper die Größe eines großen vierbeinigen Säugetiers hat. Füge +2 zu ihrer Robustheit hinzu.</p>",
+      "effects": {
+        "drNSqLvnhTaZbqdj": {
+          "name": "Centaux Größe +2"
+        }
+      }
+    },
+    "906ez7hjy0lTYYj4": {
+      "name": "Centaux Stabiler Stand",
+      "description": "<p>Centaux haben vier starke Beine und breite Füße oder kräftige Hufe. Ihre Bewegungsweite wird durch Schwieriges Gelände nicht verringert.</p>"
+    },
+    "gJzfq9abV6UPI010": {
+      "name": "Kaltblütig (1)",
+      "description": "<p>Die Spezies zieht -1 von Geschicklichkeits-, Stärke- und Konstitutionsproben ab, wenn sie mehr als zehn Minuten bei Temperaturen unter 18° Celsius verbracht hat. Der negative Effekt endet, wenn sie sich mehr als zehn Minuten an einem wärmeren Ort aufhalten konnten.</p>"
+    },
+    "gJzfq9abV6UPI011": {
+      "name": "Gemeinschaft (1)",
+      "description": "<p>Das Wesen ist Teil eines Schwarms oder eines hochintegrierten sozialen Konstrukts. Es erhält einen Bonus von +2 auf Willenskraftproben, wenn sich andere Mitglieder der gleichen Spezies im Umkreis von 12\" (24 Meter) befinden.</p>",
+      "effects": {
+        "TfLi31RKlU7SmDTq": {
+          "name": "Gemeinschaft - Artgenossen anwesend"
+        }
+      }
+    },
+    "HtnekC3L4eTDmo3s": {
+      "name": "Wurf hinauszögern",
+      "description": "<p><strong>Wurf hinauszögern:</strong> Ein Charakter kann den Wurf einer Granate „hinauszögern“, indem er den Stift zieht und ein paar Sekunden abzählt, damit sie nicht zurückgeworfen werden kann. Dazu legt der Angreifer zuerst eine <a class=\"content-link\" draggable=\"true\" data-link data-uuid=\"Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor01charac.JournalEntryPage.01traits00000000\" data-id=\"01traits00000000\" data-type=\"JournalEntryPage\" data-pack=\"swade-core-rules.swade-rules\" data-tooltip=\"Page\" data-hash=\"attributes\" data-tooltip-text=\"Text Page\">Verstand</a>probe als <a class=\"content-link\" draggable=\"true\" data-link data-uuid=\"Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor03rules0.JournalEntryPage.03actions0000000\" data-id=\"03actions0000000\" data-type=\"JournalEntryPage\" data-pack=\"swade-core-rules.swade-rules\" data-tooltip=\"Page\" data-hash=\"free-actions\" data-tooltip-text=\"Text Page\">freie Aktion</a> ab. Bei einem Erfolg passt er die Explosion richtig ab und sie kann nicht zurückgeworfen oder <a class=\"content-link\" draggable=\"true\" data-link data-uuid=\"Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor03rules0.JournalEntryPage.03evasion0000000\" data-id=\"03evasion0000000\" data-type=\"JournalEntryPage\" data-pack=\"swade-core-rules.swade-rules\" data-tooltip=\"Page\" data-hash=\"evasion\" data-tooltip-text=\"Text Page\">weggesprungen</a> werden. Ein Fehlschlag bedeutet, dass sie zurückgeworfen werden kann, und ein <a class=\"content-link\" draggable=\"true\" data-link data-uuid=\"Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor03rules0.JournalEntryPage.03traitrolls0000\" data-id=\"03traitrolls0000\" data-type=\"JournalEntryPage\" data-pack=\"swade-core-rules.swade-rules\" data-tooltip=\"Page\" data-hash=\"critical-failures\" data-tooltip-text=\"Text Page\">Kritischer Fehlschlag</a> bei der Verstandsprobe bedeutet, dass sie in der Hand des Angreifers explodiert! Bestimme den Schaden, als wäre sie mit einer Steigerung geworfen worden.<br /></p><p>Referenz <a class=\"content-link\" draggable=\"true\" data-link data-uuid=\"Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor02gear00.JournalEntryPage.02grenadestabl00\" data-id=\"02grenadestabl00\" data-type=\"JournalEntryPage\" data-pack=\"swade-core-rules.swade-rules\" data-tooltip=\"Page\" data-hash=\"more-on-grenades\" data-tooltip-text=\"Text Page\">Mehr über Granaten</a>.</p>"
+    },
+    "gJzfq9abV6UPI012": {
+      "name": "Dunkelsicht (1)",
+      "description": "<p>Die Spezies kann in der Dunkelheit auf kurze Distanz sehen und ignoriert dabei alle Beleuchtungsabzüge und bis zu 2 Punkte Abzüge durch Unsichtbarkeit oder ähnliche Kräfte innerhalb von 10\" (20 Meter) Entfernung.</p>"
+    },
+    "zHqb5AQTA29hFzn4": {
+      "name": "Winzling (1)(Klein, Größe -2)",
+      "description": "<p>Die Kosten für die Erschaffung einer Winzling-Abstammung betragen 2 Punkte für die Größenkategorie Klein, 4 Punkte für Sehr klein oder 6 Punkte für Winzig. Sie dürfen keine Abstammungseigenarten, Talente oder Handicaps annehmen, die ihre Größe verändern.</p> <p>Durch Größenkategorie-Modifikatoren (siehe <em>Savage Worlds</em>) sind winzige Charaktere für die meisten Feinde viel schwieriger zu treffen; daher die Kosten, die auf den ersten Blick hoch erscheinen mögen. </p> <ul> <li>Kleine Wesen (Größe -2) haben eine maximale Stärke von W8. Sie ziehen -2 von ihrer Robustheit und ihren Schadenswürfen (Nahkampf, Fernkampf, Magie usw.) ab. <span>Ausrüstung für Kleine Charaktere wiegt und kostet die Hälfte des angegebenen Wertes. Reduziere die Mindeststärke für Kleine Rüstungen um zwei Würfeltypen (Minimum W4).</span></li> <li><span>Sehr kleine Wesen (Größe -3) haben eine maximale Stärke von W6. Sie ziehen -3 von ihrer Robustheit und ihren Schadenswürfen (Nahkampf, Fernkampf, Magie usw.) ab. Ausrüstung für Sehr kleine Charaktere wiegt und kostet ein Viertel des angegebenen Wertes. Reduziere die Mindeststärke für Sehr kleine Rüstungen um drei Würfeltypen (Minimum W4).</span></li> <li><span>Winzige Wesen (Größe -4) haben eine maximale Stärke von W4. Sie ziehen -4 von ihrer Robustheit und ihren Schadenswürfen (Nahkampf, Fernkampf, Magie usw.) ab. Ausrüstung für Winzige Charaktere wiegt und kostet ein Zehntel des angegebenen Wertes. Reduziere die Mindeststärke für Winzige Rüstungen um vier Würfeltypen (Minimum W4).</span></li> </ul>",
+      "effects": {
+        "tubm4fjTLRE15uxB": {
+          "name": "Winzling (Klein, Größe -2)"
+        }
+      }
+    },
+    "BOyvhwQthNPHqguY": {
+      "name": "Winzling (1)(Winzig, Größe -4)",
+      "description": "<p>Die Kosten für die Erschaffung einer Winzling-Abstammung betragen 2 Punkte für die Größenkategorie Klein, 4 Punkte für Sehr klein oder 6 Punkte für Winzig. Sie dürfen keine Abstammungseigenarten, Talente oder Handicaps annehmen, die ihre Größe verändern.</p> <p>Durch Größenkategorie-Modifikatoren (siehe <em>Savage Worlds</em>) sind winzige Charaktere für die meisten Feinde viel schwieriger zu treffen; daher die Kosten, die auf den ersten Blick hoch erscheinen mögen. </p> <ul> <li>Kleine Wesen (Größe -2) haben eine maximale Stärke von W8. Sie ziehen -2 von ihrer Robustheit und ihren Schadenswürfen (Nahkampf, Fernkampf, Magie usw.) ab. <span>Ausrüstung für Kleine Charaktere wiegt und kostet die Hälfte des angegebenen Wertes. Reduziere die Mindeststärke für Kleine Rüstungen um zwei Würfeltypen (Minimum W4).</span></li> <li><span>Sehr kleine Wesen (Größe -3) haben eine maximale Stärke von W6. Sie ziehen -3 von ihrer Robustheit und ihren Schadenswürfen (Nahkampf, Fernkampf, Magie usw.) ab. Ausrüstung für Sehr kleine Charaktere wiegt und kostet ein Viertel des angegebenen Wertes. Reduziere die Mindeststärke für Sehr kleine Rüstungen um drei Würfeltypen (Minimum W4).</span></li> <li><span>Winzige Wesen (Größe -4) haben eine maximale Stärke von W4. Sie ziehen -4 von ihrer Robustheit und ihren Schadenswürfen (Nahkampf, Fernkampf, Magie usw.) ab. Ausrüstung für Winzige Charaktere wiegt und kostet ein Zehntel des angegebenen Wertes. Reduziere die Mindeststärke für Winzige Rüstungen um vier Würfeltypen (Minimum W4).</span></li> </ul>",
+      "effects": {
+        "8fX8o68xZXZc02ZG": {
+          "name": "Winzling (Winzig, Größe -4)"
+        }
+      }
+    },
+    "RHlPApmVT5pc1lzt": {
+      "name": "Winzling (1)(Sehr klein, Größe -3)",
+      "description": "<p>Die Kosten für die Erschaffung einer Winzling-Abstammung betragen 2 Punkte für die Größenkategorie Klein, 4 Punkte für Sehr klein oder 6 Punkte für Winzig. Sie dürfen keine Abstammungseigenarten, Talente oder Handicaps annehmen, die ihre Größe verändern.</p> <p>Durch Größenkategorie-Modifikatoren (siehe <em>Savage Worlds</em>) sind winzige Charaktere für die meisten Feinde viel schwieriger zu treffen; daher die Kosten, die auf den ersten Blick hoch erscheinen mögen. </p> <ul> <li>Kleine Wesen (Größe -2) haben eine maximale Stärke von W8. Sie ziehen -2 von ihrer Robustheit und ihren Schadenswürfen (Nahkampf, Fernkampf, Magie usw.) ab. <span>Ausrüstung für Kleine Charaktere wiegt und kostet die Hälfte des angegebenen Wertes. Reduziere die Mindeststärke für Kleine Rüstungen um zwei Würfeltypen (Minimum W4).</span></li> <li><span>Sehr kleine Wesen (Größe -3) haben eine maximale Stärke von W6. Sie ziehen -3 von ihrer Robustheit und ihren Schadenswürfen (Nahkampf, Fernkampf, Magie usw.) ab. Ausrüstung für Sehr kleine Charaktere wiegt und kostet ein Viertel des angegebenen Wertes. Reduziere die Mindeststärke für Sehr kleine Rüstungen um drei Würfeltypen (Minimum W4).</span></li> <li><span>Winzige Wesen (Größe -4) haben eine maximale Stärke von W4. Sie ziehen -4 von ihrer Robustheit und ihren Schadenswürfen (Nahkampf, Fernkampf, Magie usw.) ab. Ausrüstung für Winzige Charaktere wiegt und kostet ein Zehntel des angegebenen Wertes. Reduziere die Mindeststärke für Winzige Rüstungen um vier Würfeltypen (Minimum W4).</span></li> </ul>",
+      "effects": {
+        "Zr3ti9Aoa9OFulrn": {
+          "name": "Winzling (Sehr klein, Größe -3)"
+        }
+      }
+    },
+    "asfadczz04rwMsne": {
+      "name": "Draken Ruppig",
+      "description": "<p>Draken drohen eher, statt zu schmeicheln. Sie ziehen -2 von Überredenproben ab.</p>",
+      "effects": {
+        "RbUFLfNDEUxb7P6A": {
+          "name": "Draken Ruppig"
+        }
+      }
+    },
+    "0k8ueptinuyvjSY4": {
+      "name": "Draken Hartes Haupt",
+      "description": "<p>Der Scheitel dieser Draken ermöglicht es ihnen, mit extremer Wucht Kopfstöße auszuführen. Dies zählt als Hörner und verursacht Stä+W4 Schaden. Siehe @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor03rules0.JournalEntryPage.03naturalweapo00]{Natürliche Waffen}.</p>"
+    },
+    "drehzazocsjjKH1n": {
+      "name": "Draken Langsam",
+      "description": "<p>Draken sind Langsam. Verringere ihre Bewegungsweite um -1 und ihren Sprintwürfel auf W4.</p>",
+      "effects": {
+        "6QHQ38o5rFW6JleY": {
+          "name": "Draken Langsam"
+        }
+      }
+    },
+    "4dyp74n5o2kcxn9A": {
+      "name": "Draken Stark",
+      "description": "<p>Draken sind stärker als die meisten Arten ihrer Größe. Sie beginnen mit einem W6 in Stärke statt einem W4. Das erhöht ihre maximale Stärke auf W12+1.</p>",
+      "effects": {
+        "StT8BvcSAZ85XZXu": {
+          "name": "Draken Stark"
+        }
+      }
+    },
+    "2cuwaa9fizleFAut": {
+      "name": "Draken Robustheit +2",
+      "description": "<p>Draken sind ziemlich zähe Gesellen.</p>",
+      "effects": {
+        "dJlQpymtY3xTB5ag": {
+          "name": "Draken Robustheit +2"
+        }
+      }
+    },
+    "gJzfq9abV6UPI014": {
+      "name": "Echoortung (1)",
+      "description": "<p>Der Charakter kann „sehen“, indem er Schall aussendet und das Echo empfängt. Solange er Geräusche aussenden und empfangen kann, kann er alle Beleuchtungsabzüge und bis zu 4 Punkte Abzug durch Blindheit, Unsichtbarkeit oder ähnliches ignorieren, die er durch Sicht oder Beleuchtung innerhalb von 10\" (20 Meter) erleiden würde. Kreaturen mit einem scharfen Gehör können die Rufe des Charakters hören (SL-Entscheidung).</p>"
+    },
+    "3rh6nqc3hgxW94lo": {
+      "name": "Elementare Wuchtig",
+      "description": "<p>Steinelementare ziehen -2 von Eigenschaftsproben ab, wenn sie Ausrüstungsgegenstände benutzen, die nicht speziell für sie entworfen wurden. Ausrüstung, Nahrung und Kleidung kosten das Doppelte des angegebenen Preises.</p>"
+    },
+    "jbg6eqa0i2ofMvpj": {
+      "name": "Elementare Dumm",
+      "description": "<p>Diese steinernen Elementare verarbeiten Gedanken nicht so schnell wie andere Wesen, sodass Verstandsproben -1 erleiden.</p>",
+      "effects": {
+        "DA81obKV9W2IkLhv": {
+          "name": "Elementare Dumm"
+        }
+      }
+    },
+    "5ttj8juknbcz9Es5": {
+      "name": "Elementare Verringerte Bewegungsweite",
+      "description": "<p>Steinelementare bewegen sich mit langsamen, methodischen Schritten. Verringere die Bewegungsweite um -1 und ihren Sprintwürfel um einen Würfeltyp.</p>",
+      "effects": {
+        "A6dOg21oap5pwrJH": {
+          "name": "Elementare Verringerte Bewegungsweite"
+        }
+      }
+    },
+    "j7b1rjco03WbQrGT": {
+      "name": "Elementare Größe +1",
+      "description": "<p>Elementare sind über 2 Meter groß. Füge +1 zu ihrer Robustheit hinzu.</p>",
+      "effects": {
+        "cKipSuOB76EDMXCz": {
+          "name": "Elementare Größe +1"
+        }
+      }
+    },
+    "ar24augmrzgdn9yM": {
+      "name": "Elementare Stark",
+      "description": "<p>Steinelementare sind sehr stark und legen ihr Gewicht hinter jeden Schlag. Sie beginnen mit einem W8 in Stärke. Das erhöht ihre maximale Stärke auf W12+2.</p>",
+      "effects": {
+        "NYLX09MteFSYFAis": {
+          "name": "Elementare Stark"
+        }
+      }
+    },
+    "b9jba2xmwe1ZvLec": {
+      "name": "Elementare Robust +2",
+      "description": "<p>Der steinerne Körper eines Erdelementars ist in der Lage, den Aufprall der meisten modernen Waffen abzuwehren.</p>",
+      "effects": {
+        "6FN6qT7FP6YTLC8m": {
+          "name": "Elementare Robust +2"
+        }
+      }
+    },
+    "8ZZYzWJWx8qpQneV": {
+      "name": "Lebenskraftentzug",
+      "description": "<p>Bei einer erfolgreichen Berührung oder einem erfolgreichen Angriff muss das Opfer eine Widerstandsprobe ablegen (in der Regel eine Konstitutionsprobe), oder es verliert einen Würfeltyp in dem angegriffenen Attribut.</p><p>Wenn der Angriff ein Attribut unter W4 senken würde, ist das Opfer Ausgeschaltet, bis es geheilt wird oder einen verlorenen Würfeltyp wiedererlangt (siehe unten). Wenn das angegriffene Attribut Konstitution ist, muss das Ziel am Ende seines nächsten Zuges eine Konstitutionsprobe schaffen, um nicht zu sterben.</p><p>Erholung: Wenn ein Opfer nicht getötet wird, erhält es alle 24 Stunden einen Würfeltyp zurück. Darüber hinaus kann es auch mit dem Modifikator Genesung der Macht <em>Linderung</em> geheilt werden.</p>"
+    },
+    "V5pGMOJSHfSp6nhj": {
+      "name": "Lebenskraftentzug",
+      "description": "<p>Bei einer erfolgreichen Berührung oder einem erfolgreichen Angriff muss das Opfer eine Widerstandsprobe ablegen (in der Regel eine Konstitutionsprobe), oder es verliert einen Würfeltyp in dem angegriffenen Attribut.</p><p>Wenn der Angriff ein Attribut unter W4 senken würde, ist das Opfer Ausgeschaltet, bis es geheilt wird oder einen verlorenen Würfeltyp wiedererlangt (siehe unten). Wenn das angegriffene Attribut Konstitution ist, muss das Ziel am Ende seines nächsten Zuges eine Konstitutionsprobe schaffen, um nicht zu sterben.</p><p>Erholung: Wenn ein Opfer nicht getötet wird, erhält es alle 24 Stunden einen Würfeltyp zurück. Darüber hinaus kann es auch mit dem Modifikator Genesung der Macht <em>Linderung</em> geheilt werden.</p>"
+    },
+    "gJzfq9abV6UPI015": {
+      "name": "Energiegestalt (1)",
+      "description": "<p>Der Körper des Wesens besteht aus Energie. Es hat keine lebenswichtigen Organe, ignoriert Angesagte Ziele und nimmt keinen Schaden durch Stürze, Zusammenstöße oder physische Waffen und Geschosse (es nimmt vollen Schaden durch Energiewaffen, Explosionen, arkane Angriffe etc.). Das Wesen hat eine gewisse Masse, kann aber durch alle Öffnungen mit Ausnahme von gefilterten Öffnungen (SL-Entscheidung) passen, als ob sie Schwieriges Gelände wären. Es kann keine Panzerung tragen, Waffen benutzen oder Materie manipulieren, es sei denn, es trägt einen Eindämmungsanzug.</p>"
+    },
+    "gJzfq9abV6UPI016": {
+      "name": "Zusätzliche Gliedmaßen (2)",
+      "description": "<p>Die Kreatur hat einen zusätzlichen Satz Arme (einschließlich einer zweiten Haupthand). Die Gliedmaßen können für anhaltende Aktionen wie das Halten einer Taschenlampe oder das Ringen mit einem Feind verwendet werden, sodass die anderen Gliedmaßen für andere Dinge frei bleiben. Sie können auch zwei verschiedene Zweihandwaffen führen, fügen +1 Punkt Überzahlbonus hinzu, wenn die Gliedmaßen im Nahkampf eingesetzt werden, und addieren +1 auf Athletikproben (wie Klettern und Ringen).</p>",
+      "effects": {
+        "hX7O0p2Uhz50Arhy": {
+          "name": "Zusätzliche Gliedmaßen - Athletik"
+        }
+      }
+    },
+    "9isznxf4plUalDX7": {
+      "name": "Floraner Blutlos",
+      "description": "<p>Floraner stabilisieren sich automatisch, wenn sie verbluten würden.</p>"
+    },
+    "6c87r2jr9mv50JmA": {
+      "name": "Floraner Abhängigkeit (Sonnenlicht)",
+      "description": "<p>Diese Art von pflanzlicher Lebensform muss einmal am Tag im Sonnenlicht (künstlich oder anderweitig) baden, sonst erleidet sie Erschöpfung, die zum Tod führen kann. Die Erschöpfung wird mit einer Stufe pro Stunde Sonnenschein wiederhergestellt.</p>"
+    },
+    "bdnn5fjshaoiAnO3": {
+      "name": "Floraner Anfälligkeit für Naturgewalten (Hitze/Feuer)",
+      "description": "<p>Floraner ziehen -4 von Erschöpfungsproben ab, um den Auswirkungen von Hitze zu widerstehen, und sie erleiden +4 zusätzliche Schadenspunkte durch Angriffe mit Hitze und Feuer.</p>"
+    },
+    "9re3qxd24t0zZwrl": {
+      "name": "Floraner Zäh",
+      "description": "<p>Floraner erleiden keine Wunde, wenn sie zweimal Angeschlagen werden.</p>"
+    },
+    "0g4ptdu81eus02ce": {
+      "name": "Floraner Keine lebenswichtigen Organe",
+      "description": "<p>Die Organe der Floraner sind entlang ihres seltsamen Gefäßsystems verteilt; sie erleiden keinen zusätzlichen Schaden durch Angesagte Ziele.</p>"
+    },
+    "pdt5p7x6i7jcD6CP": {
+      "name": "Floraner Geringeres Schlafbedürfnis",
+      "description": "<p>Floraner brauchen nur halb so viel Schlaf wie üblich.</p>"
+    },
+    "aw18udyewqizeBSu": {
+      "name": "Amorphe Cyberresistent",
+      "description": "<p>Es ist schwierig, Cyberware in Lebewesen aus Schlick zu implantieren. Amorphe haben das Handicap @UUID[Compendium.swade-scifi-companion.hindrances.Item.OpFWwWkOqqgCkM0o]{Kybernetische Abstoßung}.</p>"
+    },
+    "67ac8u55besWQYFd": {
+      "name": "Amorphe Amorph",
+      "description": "<p>Amorphe haben einen gelatineartigen, fast flüssigen Körper ohne lebenswichtige Organe. Vertreter der Spezies erleiden bei Stürzen oder Zusammenstößen nur halben Schaden und Angesagte Ziele richten keinen zusätzlichen Schaden gegen sie an. Sie können eine Athletikprobe als Aktion ablegen, um durch Gitter oder große Öffnungen von mindestens 2,5 cm zu schlüpfen, als wären sie Schwieriges Gelände. Risse und Ähnliches benötigen 1W6 Runden, um hindurch zu sickern, und machen den Helden Verwundbar, bis er sich neu gebildet hat.</p>"
+    },
+    "7e1bl9kzqpbocZ98": {
+      "name": "Amorphe Regeneration",
+      "description": "<p>Amorphe regenerieren sich mit einer erstaunlichen Geschwindigkeit. Sie können einmal pro Tag eine Probe auf Natürliche Heilung ablegen.</p>"
+    },
+    "g0ncw8497tw70hsb": {
+      "name": "Amorphe Schwäche",
+      "description": "<p>Da sie keine Knochen und Muskeln haben, fällt es Amorphen schwer, körperliche Kraft auszuüben. Sie ziehen -1 von Stärkeproben und Nahkampf-Schadenswürfen ab.</p>",
+      "effects": {
+        "X9oE5RreJnOociiM": {
+          "name": "Amorphe Schwäche"
+        }
+      }
+    },
+    "gJzfq9abV6UPI017": {
+      "name": "Amorph (1)",
+      "description": "<p>Diese Wesen haben einen amorphen, fast flüssigen Körper ohne lebenswichtige Organe. Sie erleiden bei Stürzen oder Zusammenstößen nur halben Schaden und Angesagte Ziele richten keinen zusätzlichen Schaden gegen sie an. Für 3 Punkte kann die Kreatur eine Athletikprobe als Aktion ablegen, um durch Gitter oder große Öffnungen zu schlüpfen, als wären sie Schwieriges Gelände. Risse und Ähnliches benötigen 1W6 Runden, um hindurch zu sickern, und machen den Helden Verwundbar, bis er sich neu gebildet hat.</p>"
+    },
+    "1x6KACO7Bjt9Iivu": {
+      "name": "Gen-Schufter Atmosphärische Abhängigkeit",
+      "description": "<p>Gen-Schufter sind darauf ausgelegt, in einer bestimmten @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03atmosphere0000#atmosphare]{Atmosphäre} zu arbeiten, die von dir bestimmt wird. Bei den anderen Atmosphären müssen sie ein Kreislaufatemgerät tragen oder jede Minute eine Konstitutionsprobe ablegen, um Erschöpfung zu vermeiden, die zum Tod führen kann.</p>"
+    },
+    "b0yPVeV4Lb0UIpS6": {
+      "name": "Gen-Schufter Fit",
+      "description": "<p>Gen-Schufter arbeiten lange Stunden unter schwierigen Bedingungen. Sie beginnen mit einer W6 Konstitution, was ihre maximale Konstitution auf W12+1 erhöht.</p>",
+      "effects": {
+        "nBQ3DsxgJySO9rEx": {
+          "name": "Gen-Schufter Fit"
+        }
+      }
+    },
+    "n4Idqo0Qc1lowHyG": {
+      "name": "Gen-Schufter Stark",
+      "description": "<p>Gen-Schufter sind ständiger körperlicher Arbeit ausgesetzt und beginnen daher mit W6 Stärke, was ihre maximale Stärke auf W12+1 erhöht.</p>",
+      "effects": {
+        "nBQ3DsxgJySO9rEx": {
+          "name": "Gen-Schufter Stark"
+        }
+      }
+    },
+    "0ew0jzj0k45qUK2K": {
+      "name": "Gen-Soldaten Kampfreflexe",
+      "description": "<p>Der „Kampf oder Fliehen“-Reflex dieser gentechnisch veränderten Soldaten ist in ihrem Nervensystem fest verdrahtet und verleiht ihnen das Talent Kampfreflexe. Sie addieren +2 auf Proben, um sich von Angeschlagen zu erholen.</p>"
+    },
+    "o3v3bchnv4luBQZf": {
+      "name": "Gen-Soldaten Schmerzresistenz",
+      "description": "<p>Nervenblocker ermöglichen es dem Soldaten zwar Schmerzen zu spüren, dämpfen aber deren Auswirkungen und verleihen ihm Schmerzresistenz. Dadurch ignoriert der Soldat 1 Punkt Wundabzüge.</p>"
+    },
+    "1tmaofghephjNrcr": {
+      "name": "Gen-Soldaten Skrupellos (schwer)",
+      "description": "<p>Gen-Soldaten sind darauf trainiert, Befehle zu befolgen und ihre Mission um jeden Preis zu erfüllen. Wenn dein Held sich aus seiner Konditionierung befreit hat, ersetze dies entweder durch Gesucht, wenn sein Arbeitgeber Rache will, oder durch Feind, wenn der Soldat in der Vergangenheit jemandem Unrecht getan hat, der ihn nun tot sehen will.</p>"
+    },
+    "ctf35perhfk0qaBd": {
+      "name": "Gen-Soldaten Robustheit +1",
+      "description": "<p>Gen-Soldaten wurden erschaffen, um einen Treffer einzustecken.</p>",
+      "effects": {
+        "Q30YpRjYNLRAtoas": {
+          "name": "Gen-Soldaten Robustheit +1"
+        }
+      }
+    },
+    "d1va44htxgraL0fO": {
+      "name": "Gen-Soldaten Ausgebildet für den Krieg",
+      "description": "<p>Diese Soldaten haben wenig praktisches Wissen über das Leben außerhalb des Militärs. Sie ziehen -4 von Allgemeinwissenproben ab.</p>",
+      "effects": {
+        "ztpNo8EYyYsg5uRg": {
+          "name": "Gen-Soldaten Ausgebildet für den Krieg"
+        }
+      }
+    },
+    "gJzfq9abV6UPI018": {
+      "name": "Schärfere Sinne (3)",
+      "description": "<p>Der Charakter erhält jedes Mal einen der folgenden geschärften Sinne, wenn er diese Eigenart wählt: </p><ol><li><p><strong>Adleraugen:</strong> Der Charakter kann das Kleingedruckte in einer Entfernung von bis zu 1,5 km lesen. Dies reduziert Entfernungsabzüge um -1. </p></li><li><p> <strong>Gehör:</strong> Der Charakter kann ein Flüstern bis zu 1,5 km weit hören, wenn er weiß, dass er darauf achten muss. Außerdem erhält er +2 auf Wahrnehmungsproben, die auf Gehör basieren. </p></li><li><p> <strong>Geruch:</strong> Ein geschärfter Geruchssinn gibt dem Helden +2 auf Überlebensproben, um Spuren zu lesen, wenn das Ziel einen Geruch hatte und die Spur nicht älter als einen Tag ist.</p></li></ol>"
+    },
+    "GQBu41d1jOfuJrom": {
+      "name": "Heiße Kartoffel",
+      "description": "<p><strong>Heiße Kartoffel:</strong> Wegen der Verzögerung der Explosion einer Granate kann ein Charakter (und nur einer) im Sprengradius versuchen, sie aufzuheben und zurückzuwerfen, ehe sie explodiert. Dies erfordert eine Athletikprobe mit -4 als freie Aktion (oder -2, wenn der Charakter eine Aktion aufgespart hatte, was aber seine aufgesparte Aktion verbraucht). Ein Fehlschlag bedeutet, dass sie explodiert, bevor er sie werfen kann, und Schaden verursacht, als wäre sie mit einer Steigerung geworfen worden (falls nicht bereits geschehen).</p><p></p><p>Referenz @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor02gear00.JournalEntryPage.02grenadestabl00#mehr-zu-granaten]{Mehr über Granaten}.</p>"
+    },
+    "gJzfq9abV6UPI019": {
+      "name": "Hülle (1)",
+      "description": "<p>Das Wesen bewohnt einen anderen Körper (die „Hülle“), der entweder genommen, gekauft oder gefunden wurde. Der Charakter kann sich nicht von der Hülle trennen. Nimm diese Fähigkeit und erschaffe die Hülle ganz normal. Wähle Untot (siehe unten), wenn die Hülle im Grunde ein Zombie ist.</p><p>Die neurale Verbindung zwischen Wirt und Hülle ist immer etwas abgedämpft, sodass das Wesen 1 Punkt Wundabzüge ignoriert.</p><p>Wenn der Charakter durch den Tod seiner Hülle nicht vernichtet wird (SL-Entscheidung je nach Art des erlittenen Schadens), kann er innerhalb von 24 Stunden einen neuen Wirtskörper wählen. Was dafür Voraussetzung ist, hängt von der Ausprägung ab: ein Parasit kann einfach auf einen neuen Wirt übertragen werden oder eine Operation benötigen, während ein Energiewesen mit einem Gerät herausgezogen werden kann oder einfach sein eigenes Bewusstsein überträgt. Der neue Wirtskörper kann anders aussehen, hat aber die gleichen Werte, wenn du diese Version der Fähigkeit Hülle benutzt. Wenn du einen „parasitären“ Charakter erschaffen willst, der leichter den Körper wechseln kann, erschaffe das parasitäre Wesen und benutze stattdessen die Regeln für @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03transhumanis00]{Transhumanismus}.</p>"
+    },
+    "3ylwg1e9gziK7lDG": {
+      "name": "Insektoide Rundumsicht",
+      "description": "<p>Die Facettenaugen der Insektoiden ermöglichen ihnen ein ungehindertes Sichtfeld. Ignoriere 1 Punkt Überzahlbonus.</p>"
+    },
+    "hbf5u7e3e4proJvg": {
+      "name": "Insektoide Panzerung +2",
+      "description": "<p>Diese Wesen haben ein Exoskelett aus dickem Chitin.</p>",
+      "effects": {
+        "UPZt7Q9nIzpEUBky": {
+          "name": "Insektoide Panzerung +2"
+        }
+      }
+    },
+    "9lyrs3fieqdcvi3G": {
+      "name": "Insektoide Kann nicht sprechen",
+      "description": "<p>Insektoide haben keine Stimmbänder und können normalerweise nur mit Angehörigen ihrer eigenen Art kommunizieren. Sie können jedoch andere typische Sprachen hören und verstehen und können über elektronische Geräte wie den Universalübersetzer kommunizieren.</p>"
+    },
+    "9xadbb3b7ptAy9iZ": {
+      "name": "Insektoide Klauen",
+      "description": "<p>Diese Art von Insektoiden hat Klauen, die Stä+W4, PB 2 Schaden anrichten.</p>"
+    },
+    "fbuvj2jj1dtlWVUD": {
+      "name": "Insektoide Gemeinschaft",
+      "description": "<p>Insekten haben sich aus Schwärmen entwickelt. Sie fügen +2 zu Willenskraftproben hinzu, wenn sie sich im Umkreis von 12\" (24 Meter) von anderen ihrer Art befinden.</p>",
+      "effects": {
+        "cS42QdWb4hy9YBC8": {
+          "name": "Insektoide Gemeinschaft"
+        }
+      }
+    },
+    "1zme1otein2O4sbv": {
+      "name": "Insektoide Außenseiter (leicht)",
+      "description": "<p>Alles, von den Angewohnheiten der Insektoiden bis hin zu ihrer bienenstockartigen Mentalität, ist den meisten anderen Wesen fremd. Sie haben das Handicap Außenseiter (leicht).</p>"
+    },
+    "ahjkep6q81b7wLmO": {
+      "name": "Insektoide Trennungsangst",
+      "description": "<p>Insektoide sind Schwarmwesen und kommen normalerweise nicht gut allein zurecht. Wenn sich keine anderen Insektoiden in Sichtweite befinden, erleidet der Charakter -2 auf Willenskraftproben.</p>",
+      "effects": {
+        "pQmukwJbRYUZfU0g": {
+          "name": "Insektoide Trennungsangst"
+        }
+      }
+    },
+    "gJzfq9abV6UPI020": {
+      "name": "Interface (1)",
+      "description": "<p>Das Wesen kann sich direkt mit elektronischen Geräten verbinden und addiert +2 zu Elektronik- und Hackenproben, wenn es ein Gerät benutzt, mit dem es sich verbinden kann.</p>"
+    },
+    "gJzfq9abV6UPI021": {
+      "name": "Unsichtbarkeit (1)",
+      "description": "<p>Die Wesen sind für 4 Punkte durchsichtig (-2 zum Erblicken oder Angreifen) oder für 8 Punkte fast völlig unsichtbar (-4 zum Erblicken oder Angreifen). Die Fähigkeit hat keinen Einfluss auf getragene oder mitgeführte Gegenstände. Das Tragen von Ausrüstung reduziert den Abzug um -2 Punkte, das Tragen von Kleidung oder Panzerung um -4 Punkte. Umwelteinflüsse wie Regen, Rauch oder schlammige Fußspuren können ebenfalls einen Teil des Abzugs aufheben (SL-Entscheidung).</p>"
+    },
+    "SnLs8o5znJMYvQeP": {
+      "name": "Springer",
+      "description": "<p>Kreaturen mit dieser Fähigkeit verdoppeln ihre normalen Sprungdistanzen. Viele haben auch die Fähigkeit Anspringen (+4 Schaden statt +2 bei einem Rücksichtslosen Angriff, siehe <em>Savage Worlds</em>).</p>"
+    },
+    "kkwvs5krftE88RZU": {
+      "name": "Wechselbälger Cyberresistent",
+      "description": "<p>Die Physiologie der Wechselbälger verträgt sich nicht gut mit Cyberware. Sie haben das Handicap @UUID[Compendium.swade-scifi-companion.hindrances.Item.OpFWwWkOqqgCkM0o]{Kybernetische Abstoßung}.</p>"
+    },
+    "kl25nvbt0pbfr1hH": {
+      "name": "Wechselbälger Keine lebenswichtigen Organe",
+      "description": "<p>Wechselbälger können die Position ihrer lebenswichtigen Organe verändern, was sie schwer angreifbar macht. Angesagte Ziele richten keinen zusätzlichen Schaden gegen sie an.</p>"
+    },
+    "06po3tk7pr8CXpt5": {
+      "name": "Wechselbälger Außenseiter (leicht)",
+      "description": "<p>Die Gesellschaften in der ganzen Galaxis misstrauen Wechselbälgern. Sie haben das Handicap Außenseiter (leicht).</p>"
+    },
+    "552jdmwpbxytpHij": {
+      "name": "Wechselbälger Gestaltwandeln",
+      "description": "<p>Als begrenzte Aktion kann der Wechselbalg das Aussehen eines anderen Wesens innerhalb von 2 Größepunkten annehmen. Sie gewinnen oder verlieren dabei keine Wunden, wenn sie die Größenkategorie wechseln. Um ein bestimmtes Individuum zu duplizieren, muss der Wechselbalg das Ziel berühren und eine Verstandsprobe ablegen. Bei Erfolg sieht der Wechselbalg wie das Ziel aus. Bei einer Steigerung erhält er auch oberflächliche Erinnerungen, Stimme, Fingerabdrücke, Netzhautmuster usw.</p>"
+    },
+    "TewT3UIZi95YE9rH": {
+      "name": "Geistlos",
+      "description": "<p>Diese Kreatur ist immun gegen <em>Marionette</em>, Einschüchtern, Provozieren und alle Versuche, sie mit Fähigkeiten zu manipulieren, die ihren Verstand herausfordern.</p>"
+    },
+    "gJzfq9abV6UPI022": {
+      "name": "Mods (1)",
+      "description": "<p>Die Spezies hat drei Mods für Roboter (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom06robots.JournalEntryPage.06customrobots00#eigene-roboter]{Eigene Roboter}), plus oder minus ihrer Größe. Jeder installierte Mod muss normal gekauft werden.</p>"
+    },
+    "tyFC440W1pywE7Aa": {
+      "name": "Dunkelsicht",
+      "description": "<p>Einige Kreaturen fühlen sich in den dunkelsten Tiefen der Nacht wohl oder in unterirdischen Höhlen und Gewölben. Kreaturen mit Dunkelsicht ignorieren alle Beleuchtungsabzüge.</p>"
+    },
+    "gJzfq9abV6UPI023": {
+      "name": "Keine Hände (1)",
+      "description": "<p>Die Spezies hat keine Hände oder Finger. Sie können keine Ausrüstung benutzen, die nicht speziell für ihre Spezies entwickelt wurde. Kleidung und Panzerungen können ihnen angelegt werden, aber nur die einfachsten Kleidungsstücke können sie selbst aus- oder anziehen.</p>"
+    },
+    "lfm4FKTYWZFFxh5d": {
+      "name": "Schlick",
+      "description": "<p>Kreaturen, die eigentlich Kolonien von Millionen unabhängiger mikroskopischer Lebewesen sind, wie z. B. Schleime, ignorieren Abzüge für <em>Unsichtbarkeit</em> und alle Beleuchtungsabzüge; sie müssen nicht schlafen und sind immun gegen Angesagte Ziele, Gift, Lähmung, <em>Schlummer</em>, Betäuben, <em>Blenden</em>, Einschüchtern, Provozieren und <em>Marionette</em>.</p>"
+    },
+    "91jkhozzxso4polb": {
+      "name": "Orakel Gefahrensinn",
+      "description": "<p>Alle Orakel haben das Talent Sechster Sinn.</p>"
+    },
+    "49qxj0w15zyC57QZ": {
+      "name": "Orakel Zerbrechlich",
+      "description": "<p>Die meisten Orakel haben einen leichten Körperbau, weswegen sie -1 von ihrer Robustheit abziehen.</p>",
+      "effects": {
+        "5tzzKeOxMfWxrvs9": {
+          "name": "Orakel Zerbrechlich"
+        }
+      }
+    },
+    "40mz54tk4ipRbBNs": {
+      "name": "Orakel Telepathie",
+      "description": "<p>Orakel können mit jeder intelligenten Lebensform im Umkreis von 12\" (24 Meter) mental kommunizieren, unabhängig von der Sprache.</p>"
+    },
+    "TgY7dvvUeERky1e7": {
+      "name": "Rudeltaktiken",
+      "description": "<p>Die Kreatur addiert ihren Überzahlbonus nicht nur wie üblich auf Kämpfen, sondern auch auf ihre Schadenswürfe.</p>"
+    },
+    "qeladZ6Utrow35pj": {
+      "name": "Giftige Berührung (1)",
+      "description": "<p>Bei einem erfolgreichen unbewaffneten Angriff muss das Ziel eine Konstitutionsprobe ablegen oder die Auswirkungen von Leichtem Gift erleiden. Der Charakter kann eine „konzentrierte“ Dosis seines Gifts verabreichen, wodurch das Ziel einen Abzug von -2 auf seine Konstitutionsprobe erleidet, aber die giftige Kreatur erleidet dadurch Erschöpfung. Ein Wesen mit dieser Fähigkeit kann immer wählen, ob es seine giftige Berührung einsetzen will oder nicht. </p><p></p><p>Für +2 Punkte kann der Charakter sein Gift auf ein bis zu 12 Meter entferntes Ziel spucken oder auf andere Weise schleudern. Dies setzt eine Athletikprobe als begrenzte Aktion voraus. Ein Wesen mit dieser Fähigkeit kann die Wirksamkeit seines Giftes für die folgenden zusätzlichen Kosten verändern: K. O. +1 Punkt, Lähmend +2 Punkte, Tödlich +3 Punkte.</p>"
+    },
+    "nkEUbPWKGbkZcKWM": {
+      "name": "Giftige Berührung (1) (spucken oder schleudern)",
+      "description": "<p>Bei einem erfolgreichen unbewaffneten Angriff muss das Ziel eine Konstitutionsprobe ablegen oder die Auswirkungen von Leichtem Gift erleiden. Der Charakter kann eine „konzentrierte“ Dosis seines Gifts verabreichen, wodurch das Ziel einen Abzug von -2 auf seine Konstitutionsprobe erleidet, aber die giftige Kreatur erleidet dadurch Erschöpfung. Ein Wesen mit dieser Fähigkeit kann immer wählen, ob es seine giftige Berührung einsetzen will oder nicht. </p><p></p><p>Für +2 Punkte kann der Charakter sein Gift auf ein bis zu 12 Meter entferntes Ziel spucken oder auf andere Weise schleudern. Dies setzt eine Athletikprobe als begrenzte Aktion voraus. Ein Wesen mit dieser Fähigkeit kann die Wirksamkeit seines Giftes für die folgenden zusätzlichen Kosten verändern: K. O. +1 Punkt, Lähmend +2 Punkte, Tödlich +3 Punkte.</p>"
+    },
+    "uNNKebt1i52FlWJK": {
+      "name": "Psi-Biest",
+      "description": "<p>Psi-Biester sind normale Tiere, die Psionik oder psionikähnliche Mächte einsetzen. Wende die folgende Schablone auf die betreffende Kreatur an, um den gewünschten Effekt zu erzielen. </p><p><strong>Attribute</strong>: Verstand +1 Würfeltyp, Willenskraft +1 Würfeltyp </p><p><strong>Fertigkeiten:</strong> Psionik W8 </p><p><strong>Spezialfähigkeiten:</strong> Psionik: Alle Psi-Biester verfügen über 15 Machtpunkte. Zusätzlich haben sie eine der folgenden psionischen Fähigkeiten. </p><ul><li><p>Fleischfresser (Lauerer): Diese Bestie greift ihre Beute mit der Macht Teleportation aus dem Hinterhalt an. </p></li><li><p>Fleischfresser (Köder): Das Ding hat die Macht Marionette. Das kann ein Sirenengesang als Köder sein oder erfordert, dass die Bestie Augenkontakt mit ihrer Beute aufnimmt. </p></li><li><p>Fleischfresser (Geschwindigkeitsjäger): Die Bestie hat eine erhöhte Bewegungsweite und verfügt über die Macht Beschleunigung. </p></li><li><p>Fleischfresser (Heimlichkeitsjäger): Diese Jäger kommen mit der Macht Unsichtbarkeit an ihre Beute heran. </p></li><li><p>Fleischfresser (Betäuber): Die Bestie frisst ihre Beute am liebsten lebendig. Sie hat die Macht Betäuben. </p></li><li><p>Pflanzenfresser (Panzerung): Hat zusätzliche Panzerung und die Macht Ablenken. </p></li><li><p>Pflanzenfresser (Furchteinflößend): Das Biest sendet telepathische Signale aus, die Raubtiere in Panik versetzen. Es hat die Macht Furcht. </p></li><li><p>Pflanzenfresser (Überlebenskünstler): Überlebenskünstler verlassen sich auf ihre Bewegungsweite, um Raubtieren zu entkommen, und erhalten einen Schub durch die Macht Beschleunigung.</p></li></ul>",
+      "effects": {
+        "es9OBhQfzUjhwFqs": {
+          "name": "Psi-Biest"
+        }
+      }
+    },
+    "1znomvvc9ob4wH0f": {
+      "name": "Vierarmige Zusätzliche Aktion",
+      "description": "<p>Vierarmige haben vier Arme und ignorieren jede Runde 2 Punkte körperliche Abzüge für Mehrfachaktionen.</p>"
+    },
+    "5y55f6d41blHzohZ": {
+      "name": "Vierarmige Volksfeind",
+      "description": "<p>Vierarmige befinden sich in ständigem Konflikt mit einer relativ gewöhnlichen Spezies oder Kultur in deinem Setting.</p>"
+    },
+    "7j5s2pkvivhd0hR3": {
+      "name": "Vierarmige Zusätzliche Gliedmaßen",
+      "description": "<p>Die Kreatur hat einen zusätzlichen Satz Arme (einschließlich einer zweiten Haupthand). Die Gliedmaßen können für anhaltende Aktionen verwendet werden, sodass die anderen Gliedmaßen für andere Dinge frei bleiben. Wenn Vierarmige im Nahkampf mehrere Waffen gleichzeitig einsetzen, erhalten sie +1 Punkt Überzahlbonus, und sie addieren +1 auf Athletikproben, wenn sie ihre zusätzlichen Gliedmaßen einsetzen (z.B. beim Klettern oder Ringen).</p>",
+      "effects": {
+        "RzHhz4cEvr0Z7pjQ": {
+          "name": "Vierarmige Zusätzliche Gliedmaßen"
+        }
+      }
+    },
+    "5j0a0rhnagdU6PwH": {
+      "name": "Vierarmige Zerbrechlich",
+      "description": "<p>Vierarmige sind oft von schlanker Statur, weswegen sie -1 von ihrer Robustheit abziehen müssen.</p>",
+      "effects": {
+        "FRWn8igrkubKOrhv": {
+          "name": "Vierarmige Zerbrechlich"
+        }
+      }
+    },
+    "0bwoj1bu9h9ImQon": {
+      "name": "Vierarmige Dünnhäutig",
+      "description": "<p>Vierarmige sind notorisch hitzköpfig. Sie ziehen -4 ab, wenn sie Provozieren widerstehen.</p>"
+    },
+    "09lba8ev58tyIxlf": {
+      "name": "Racker Volksfeind (Insektoide)",
+      "description": "<p>Diese Beispiel-Racker waren über Generationen hinweg Beute von gefräßigen Insektoiden und sie empfinden deshalb eine tief verwurzelte Furcht oder sogar Hass gegenüber diesen Kreaturen. Sie ziehen -2 von Überredenproben ab, wenn sie mit Insektoiden zu tun haben, und können schon bei geringer Provokation feindselig werden.</p>",
+      "effects": {
+        "7aGiXTcenviVTVdr": {
+          "name": "Racker Volksfeind (Insektoide)"
+        }
+      }
+    },
+    "9kzzel16bmv435fw": {
+      "name": "Racker Winzlinge",
+      "description": "<p>Die meisten Racker sind etwa 40 cm groß, wodurch sie Größe -3 (sehr klein) haben. Sie ziehen -3 von ihrer Robustheit ab und ihre maximale Stärke ist W6. Siehe @UUID[Compendium.swade-scifi-companion.abilities.Item.RHlPApmVT5pc1lzt]{Winzling} für weitere Informationen.</p>",
+      "effects": {
+        "7gv09q6fiGMuSkRo": {
+          "name": "Racker Winzlinge"
+        }
+      }
+    },
+    "4etdb8tklgfqlDdo": {
+      "name": "Racker High Tech (schwer)",
+      "description": "<p>Racker sind mit der „kruden“ Technologie anderer Wesen nicht vertraut. Sie haben das Handicap High Tech, das -4 von Elektronik- oder Hackenproben abzieht, wenn sie Geräte aus anderen Kulturen als ihrer eigenen benutzen.</p>"
+    },
+    "kxl2arg3zzIf7sOq": {
+      "name": "Racker Verringerte Bewegungsweite",
+      "description": "<p>Racker haben kurze Beine und eine kurze Statur. Verringere ihre Bewegungsweite um -1 und ihren Sprintwürfel um einen Würfeltyp.</p>",
+      "effects": {
+        "esXXnfo5eJjae6s3": {
+          "name": "Racker Verringerte Bewegungsweite"
+        }
+      }
+    },
+    "0s003dj0pmw5ly7t": {
+      "name": "Racker Willensstark",
+      "description": "<p>Racker bleiben im Angesicht der Gefahr unerschütterlich. Sie beginnen mit einem W6 in Willenskraft anstelle eines W4. Das erhöht die maximale Willenskraft auf W12+1.</p>",
+      "effects": {
+        "o1PlwjU0nFuXKRjz": {
+          "name": "Racker Willensstark"
+        }
+      }
+    },
+    "060G3YxUdjMOb7oK": {
+      "name": "Zerfleischen",
+      "description": "<p>Einige Kreaturen haben besonders brutale Klauen oder Waffen. Opfer, die von einem zerfleischenden Angriff Angeschlagen werden oder eine Wunde erleiden, bluten und müssen zu Beginn ihres nächsten Zuges als freie Aktion eine Konstitutionsprobe ablegen.</p><p>Ein Fehlschlag verursacht eine Wunde, und das Opfer muss im nächsten Zug eine weitere Konstitutionsprobe ablegen. Ein Erfolg bedeutet, dass das Opfer keine Wunde erleidet, aber dennoch im nächsten Zug eine Konstitutionsprobe ablegen muss. Eine Steigerung beendet die Blutung, und keine weiteren Würfe sind wegen dieses Angriffs nötig.</p><p>Eine erfolgreiche Probe mit Heilen oder Heilung stillt die Blutung ebenfalls.</p>"
+    },
+    "gJzfq9abV6UPI025": {
+      "name": "Abstoßend (1)",
+      "description": "<p>Die Spezies hat einen Geruch, ein Aussehen oder eine Angewohnheit, die Wesen der meisten anderen Kulturen abstößt. @UUID[Compendium.swade-core-rules.swade-tables.RollTable.e707wy1vJIbDHqIt]{Reaktionen} sind immer entweder Unfreundlich oder werden auf 1W6 statt 2W6 gewürfelt, wenn sie zufällig bestimmt werden. Ein Wurf von 1 wird als Feindselig behandelt, und dem unglücklichen Wesen wird zudem körperlich übel.</p>"
+    },
+    "8tmna7riaa7qPxT3": {
+      "name": "Parasiten Gemeinschaft",
+      "description": "<p>Parasiten sind Teil eines komplexen sozialen Konstrukts. Sie erhalten einen Bonus von +2 auf Willenskraftproben, wenn sich andere Angehörige ihrer Spezies in einem Umkreis von 12\" (24 Meter) befinden.</p>",
+      "effects": {
+        "RSYSlyMOON689nq6": {
+          "name": "Parasiten Gemeinschaft"
+        }
+      }
+    },
+    "6enmkng1a3q3IQya": {
+      "name": "Parasiten Hülle",
+      "description": "<p>Der Parasit kann sich in einen anderen Körper einnisten, wenn er die Zerstörung der Hülle überlebt und innerhalb von 24 Stunden ein neuer Körper verfügbar ist.</p>"
+    },
+    "1s0c1ejfo3cSj4rb": {
+      "name": "Parasiten Außenseiter (leicht)",
+      "description": "<p>Parasiten werden häufig verachtet, und andere können feindselig werden, wenn die Parasiten jemanden „reiten“, den sie kennen. Sie haben das Handicap Außenseiter (leicht).</p>"
+    },
+    "gJzfq9abV6UPI026": {
+      "name": "Roboter (1)",
+      "description": "<p>Das Wesen ist ein mechanisches und elektronisches Wesen, das von anderen erschaffen wurde. Roboter atmen nicht, sind immun gegen Krankheiten und Gifte, ignorieren Dekompression und Hintergrundstrahlung. Roboter haben eine bestimmte Anzahl von Mods, die von ihrer Größe abhängen (aber sie müssen trotzdem die Kosten für die Ausrüstung bezahlen, siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom06robots.JournalEntryPage.06customrobots00#eigene-roboter]{Eigene Roboter}). Kybernetik kann installiert werden (falls im Setting vorhanden), wobei jeder Stress-Punkt als ein Mod gezählt wird. Roboter können keine Proben auf Natürliche Heilung ablegen, müssen repariert statt geheilt werden (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom06robots.JournalEntryPage.06playingarobo00#roboter-spielen]{Roboter spielen}) und ignorieren die Goldene Stunde für Wunden.</p>"
+    },
+    "g0x1hlj2bv5NYa4X": {
+      "name": "Roboter Asimov-Schaltungen",
+      "description": "<p>Roboter dürfen empfindungsfähigen Wesen keinen Schaden zufügen. Dadurch erhalten sie das Handicap Pazifist (schwer).</p>"
+    },
+    "7rk6mc2lcpgMGZbh": {
+      "name": "Roboter Konstrukt",
+      "description": "<p>Roboter atmen nicht, sind immun gegen Krankheiten und Gifte, ignorieren Dekompression und Hintergrundstrahlung, haben eine Anzahl von Mods, die von ihrer Größe abhängt (müssen aber trotzdem für sie bezahlen), können keine natürlichen Heilungsproben ablegen, ignorieren die Goldene Stunde und müssen repariert statt geheilt werden. Weitere Informationen findest du unter @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom06robots.JournalEntryPage.06playingarobo00]{Roboter spielen}.</p>"
+    },
+    "b8ntkivpdkiiugv2": {
+      "name": "Roboter Programmiert",
+      "description": "<p>Roboter wurden erschaffen, um zu dienen, sei es nun für eine Aufgabe, ein Wesen oder eine Organisation. Sie haben das Handicap Programmiert und werden ihr Bestes tun, um diese Aufgaben zu erfüllen.</p>"
+    },
+    "gJzfq9abV6UPI027": {
+      "name": "Trennungsangst (1)",
+      "description": "<p>Die Mitglieder der Spezies brauchen andere ihrer Art in unmittelbarer Nähe, um ungehindert zu funktionieren. Sie ziehen -2 von Willenskraftproben ab, wenn sich keine anderen Wesen der gleichen Art in Sichtweite befinden.</p>",
+      "effects": {
+        "syNdryAzrWdEs6d0": {
+          "name": "Trennungsangst"
+        }
+      }
+    },
+    "gJzfq9abV6UPI028": {
+      "name": "Gestaltwandeln (1)",
+      "description": "<p>Als begrenzte Aktion können Angehörige dieser Spezies das Aussehen eines anderen Wesens innerhalb von 2 Größe-Punkten annehmen. Sie gewinnen oder verlieren dabei keine Wunden, wenn sie die Größenkategorie wechseln. Um ein bestimmtes Individuum zu duplizieren, muss der Gestaltwandler das Ziel berühren und eine Verstandsprobe ablegen. Bei Erfolg sieht der Wechselbalg wie das Ziel aus. Bei einer Steigerung erhält er auch oberflächliche Erinnerungen, Stimme, Fingerabdrücke, Netzhautmuster usw.</p>"
+    },
+    "6dlslk1l7qoL8Oaa": {
+      "name": "Hirte Aura der Tapferkeit",
+      "description": "<p>Eine Aura des Glaubens und der Hoffnung umgibt den Hirten. Verbündete im Umkreis von 10\" (20 Meter) werden inspiriert und erhalten +1 zu Furchtproben und ziehen 1 von den Ergebnissen der Furchttabelle ab.</p>",
+      "effects": {
+        "0H12Yxh1Q9jSpiHc": {
+          "name": "Aura der Tapferkeit (gegen Furcht)"
+        }
+      }
+    },
+    "94sx9ahv0aaKrJHn": {
+      "name": "Wandler Interner Fokus",
+      "description": "<p>Wandler manipulieren ihren eigenen Körper, daher haben alle ihre Mächte die Einschränkung Persönlich statt der angegebenen Reichweite und können andere nicht beeinflussen. Dadurch erhalten sie aber nicht den Bonus durch die Einschränkung Persönlich.</p>"
+    },
+    "6ocszkiz7dlLRz78": {
+      "name": "Wandler Regeneration (Langsam)",
+      "description": "<p>Langsam: Wandler können einmal pro Tag eine Probe auf Natürliche Heilung ablegen.</p>"
+    },
+    "gJzfq9abV6UPI029": {
+      "name": "Krankheitsanfällig (1)",
+      "description": "<p>Mitglieder der Spezies sind extrem anfällig für Krankheiten. Sie erleiden einen Abzug von -2 auf jede Konstitutionsprobe zur Abwehr oder Genesung von Krankheiten. Für -2 Punkte müssen Charaktere jedes Mal eine Konstitutionsprobe ablegen, wenn sie eine Verwundung erleiden. Wenn der Wurf misslingt, haben sie sich mit einer @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor04theadv.JournalEntryPage.04disease0000000]{Schwächenden Krankheit} infiziert.</p>"
+    },
+    "gJzfq9abV6UPI030": {
+      "name": "Weltraumreisender (1)",
+      "description": "<p>Die Wesen können im Weltraum ohne künstliche Hilfsmittel überleben. Sie haben die Eigenart @UUID[Compendium.swade-core-rules.swade-racial-abilities.Item.BREAsFXsFJvZsIwc]{Muss nicht atmen} und ignorieren die Auswirkungen von Dekompression und Hintergrundstrahlung. Dies verleiht ihnen keine anderen Umweltresistenzen.</p>"
+    },
+    "gJzfq9abV6UPI031": {
+      "name": "Stabiler Stand (1)",
+      "description": "<p>Die Art hat mehrere Beine, einen schlangenförmigen Körper oder sogar seltsame Gliedmaßen, die wie ein Kettenfahrzeug funktionieren. Sie ignorieren den Effekt von Schwierigem Gelände.</p>"
+    },
+    "gJzfq9abV6UPI032": {
+      "name": "Betäuben (1)",
+      "description": "<p>Die Spezies verfügt über Elektroschocks, leichte Gifte oder sogar einen psychischen Peitscheneffekt. Wenn der Charakter einen Gegner mit einem unbewaffneten Angriff trifft, egal ob er Schaden verursacht oder nicht, muss dem Ziel eine Konstitutionsprobe gelingen oder es wird Betäubt. Der Angreifer kann seine Fähigkeit für eine Stufe Erschöpfung fokussieren, wodurch das Ziel -2 von seiner Konstitutionsprobe abziehen muss.</p>"
+    },
+    "kowIR8T0EhFKG4du": {
+      "name": "Betäuben (1)",
+      "description": "<p>Die Spezies verfügt über Elektroschocks, leichte Gifte oder sogar einen psychischen Peitscheneffekt. Wenn der Charakter einen Gegner mit einem unbewaffneten Angriff trifft, egal ob er Schaden verursacht oder nicht, muss dem Ziel eine Konstitutionsprobe gelingen oder es wird Betäubt. Der Angreifer kann seine Fähigkeit für eine Stufe Erschöpfung fokussieren, wodurch das Ziel -2 von seiner Konstitutionsprobe abziehen muss.</p>"
+    },
+    "77Rq228S2e2NJCCa": {
+      "name": "Verschlingen",
+      "description": "<p>Bei einem erfolgreichen Biss-Angriff muss das Opfer erfolgreich Wegspringen oder wird ganz verschlungen. Am Ende der nachfolgenden Züge der Kreatur muss jeder, der verschlungen wurde, eine um -2 erschwerte Konstitutionsprobe ablegen oder erleidet durch die zerquetschende Speiseröhre und die saure Galle eine Wunde. Dies wird so lange fortgesetzt, bis die Opfer befreit sind oder sterben.</p><p>Wenn die Kreatur von innen Angeschlagen wird oder eine Wunde erleidet (wobei ihre Panzerung ignoriert wird!), erhält jeder im Inneren eine sofortige Athletikprobe, um zu entkommen. Wenn das Monster von außen Angeschlagen wird oder eine Wunde erleidet, erleidet der Fluchtversuch -2.</p><p>Angemessenes Herausfordern (SL-Entscheidung, wie z. B. Pfeffer in der Nase, extreme Übelkeit durch einen Zaubereffekt oder Gift etc.) kann die Kreatur dazu bringen zu husten, niesen oder sich zu erbrechen. Dadurch erhalten alle im Inneren eine Athletikprobe, um zu entkommen.</p>"
+    },
+    "2jxvp396x7eYioh3": {
+      "name": "Synthetische Wesen Keine Selbstheilung",
+      "description": "<p>Synths können keine Proben auf Natürliche Heilung ablegen, aber sie können normal geheilt werden.</p>"
+    },
+    "8y9cs1wa0eoeaXNW": {
+      "name": "Synthetische Wesen Immunität gegen Krankheiten und Gifte",
+      "description": "<p>Das quasibiologische System eines Synths ist immun gegen Gifte und Krankheitserreger.</p>"
+    },
+    "m4ypfl67u1FIF41Q": {
+      "name": "Synthetische Wesen Programmiert",
+      "description": "<p>Synths wurden erschaffen, um zu dienen, sei es nun für eine Aufgabe, ein Wesen oder eine Organisation. Sie haben das Handicap Programmiert und werden ihr Bestes tun, um diese Aufgaben zu erfüllen.</p>"
+    },
+    "9757kkkqe3tD6uLi": {
+      "name": "Synthetische Wesen Weltraumreisender",
+      "description": "<p>Der Synth atmet nicht (obwohl er es zu tun scheint, damit er lebensechter wirkt) und er ignoriert die Auswirkungen von Dekompression und Hintergrundstrahlung.</p>"
+    },
+    "gJzfq9abV6UPI033": {
+      "name": "Telepathie (1)",
+      "description": "<p>Die Spezies kann mit jeder intelligenten Lebensform im Umkreis von 12\" (24 Meter) mental kommunizieren, unabhängig von der Sprache.</p>"
+    },
+    "gJzfq9abV6UPI034": {
+      "name": "Tentakel (2)",
+      "description": "<p>Das Wesen hat Tentakel, die +2 auf Ringenproben addieren. Für 4 Punkte erhalten Charaktere dieser Abstammung zwei Tentakel-Aktionen (siehe @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor06bestia.JournalEntryPage.06specialabili28]{Savage Worlds} ).</p>"
+    },
+    "Cdgkc4teZqTV6fE8": {
+      "name": "Trampeln",
+      "description": "<p>Große Kreaturen können über kleinere Opfer hinwegtrampeln, wenn sie sich mindestens 5\" (10 Meter) in gerader Linie bewegen. Das ist jedoch nur möglich, wenn ihre Feinde mindestens zwei Größenkategorien kleiner sind. Siehe die Beschreibung der Kreatur für alle besonderen Effekte.</p><p>Jeder in der Bahn der Kreatur muss Wegspringen oder erleidet den angegebenen Schaden. Die niedergetrampelten Gegner können einen Angriff gegen die Kreatur ausführen, nachdem sie vorbeigezogen ist, wenn sie es wollen (siehe <strong>Zurückziehen aus dem Nahkampf</strong> in <em>Savage Worlds</em>), es sei denn, sie besitzt Rückzug oder eine ähnliche Fähigkeit.</p>"
+    },
+    "gJzfq9abV6UPI035": {
+      "name": "Untot (1)",
+      "description": "<p>Die Wesen sind untot oder haben eine Physiologie, die ähnlich genug ist, um es so zu nennen. Sie haben +2 Robustheit, +2 um sich von Angeschlagen zu erholen, erleiden keinen zusätzlichen Schaden durch Angesagte Ziele, ignorieren 1 Punkt Wundabzüge, atmen nicht und sind immun gegen Krankheiten und Gift.</p>",
+      "effects": {
+        "rj1JKO8r0JXyd1K6": {
+          "name": "Untot"
+        }
+      }
+    },
+    "HcsSAcveyRZKBFf1": {
+      "name": "Unaufhaltsam",
+      "description": "<p>Die Kreatur verfügt über einen starken Willen, magischen Schutz oder einen massigen Körper. Sie erleidet maximal eine Wunde pro Angriff, unabhängig davon, wie viele Wunden er normalerweise verursachen würde (nachdem auf Schaden wegstecken gewürfelt wurde).</p><p>Bestimmte Schwächen oder magische Gegenstände könnten diese Fähigkeit ignorieren, ebenso wie ein Angreifer, der einen Joker als Aktionskarte gezogen hat.</p>"
+    },
+    "16e1yi1cbzcX4i8C": {
+      "name": "Leerlinge Blutlos",
+      "description": "<p>Leerlinge stabilisieren sich automatisch, wenn sie verbluten würden.</p>"
+    },
+    "1losrzcr7rzZ0WN5": {
+      "name": "Leerlinge Kann nicht sprechen",
+      "description": "<p>Leerlinge haben nie die Fähigkeit entwickelt, verbal miteinander zu kommunizieren. Die meisten tragen Übersetzungsschirme, um ihre Sprache für andere Arten von Wesen zu übersetzen.</p>"
+    },
+    "9ar4xofw674wyoO4": {
+      "name": "Leerlinge Neugierig",
+      "description": "<p>Die Leerlinge, die mit anderen Wesen reisen, sind unglaublich neugierig, besonders auf die vielen Facetten des organischen Lebens, die ihnen völlig unbekannt sind.</p>"
+    },
+    "0blmstkbr3fucnCL": {
+      "name": "Leerlinge Energiegestalt",
+      "description": "<p>Leerlinge bestehen aus dunkler Energie. Sie haben keine lebenswichtigen Organe, ignorieren Angesagte Ziele und erleiden keinen Schaden durch Stürze, Zusammenstöße, physische Waffen oder Geschosse (sie erleiden aber vollen Schaden durch Energiewaffen, Explosionen, arkane Angriffe usw.) Sie haben keine nennenswerte Masse und können durch alle Öffnungen schlüpfen, außer durch gefilterte Durchgänge (SL-Entscheidung), als ob sie Schwieriges Gelände wären. Leerlinge können keine Panzerung tragen, Waffen benutzen oder Materie manipulieren, es sei denn, sie tragen einen @UUID[Compendium.swade-scifi-companion.armor.Item.HXMOMBZMoKnl6001]{Eindämmungsanzug}.</p>"
+    },
+    "1vd1kh77c9cU3hs6": {
+      "name": "Leerlinge Außenseiter (leicht)",
+      "description": "<p>Körperliche Wesen neigen nicht dazu, solchen fremden Lebensformen zu vertrauen. Sie haben das Handicap Außenseiter (leicht).</p>"
+    },
+    "65i7keqtqgoDBlD5": {
+      "name": "Leerlinge Trennungsangst",
+      "description": "<p>Die Kreaturen sind einsame Wesen und ziehen -2 von Willenskraftproben ab, wenn keine anderen Leerlinge anwesend sind.</p>",
+      "effects": {
+        "JSmspUO9Su64ejqm": {
+          "name": "Leerlinge Trennungsangst"
+        }
+      }
+    },
+    "0bk40m56rn3s6rJz": {
+      "name": "Leerlinge Weltraumreisender",
+      "description": "<p>Leerlinge atmen nicht und können im Vakuum des Weltraums überleben.</p>"
+    },
+    "tPKONVX5GwGA2aUG": {
+      "name": "Welle der Leere",
+      "description": "<p>Der Former nimmt etwas von der Energie des Warps mit, wenn er die Macht <em>Teleportation</em> oder seine Hyperraumfähigkeit einsetzt. Bei seiner Ankunft verursacht er 2W6 Schaden in einer KFS, die auf ihn selbst zentriert wird (er selbst wird dabei nicht verletzt).</p>"
+    },
+    "4yztphclckj245KE": {
+      "name": "Former Hyperraum",
+      "description": "<p>Former können als begrenzte Aktion eine Mikroversion des Hyperraums betreten und verlassen, die es ihnen ermöglicht, sich bis zu 12\" (24 Meter) weit zu teleportieren, ohne eine Probe auf eine arkane Fertigkeit abzulegen oder Machtpunkte investieren zu müssen. Wenn sie sich weiter teleportieren oder Modifikatoren hinzufügen wollen, müssen sie Teleportation normal nutzen.</p>"
+    },
+    "3fv3nfpxiha3dXVE": {
+      "name": "Yetis Groß",
+      "description": "<p>Yetis ziehen -2 von Eigenschaftsproben ab, wenn sie Ausrüstungsgegenstände benutzen, die nicht speziell für sie entworfen wurden, und können nicht die Rüstung oder Kleidung anderer tragen. Ausrüstung, Nahrung und Kleidung kosten das Doppelte des angegebenen Preises.</p>"
+    },
+    "866n7dwjpqu38rrd": {
+      "name": "Yetis Widerstand gegen Naturgewalten (Kälte)",
+      "description": "<p>Yetis erhöhen ihre Widerstandsfähigkeit gegen Kälte um +4 und reduzieren den Schaden von Angriffen, die auf Kälte und Eis basieren, um -4.</p>"
+    },
+    "1h203jt1hn6jkmru": {
+      "name": "Yetis Umweltschwäche (Hitze)",
+      "description": "<p>Ihr dickes Fell ist bei extremer Hitze und Feuchtigkeit eine Belastung. Yetis ziehen -4 Punkte von Erschöpfungsproben ab, um den Auswirkungen von Hitze zu widerstehen, und erleiden 4 zusätzliche Schadenspunkte durch Angriffe mit Hitze und Feuer.</p>"
+    },
+    "6i9r4v4h2t4bkAph": {
+      "name": "Yetis Größe +2",
+      "description": "<p>Die Wesen sind mehr als 2 m groß und sehr breit gebaut. Füge +2 zu Größe und Robustheit hinzu.</p>",
+      "effects": {
+        "wnt34urKH7rwFWdr": {
+          "name": "Yetis Größe +2"
+        }
+      }
+    },
+    "9b99jo2cwdeFRk6j": {
+      "name": "Yetis Stark",
+      "description": "<p>Yetis sind groß und unheimlich stark und beginnen daher mit W6 Stärke, was ihre maximale Stärke auf W12+1 erhöht.</p>",
+      "effects": {
+        "Ddwgwnd5AROVpEHL": {
+          "name": "Yetis Stark"
+        }
+      }
+    }
+  }
+}
