@@ -1,3 +1,8 @@
+// Arga's SWADE SciFi Companion (German)
+// Programmcode dieses Moduls: GNU General Public License v3.0 (GPL-3.0),
+// Wortlaut unter https://www.gnu.org/licenses/gpl-3.0.html. Für die übersetzten
+// Texte gilt NOTICE.md im Repository: https://github.com/Arga-Mods/argas-swade-scifi-companion-german
+
 const MODULE_ID = 'argas-swade-scifi-companion-german';
 const ORIGINAL_ID = 'swade-scifi-companion';
 
@@ -32,9 +37,34 @@ function argaRegisterSettings() {
   });
   game.settings.register(MODULE_ID, 'welcomeDismissed', {
     name: 'Begrüßungsfenster ausblenden',
-    hint: 'Das Begrüßungsfenster dieses Moduls wird beim Start der Welt nicht mehr angezeigt.',
+    hint: 'Das Begrüßungsfenster dieses Moduls wird beim Start der Welt nicht mehr angezeigt. Nach einem Update des Moduls erscheint es einmal wieder.',
     scope: 'client',
     config: true,
+    type: Boolean,
+    default: false,
+    // Gilt für den Haken im Fenster ebenso wie für die Moduleinstellungen.
+    onChange: (wert) => {
+      if (wert !== true) return;
+      try { game.settings.set(MODULE_ID, 'welcomeDismissedVersion', argaModulVersion()); } catch (e) {}
+    },
+  });
+  // Merker: Modulversion, bei der das Begrüßungsfenster ausgeblendet wurde.
+  game.settings.register(MODULE_ID, 'welcomeDismissedVersion', {
+    scope: 'client',
+    config: false,
+    type: String,
+    default: '',
+  });
+  // Merker: Stelle in der Reihenfolge der Schattenumrisse des Begrüßungsfensters.
+  game.settings.register(MODULE_ID, 'welcomeSchatten', {
+    scope: 'client',
+    config: false,
+    type: Number,
+    default: 0,
+  });
+  game.settings.register(MODULE_ID, 'ordnerSortierungVoreingestellt', {
+    scope: 'world',
+    config: false,
     type: Boolean,
     default: false,
   });
@@ -62,15 +92,19 @@ const argaItemNoteByEn = {
     "+1 Reach": "+1 Reichweite",
     "Six Attacks": "Sechs Angriffe",
     "Requirements: Seasoned, Ace": "Voraussetzungen: Fortgeschritten, Ass am Steuer",
-    "A sign of low status or thuggery": "Ein Zeichen für niederen Status oder Schlägertum",
+    "A sign of low status or thuggery": "Für arme Schlucker und Kriminelle",
+    "Targets must make a Vigor roll (at –2 with a raise) or be Stunned.": "Ziele müssen eine Konstitutionsprobe ablegen (mit -2 bei einer Steigerung) um nicht @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor03rules0.JournalEntryPage.03stunned0000000]{Betäubt} zu werden.",
+    "Creates an area of smoke in a LBT that obscures vision (–4).": "Erzeugt ein Gebiet voller Rauch in der Größe einer GFS, das die Sicht behindert (-4).",
+    "Rending, Chain Blade": "Zerfleischen, Kettenklinge",
+    "Critical Failure hits user": "Kritischer Fehlschlag trifft den Benutzer",
     "Reach 5": "Reichweite 5",
-    "Basic swords and scimitars": "Einfache Schwerter und Krummsäbel",
+    "Basic swords and scimitars": "Standardschwerter und Krummschwerter",
     "<strong><em>Notes:</em></strong> Enhances Strength two die types. Requires a battery. May be worn over normal clothing and armor. Strength enhanced in this way doesn’t count for Advancement., Weight: 5": "<strong><em>Anmerkungen:</em></strong> Erhöhe die Stärke um zwei Würfeltypen. Erfordert eine Batterie. Kann über normaler Kleidung und Panzerung getragen werden. Die so verstärkte Stärke zählt nicht für Aufstiege., Gewicht: 2,5",
     "<strong><em>Notes:</em></strong> Shows the position of anything which isn’t absolutely still within 25\" (50 yards). Only blocked by energy or dense solids., Weight: 2": "<strong><em>Anmerkungen:</em></strong> Zeigt die Position von allem innerhalb von 25″ (50 Meter) an, was nicht absolut still steht. Wird nur durch Energie oder dichte Festkörper blockiert., Gewicht: 1",
     "Requirements: Veteran, Ace": "Voraussetzungen: Veteran, Ass am Steuer",
     "Small, Medium or Large Blast Template": "Kleine, Mittlere oder Große Flächenschablone",
     "Ignores Scale modifiers": "Ignoriert Größenkategorie-Modifikatoren",
-    "Reach 1. Parry +1 if used two-handed": "Reichweite 1. Parade +1 bei beidhändiger Verwendung",
+    "Reach 1. Parry +1 if used two-handed": "Reichweite 1, Parade +1 bei Verwendung mit zwei Händen.",
     "<strong><em>Notes:</em></strong> A voice-activated, hands-free, two-way communications suite that can connect to other receivers within 20 miles. It can be worn over the ear or around the throat, or configured as a handheld device, watch, wristband, and the like as the user prefers., Weight: —": "<strong><em>Anmerkungen:</em></strong> Ein sprachaktiviertes, freihändiges Zwei-Wege-Kommunikationssystem, das sich mit anderen Empfängern im Umkreis von 32 km verbinden kann. Es kann über dem Ohr oder um den Hals getragen werden oder als Handgerät, Uhr, Armband oder ähnliches konfiguriert werden, je nachdem, was der Nutzer bevorzugt.",
     "<strong><em>Notes:</em></strong> The deck allows hackers to connect directly with virtual reality. See page 85 for its usage in hacking and netrunning., Weight: 2": "<strong><em>Anmerkungen:</em></strong> Das Deck ermöglicht es Hackern, sich direkt mit der virtuellen Realität zu verbinden. Siehe Seite 85 für die Verwendung beim Hacken und Netrunning., Gewicht: 1",
     "<strong><em>Notes:</em></strong> Damage 3d10, AP 20, Minimum Str d10. Vaporizes up to one cubic foot of material each round. May be used as an Improvised Weapon (see Savage Worlds )., Weight: 10": "<strong><em>Anmerkungen:</em></strong> Schaden 3W10, PB 20, Mindeststärke W10. Verdampft pro Runde Material in der Größenordnung eines Würfels von bis zu 30 cm Kantenlänge. Kann als Improvisierte Waffe verwendet werden.",
@@ -190,7 +224,7 @@ const argaItemNoteByEn = {
     "<strong><em>Notes:</em></strong> Backpack, bedroll, energy sheet, environment wear, goggles, nutribar ×10, shovel, universal battery, water containers ×2., Weight: 10": "<strong><em>Anmerkungen:</em></strong> Energieschlafsack, Nutribar ×10, Rucksack, Schaufel, Schlafsack, Schutzanzug, Schutzbrille, Universalbatterie, Wasserbehälter ×2., Gewicht: 5",
     "<strong><em>Notes:</em></strong> Backpack, bedroll, energy tent, environment wear, goggles, grappling hook, line projector, nutribar ×10, shovel, universal battery, water container., Weight: 25": "<strong><em>Anmerkungen:</em></strong> Energiezelt, Nutribar ×10, Rucksack, Schaufel, Schlafsack, Schutzanzug, Schutzbrille, Seilspender, Universalbatterie, Wasserbehälter, Wurfanker., Gewicht: 12,5",
     "<strong><em>Notes:</em></strong> Backpack, energy tent, environment wear, flashlight, nutribar ×10, universal battery, water container, water purification filter., Weight: 25": "<strong><em>Anmerkungen:</em></strong> Energiezelt, Nutribar ×10, Rucksack, Schutzanzug, Taschenlampe, Universalbatterie, Wasserbehälter, Wasserreinigungsfilter., Gewicht: 12,5",
-    "−2 to be Noticed if hidden": "-2 auf Wahrnehmungsprobe wenn versteckt",
+    "−2 to be Noticed if hidden": "-2 auf Wahrnehmungsprobe wenn versteckt.",
 
   };
 
@@ -335,6 +369,29 @@ const argaActionNameByEn = {
 
   };
 
+// Akteure des Abenteuers, deren Eigenname deutsch wie englisch lautet und deren
+// Kompendium-Vorlage anders heißt. Babele verwirft Angaben des Abenteuer-Eintrags,
+// die dem Original gleichen, und übernimmt dann Name bzw. Token-Namen der Vorlage
+// (document-converter.js, _fromPack). Schlüssel: Akteur-ID im Abenteuer; der
+// Abenteuer-Import behält sie.
+const argaAbenteuerEigennamen = {
+  "87UUOGar0mwHmrjm": { tokenName: "Adventurer" },                  // Vorlage: Galactic Exploration Vessel (Class V)
+  "xiX0NbPc8YTdRfFb": { tokenName: "Opulence" },                    // Vorlage: Corvette (Class IV)
+  "Rz1idV0Gdl4p53Ih": { name: "Parody", tokenName: "Parody" },      // Vorlage: Hacker
+};
+
+// Akteursname im bestiary-Pack (Pack-Zuordnung "name"): wie das eingebaute Feld
+// die Eintrags-Übersetzung, aber Eigennamen aus dem Abenteuer zuerst. `extract`
+// legt den englischen Namen in flags.babele.originalPayload ab wie beim
+// eingebauten Feld; ohne sie fehlt er dort (Welt-Konverter, Zurückstellen).
+function argaActorName(_name, translation, source) {
+  const eigenname = argaAbenteuerEigennamen[source?._id]?.name;
+  if (eigenname) return eigenname;
+  if (typeof translation === 'string' && translation) return translation;
+  return undefined;
+}
+argaActorName.extract = (name) => name;
+
 // Ausprägungen der Mächte (system.trapping). Nötig für in Akteure eingebettete
 // power-Items: dort liefert Babele keine Eintragsdaten, ohne diese Karte bliebe
 // die Ausprägung englisch. Schlüssel ist der englische Text, je Macht eindeutig.
@@ -356,9 +413,9 @@ const argaPowerTrappingByEn = {
   "A mark on the forehead, potions, gills.": "Ein Zeichen auf der Stirn, Tränke, Kiemen.",   // Environmental Protection
   "Invisibly marked targets, guiding winds, eagle eyes": "Mega-Zoom-Brille, Projektion des eigenen Bewusstseins, Adleraugen.",   // Farsight
   "Gestures, eldritch energy, cold chills": "Gesten, unheimliche Energie, kaltes Schaudern.",   // Fear
-  "Whirlwind, chaotic poltergeists, repulsion field": "Ausprägungen: Wirbelwind, chaotische Poltergeister, Abstoßungsfeld.",   // Havoc
+  "Whirlwind, chaotic poltergeists, repulsion field": "Wirbelwind, chaotische Poltergeister, Abstoßungsfeld.",   // Havoc
   "Laying on hands, touching the victim with a holy symbol, prayer": "Hände auflegen, das Opfer mit einem heiligen Symbol berühren, Gebete.",   // Healing
-  "Magical spells, holograms, \"ethereal materializers\"": "Magische Zauberformeln, Hologramme, \"Äthermaterialisatoren\"",   // Illusion
+  "Magical spells, holograms, \"ethereal materializers\"": "Magische Zauberformeln, Hologramme, „Äthermaterialisatoren“",   // Illusion
   "Powder, potion, iridescent lights": "Pulver, Trank, schillernde Lichter.",   // Invisibility
   "Illusionary torch, sunlight, darkness, thick fogs": "Illusionäre Fackel, Sonnenlicht, Dunkelheit, dichter Nebel.",   // Light / Darkness
   "Headpieces, talismans, of Tao or other gods, crystals": "Kopfschmuck, Talismane von Tao oder anderen Göttern, Kristalle.",   // Mind Link
@@ -374,7 +431,7 @@ const argaPowerTrappingByEn = {
   "A colored glow, runes, sigils, crackling energy, barbs grow from the blade": "Ein farbiges Leuchten, Runen, knisternde Energie, Stacheln (die aus der Klinge wachsen).",   // Smite
   "Magical effects, a brief ripple in the air, a bell or chime that starts or stops ringing": "Magische Effekte, ein kurzes Kräuseln in der Luft, eine Glocke oder ein Klingen, das beginnt oder aufhört.",   // Sound/Silence
   "Words, pictures, hand motions": "Worte, Bilder, Handbewegungen.",   // Speak Language
-  "Bolts of energy, stun bombs, sonic booms, burst of blinding light": "Energiegeschosse, Betäubungs­bomben, Überschallknall, blendendes Licht.",   // Stun
+  "Bolts of energy, stun bombs, sonic booms, burst of blinding light": "Energiegeschosse, Betäubungsbomben, Überschallknall, blendendes Licht.",   // Stun
   "Clay figure that grows into a servant, a tattoo that comes to life.": "Lehmfigur, die zu einem Diener heranwächst; eine Tätowierung, die zum Leben erwacht.",   // Summon Ally
   "A wave of the hand, magic wand, steely gaze": "Ein Wedeln mit der Hand, Zauberstab, stählerner Blick.",   // Telekinesis
   "A cloud of smoke, \"phasing\" out, change into a bolt of lightning": "Eine Wolke aus Rauch; „Ausblenden“; Verwandlung in einen Blitz.",   // Teleport
@@ -405,7 +462,7 @@ const argaTraitByEn = {
     "Gambling": "Glücksspiel",
     "Hacking": "Hacken",
     "Occult": "Okkultismus",
-    "Performance": "Auftreten",
+    "Performance": "Darbietung",
     "Piloting": "Pilot",
     "Psionics": "Psionik",
     "Repair": "Reparieren",
@@ -417,7 +474,7 @@ const argaTraitByEn = {
     "Taunt": "Provozieren",
     "Thievery": "Diebeskunst",
     "Weird Science": "Verrückte Wissenschaft",
-    "Agility": "Geschicklichkeit",
+    "Agility": "Geschick",
     "Smarts": "Verstand",
     "Spirit": "Willenskraft"
   };
@@ -690,7 +747,6 @@ const argaGrantNameByUuid = {
     "Compendium.swade-scifi-companion.hindrances.Item.OpFWwWkOqqgCkM0o": "Kybernetische Abstoßung (leicht)",  // Cyber Resistant (Minor)
     "Compendium.swade-scifi-companion.weapons.Item.2OdfuloH1RHvjEWp": "Odemangriff",              // Breath Weapon
     "Compendium.swade-core-rules.swade-racial-abilities.Item.CONSsFXsFJvZsIwc": "Konstrukt",      // Construct
-    "Compendium.swade-core-rules.swade-actions.Item.ab12cd34ef56gh78": "Doppelschuss",            // Double Tap
 };
 
 const argaGrantUuidFix = {
@@ -859,7 +915,7 @@ const argaAdvanceNoteByEn = {
     "Rabble-Rouser": "Aufwiegler",
     "Rearrange Time": "Zeit umordnen",
     "Reliable": "Verlässlich",
-    "Rock and Roll": "Rock and Roll!",
+    "Rock and Roll": "Volles Rohr",
     "Rock and Roll!": "Volles Rohr",
     "Rocket Jock": "Kampfpilot",
     "Scan": "Scannen",
@@ -1026,7 +1082,7 @@ const argaGearChoiceByEn = {
   "One Wound": "Eine Wunde",
   "Pace 6/4 MPH": "Bewegungsweite 6/6 km/h",
   "Pace 6/4 MPH, Speed Rating 1": "Bewegungsweite 6/6 km/h, Geschwindigkeitsstufe 1",
-  "Performance": "Auftreten",
+  "Performance": "Darbietung",
   "Persuasion": "Überreden",
   "Piloting": "Pilot",
   "Psionics": "Psionik",
@@ -1228,7 +1284,7 @@ const argaGearGrantByEn = {
   "Intimidation": "Einschüchtern",
   "Language": "Sprache",
   "Occult": "Okkultismus",
-  "Performance": "Auftreten",
+  "Performance": "Darbietung",
   "Piloting": "Pilot",
   "Focus": "Fokus",
   "Psionics": "Psionik",
@@ -1317,7 +1373,7 @@ const argaGearEffectByEn = {
   "Cyberware Skill Bonus (Language)": "Cyberware-Fertigkeitsbonus (Sprache)",
   "Cyberware Skill Bonus (Notice)": "Cyberware-Fertigkeitsbonus (Wahrnehmung)",
   "Cyberware Skill Bonus (Occult)": "Cyberware-Fertigkeitsbonus (Okkultismus)",
-  "Cyberware Skill Bonus (Performance)": "Cyberware-Fertigkeitsbonus (Auftreten)",
+  "Cyberware Skill Bonus (Performance)": "Cyberware-Fertigkeitsbonus (Darbietung)",
   "Cyberware Skill Bonus (Persuasion)": "Cyberware-Fertigkeitsbonus (Überreden)",
   "Cyberware Skill Bonus (Piloting)": "Cyberware-Fertigkeitsbonus (Pilot)",
   "Cyberware Skill Bonus (Psionics)": "Cyberware-Fertigkeitsbonus (Psionik)",
@@ -1349,7 +1405,7 @@ const argaGearEffectByEn = {
   "Cyberware Skill Bonus +2 (Language)": "Cyberware-Fertigkeitsbonus +2 (Sprache)",
   "Cyberware Skill Bonus +2 (Notice)": "Cyberware-Fertigkeitsbonus +2 (Wahrnehmung)",
   "Cyberware Skill Bonus +2 (Occult)": "Cyberware-Fertigkeitsbonus +2 (Okkultismus)",
-  "Cyberware Skill Bonus +2 (Performance)": "Cyberware-Fertigkeitsbonus +2 (Auftreten)",
+  "Cyberware Skill Bonus +2 (Performance)": "Cyberware-Fertigkeitsbonus +2 (Darbietung)",
   "Cyberware Skill Bonus +2 (Persuasion)": "Cyberware-Fertigkeitsbonus +2 (Überreden)",
   "Cyberware Skill Bonus +2 (Piloting)": "Cyberware-Fertigkeitsbonus +2 (Pilot)",
   "Cyberware Skill Bonus +2 (Psionics)": "Cyberware-Fertigkeitsbonus +2 (Psionik)",
@@ -1453,7 +1509,7 @@ const argaGearEffectByEn = {
   "Robotic Skill +1 Die Type (Language)": "Roboter-Fertigkeit +1 Würfeltyp (Sprache)",
   "Robotic Skill +1 Die Type (Notice)": "Roboter-Fertigkeit +1 Würfeltyp (Wahrnehmung)",
   "Robotic Skill +1 Die Type (Occult)": "Roboter-Fertigkeit +1 Würfeltyp (Okkultismus)",
-  "Robotic Skill +1 Die Type (Performance)": "Roboter-Fertigkeit +1 Würfeltyp (Auftreten)",
+  "Robotic Skill +1 Die Type (Performance)": "Roboter-Fertigkeit +1 Würfeltyp (Darbietung)",
   "Robotic Skill +1 Die Type (Persuasion)": "Roboter-Fertigkeit +1 Würfeltyp (Überreden)",
   "Robotic Skill +1 Die Type (Piloting)": "Roboter-Fertigkeit +1 Würfeltyp (Pilot)",
   "Robotic Skill +1 Die Type (Psionics)": "Roboter-Fertigkeit +1 Würfeltyp (Psionik)",
@@ -1485,7 +1541,7 @@ const argaGearEffectByEn = {
   "Robotic Skill Bonus (Language)": "Roboter-Fertigkeitsbonus (Sprache)",
   "Robotic Skill Bonus (Notice)": "Roboter-Fertigkeitsbonus (Wahrnehmung)",
   "Robotic Skill Bonus (Occult)": "Roboter-Fertigkeitsbonus (Okkultismus)",
-  "Robotic Skill Bonus (Performance)": "Roboter-Fertigkeitsbonus (Auftreten)",
+  "Robotic Skill Bonus (Performance)": "Roboter-Fertigkeitsbonus (Darbietung)",
   "Robotic Skill Bonus (Persuasion)": "Roboter-Fertigkeitsbonus (Überreden)",
   "Robotic Skill Bonus (Piloting)": "Roboter-Fertigkeitsbonus (Pilot)",
   "Robotic Skill Bonus (Psionics)": "Roboter-Fertigkeitsbonus (Psionik)",
@@ -1517,7 +1573,7 @@ const argaGearEffectByEn = {
   "Robotic Skill Bonus +2 (Language)": "Roboter-Fertigkeitsbonus +2 (Sprache)",
   "Robotic Skill Bonus +2 (Notice)": "Roboter-Fertigkeitsbonus +2 (Wahrnehmung)",
   "Robotic Skill Bonus +2 (Occult)": "Roboter-Fertigkeitsbonus +2 (Okkultismus)",
-  "Robotic Skill Bonus +2 (Performance)": "Roboter-Fertigkeitsbonus +2 (Auftreten)",
+  "Robotic Skill Bonus +2 (Performance)": "Roboter-Fertigkeitsbonus +2 (Darbietung)",
   "Robotic Skill Bonus +2 (Persuasion)": "Roboter-Fertigkeitsbonus +2 (Überreden)",
   "Robotic Skill Bonus +2 (Piloting)": "Roboter-Fertigkeitsbonus +2 (Pilot)",
   "Robotic Skill Bonus +2 (Psionics)": "Roboter-Fertigkeitsbonus +2 (Psionik)",
@@ -1586,6 +1642,7 @@ const argaGearEffectByEn = {
 // skill/edge/hindrance/other das Feld `label` an; bei Rang und Attribut
 // übersetzt das System selbst, dort ist `label` wirkungslos.
 const argaRequirementEdgeByEn = {
+  "Mr. Fix It": "Reparaturgenie",
   "Ace": "Ass am Steuer",
   "Arcane Background (Chaplain)": "Arkaner Hintergrund (Kaplan)",
   "Arcane Background (Chronomancer)": "Arkaner Hintergrund (Chronomant)",
@@ -1711,6 +1768,42 @@ argaScifiAdventureFolders.extract = (folders) => {
   }, {});
 };
 
+// Beschreibungen, die ein Grant dem verliehenen Item per mutation mitgibt.
+// Schlüssel: die ersten 80 Zeichen des englischen Textes ohne HTML-Tags und
+// benannte Entities, Leerraum zusammengezogen.
+const argaGrantMutationDescriptionByEn = {
+  "Humans begin play with any Novice @UUID[Compendium.swade-core-rules.swade-rules.": "<p>Menschen beginnen das Spiel mit einem Anfänger-Talent ihrer Wahl. Sie müssen dabei wie üblich die Voraussetzungen erfüllen.</p>",
+  "Dwarven eyes are accustomed to the dark of the underearth. They ignore penalties": "<p>Zwergenaugen sind an die Dunkelheit unter der Erde gewöhnt. Sie ignorieren Abzüge für Düstere und Dunkle Beleuchtung.</p>",
+  "Rakashans can be cruel to their foes, often toying with them for simple amusemen": "<p>Rakashaner können ihren Feinden gegenüber grausam sein, und oft spielen sie mit ihnen, nur um sich zu amüsieren. Sie nehmen selten Gefangene und haben wenig Hemmungen, gefangene Feinde zu bestrafen.</p>",
+  "Rakashans actually can swim, they just shun it and are not particularly good at ": "<p>Rakashaner könnten schwimmen, sie tun es nur nicht gern und sind nicht besonders gut darin. Sie ziehen -2 von ihren Proben auf Athletik (Schwimmen) ab, und jeder Zoll, den sie im Wasser zurücklegen, kostet sie 3\" Bewegungsweite.</p>",
+  "Rakashan eyes amplify light. They ignore penalties for Dim and Dark @UUID[Compen": "<p>Die Augen der Rakashaner verstärken das verfügbare Licht. Sie ignorieren Abzüge für Düstere und Dunkle Beleuchtung.</p>",
+  "Rakashan society rose at the expense of another. Pick a common ancestry in your ": "<p>Die Gesellschaft der Rakashaner hat sich auf Kosten eines anderen Volks profiliert. Wähle ein anderes Volk aus, das in deinem Setting weit verbreitet ist. Mitglieder dieser beiden Kulturen ziehen -2 von Überreden ab, wenn sie miteinander umgehen, und greifen sich oft an, sobald sie sich nur sehen.</p>",
+  "Shepherds have an unflappable belief in the source of their power. They must mak": "<p><em>Hirten haben einen unerschütterlichen Glauben an die Quelle ihrer Kraft. Sie müssen einen Schwur (schwer) ablegen, um ihrer Sache und ihren Grundsätzen zu dienen, was auch immer das sein mag. Wenn sie sich nicht an diese Werte halten, ziehen sie eine Woche lang -2 von ihren Glaubensproben ab. Wahrhaft frevelhafte Handlungen können sie ihrer Mächte berauben, bis sie auf irgendeine Weise sühnen.</em></p><p>(Leicht oder Schwer)</p>\n<p>Der Charakter hat jemandem oder etwas, an das er glaubt, einen Eid geschworen. Wie gefährlich es ist, den Schwur zu erfüllen, und wie oft er ins Spiel kommt, bestimmt die Schwere des @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor01charac.JournalEntryPage.01hindrances0000]{Handicaps}. Ein Schwur (@UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor01charac.JournalEntryPage.01characters0000#handicaps]{leicht}) könnte sein, einem Orden mit breit gefasstem Aufgabengebiet zu dienen, das selten in Konflikt mit den Zielen der Gruppe kommt.</p>\n<p>Bei einem Schwur (@UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor01charac.JournalEntryPage.01characters0000#handicaps]{schwer}) muss der Charakter oft viel Zeit auf seine Aufgaben verwenden und bringt sich dabei in Gefahr.</p>",
+  "Aquarians cannot drown in water and move at their full Pace when swimming. See @": "<p>Aquarianer können in Wasser nicht ertrinken und bewegen sich beim Schwimmen mit ihrer vollen Bewegungsweite. Siehe Bewegung für die normalen Schwimmgeschwindigkeiten.</p>",
+  "Aquarians must immerse themselves in water one hour out of every 24 or become au": "<p>Aquarianer müssen sich eine Stunde pro 24 Stunden in Wasser befinden, sonst erleiden sie jeden Tag eine automatische Erschöpfungsstufe, bis sie Ausgeschaltet sind. An dem Tag, nachdem sie durch Dehydrierung Ausgeschaltet wurden, sterben sie. Jede Stunde, die sie im Wasser verbringen, stellt eine Stufe Erschöpfung wieder her.</p>",
+  "Aquarians are used to the darkness of the depths. They ignore penalties for Dim ": "<p>Aquarianer sind an die Dunkelheit der Tiefe gewöhnt. Sie ignorieren Abzüge für Düstere und Dunkle Beleuchtung.</p>",
+  "Life in the depths of their watery worlds has made aquarian flesh tough and resi": "<p>Das Leben in den Tiefen ihrer nassen Welt hat das Fleisch der Aquarianer zäh und widerstandsfähig werden lassen. Addiere +1 auf ihre Robustheit.</p>",
+  "Persuasion and Stealth are not Core Skills": "<p>Überreden und Heimlichkeit sind keine Kernfertigkeiten</p>",
+  "Pacifist replaced with No Core Skills": "<p>Pazifist ersetzt durch Keine Kernfertigkeiten</p>",
+  "Strain 2(2): Blades or claws deal Str+d4 damage. If purchased a second time the ": "<p><strong>Stress 2(2):</strong></p><p>Klingen oder Klauen richten Stä+W4 Schaden an. Wenn sie ein zweites Mal gewählt werden, erhöht sich der Schaden auf Stä+W6, PB 2. Klauen können als begrenzte freie Aktion aus- oder eingefahren werden.</p>",
+  "Mods: 2(5) Increase the suit’s Strength a die type thanks to improved hydraulic ": "<p><strong>Mods: 2(5)</strong></p> <p>Erhöhe die Stärke des Anzugs um einen Würfeltyp dank verbesserter Hydrauliksysteme, künstlicher Muskulatur, stärkerer Servomotoren oder effizienter Energienutzung.</p>",
+  "Mods: -2(2) The suit sacrifices speed for more carrying capacity; reduce its Pac": "<p><strong>Mods: -2(2)</strong></p> <p>Der Anzug opfert Geschwindigkeit für mehr Tragekapazität; reduziere seine Bewegungsweite um −2 auf ein Minimum von 4. Dies kann nicht mit Erhöhter Bewegungsweite kombiniert werden.</p>",
+  "Mods: Half Size(2) Water turbines move the suit its normal Pace underwater or in": "<p><strong>Mods: Halbe Größe(2)</strong></p> <p>Wasserturbinen bewegen den Anzug mit seiner normalen Bewegungsweite unter Wasser oder in Hochdruckatmosphären und können (wenn sie versiegelt sind) einem Druck von bis zu 150 Metern Tiefe standhalten. Wenn der Anzug den Mod ein zweites Mal erhält, erhöht sich seine Höchstgeschwindigkeit unter Wasser auf 40 km/h (Geschwindigkeitsstufe 4) und er kann Tiefen von bis zu 900 Metern standhalten.</p>",
+  "Mods: 1(5) The power armor’s Frame and the universal protection it affords the w": "<p><strong>Mods: 1(5)</strong></p> <p>Das Gestell der Servorüstung und der universelle Schutz, den sie dem Träger bietet, wurden verstärkt und verleiht +1 Robustheit.</p>",
+  "Mods: 1(2) The suit’s sensors can detect and identify the composition of matter ": "<p><strong>Mods: 1(2)</strong></p> <p>Diese Sensoren spüren die Zusammensetzung von bekannter Materie oder Energie in bis zu 50 Metern Entfernung auf. Das Ziel muss nicht sichtbar sein, aber bestimmte Arten von Materie oder Energie können den Scanner stören (SL-Entscheidung). Wird dieser Mod ein zweites Mal gewählt, erhöht sich die Reichweite auf 500 Meter.</p>",
+  "Mods: Half Size(3) The suit has expandable wings and thrusters for VTOL flight a": "<p><strong>Mods: Halbe Größe(3)</strong></p> <p>Der Anzug hat ausfahrbare Flügel und Triebwerke fürs Senkrechtstarter-Fliegen mit Bewegungsweite 6 (6 km/h, Geschwindigkeitsstufe 1). Wenn der Mod ein zweites Mal genommen wird, erhöht sich die Höchstgeschwindigkeit beim Fliegen auf 96 km/h (Geschwindigkeitsstufe 6) und beim dritten Mal auf 320 km/h (Geschwindigkeitsstufe 11).</p>",
+  "Mods:1(3) Powerful motors in the leg joints increase movement speed. The suit’s ": "<p><strong>Mods:1(3)</strong></p> <p>Starke Motoren in den Beingelenken erhöhen die Geschwindigkeit. Jedes Mal, wenn diese Mod gewählt wird, erhöht sich die Bewegungsweite des Anzugs um +2 und sein Sprintwürfel verbessert sich um einen Würfeltyp.</p>",
+  "Mods: Size(1) Radar-absorbent materials, heat baffles, and signal distortion mak": "<p><strong>Mods: Größe(1)</strong></p> <p>Radarabsorbierende Materialien, Hitzeleitbleche und Signalverzerrung machen den Anzug für Sensoren weniger auffindbar. Der Benutzer erleidet nicht den üblichen Abzug auf Heimlichkeitsproben, und Proben, um die Rüstung mit Elektronik zu erfassen, erleiden einen Abzug von −4. Auf ES II kann sich der Anzug ähnlich wie ein Chamäleon an seine Umgebung anpassen. Wahrnehmungsproben oder Angriffe auf den Anzug mit direkt feuernden Waffen erleiden −2 bzw. −4 auf ES III. Das Aktivieren und Deaktivieren des Tarnmodus ist eine begrenzte Aktion. Der Tarnmodus wird in jeder Runde negiert, in welcher der Anzug eine Waffe abfeuert oder eine andere Aktion durchführt, die erhebliche Energie freisetzt. Er ist auch für elektronische Sensoren sichtbar, wenn er einen aktiven Scan durchführt.</p>",
+  "Chaplains must make a Vow (Major) to serve their cause and its tenets— whatever ": "<p><em>Kapläne müssen einen Schwur (schwer) ablegen, ihrer Sache und ihren Grundsätzen (was auch immer das sein mag) bis zu ihrem letzten Atemzug zu dienen. Ein Bruch des Glaubens, ob gewollt oder nicht, führt dazu, dass sie eine Woche lang -2 von ihren Glaubensproben abziehen müssen. Wirklich frevelhafte Taten können sie ihrer Mächte berauben, bis sie auf irgendeine Weise sühnen.</em></p><p>(Leicht oder Schwer)</p>\n<p>Der Charakter hat jemandem oder etwas, an das er glaubt, einen Eid geschworen. Wie gefährlich es ist, den Schwur zu erfüllen, und wie oft er ins Spiel kommt, bestimmt die Schwere des @UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor01charac.JournalEntryPage.01hindrances0000]{Handicaps}. Ein Schwur (@UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor01charac.JournalEntryPage.01characters0000#handicaps]{leicht}) könnte sein, einem Orden mit breit gefasstem Aufgabengebiet zu dienen, das selten in Konflikt mit den Zielen der Gruppe kommt.</p>\n<p>Bei einem Schwur (@UUID[Compendium.swade-core-rules.swade-rules.JournalEntry.swadecor01charac.JournalEntryPage.01characters0000#handicaps]{schwer}) muss der Charakter oft viel Zeit auf seine Aufgaben verwenden und bringt sich dabei in Gefahr.</p>",
+  "The walker carries a physical shield. It provides +2 Parry and –2 Cover (see Shi": "<p>Der Mech trägt einen physischen Schild, der +2 Parade und -2 Deckung bietet (siehe Schilde, Savage Worlds). Der Schild hat eine Härte von 20 und bietet +10 Schwere Panzerung, falls jemand versucht, durch ihn hindurch zu schießen (siehe Hindernisse in Savage Worlds). Erfordert einen Arm.</p>",
+  "A weapon like a chain-blade or heavy sword designed to cut into the armor of riv": "<p>Eine Kettenklinge oder ein schweres Schwert, die in die Panzerung von gegnerischen Mechs oder Panzern schneiden soll. Sie hat die Größe des Mechs und verursacht Stä+W12 Schaden, PB 6, Schwere Waffe. Erfordert einen Arm.</p>",
+  "Str+d12 damage, AP 12, Heavy Weapon. Requires one arm to use.": "<p>Stä+W12 Schaden, PB 12, Schwere Waffe. Erfordert einen Arm.</p>",
+  "Stun Gun: The drone contains a stun weapon with a Range of 5/10/20, has a Shooti": "<ul><li><strong>Betäubungswaffe:</strong> Die Drohne enthält eine Betäubungswaffe mit einer Reichweite von 5/10/20, Schießen W6 und jeder, der von der Waffe getroffen wird, muss eine Konstitutionsprobe ablegen (bei -2 mit einer Steigerung) oder wird Betäubt. Sie hat 10 Schuss, bevor sie eine Stunde lang aufgeladen werden muss.</li></ul>",
+  "Firing Platform: The drone is equipped with a small blaster and a Shooting skill": "<ul><li><strong>Feuerplattform:</strong> Die Drohne ist mit einem kleinen Blaster und Schießen W6 ausgestattet. Der Blaster hat Reichweite 5/10/20, Schaden 2W6, FR 3 und ignoriert Rückstoß. Die Drohne verfügt über 50 Schuss, bevor sie eine Stunde lang aufgeladen werden muss.</li></ul>",
+};
+const argaGrantBeschreibungsSchluessel = (text) => String(text)
+  .replace(/<[^>]*>/g, ' ').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80);
+
 // Arkaner-Hintergrund-Namen für system.arcane der Mächte UND für die
 // powerPoints-Pool-Schlüssel der Akteure. system.arcane ist zugleich der
 // Schlüssel zum Machtpunkte-Pool (system.powerPoints[arcane]) - beide Seiten
@@ -1727,6 +1820,7 @@ const argaArkanByEn = {
   "Shepherd": "Hirte",
   "Shifter": "Wandler",
   "Chronomancer": "Chronomant",
+  "Fragment of Ka'han": "Fragment von Ka'han",
 };
 
 Hooks.once('babele.init', (babele) => {
@@ -1795,6 +1889,19 @@ Hooks.once('babele.init', (babele) => {
           g.mutation.system.arcane = argaArkanByEn[g.mutation.system.arcane];
           geaendert = true;
         }
+        if (typeof g?.mutation?.system?.description === 'string') {
+          const de = argaGrantMutationDescriptionByEn[argaGrantBeschreibungsSchluessel(g.mutation.system.description)];
+          if (de && de !== g.mutation.system.description) { g.mutation.system.description = de; geaendert = true; }
+        }
+        const aktionen = g?.mutation?.system?.actions?.additional;
+        if (aktionen && typeof aktionen === 'object' && !Array.isArray(aktionen)) {
+          for (const aktion of Object.values(aktionen)) {
+            if (typeof aktion?.name === 'string' && argaActionNameByEn[aktion.name] && aktion.name !== argaActionNameByEn[aktion.name]) {
+              aktion.name = argaActionNameByEn[aktion.name];
+              geaendert = true;
+            }
+          }
+        }
         // Effekt-Namen des verliehenen Items mitgeben. SWADE schreibt die
         // mutation per updateSource auf die Kopie; bei `effects` ist das ein
         // Teil-Update je `_id`, die `changes` bleiben unberührt.
@@ -1822,13 +1929,13 @@ Hooks.once('babele.init', (babele) => {
     // Quellenangabe (system.source), sichtbar im Kopf jedes Item-Blatts. Im
     // ganzen Modul kommen nur diese drei Werte vor.
     scifiSource: (source) => {
-      if (typeof source !== 'string') return source;
+      if (typeof source !== 'string') return undefined;
       const map = {
         "Science Fiction Companion": "Science-Fiction-Kompendium",
         "SWADE Core Rules": "Grundregelwerk",
         "Fantasy Companion": "Fantasy-Kompendium",
       };
-      return map[source] ?? source;
+      return map[source];
     },
     // Arkaner Hintergrund einer Macht (system.arcane), sichtbar als
     // Gruppenüberschrift im Mächte-Reiter. Unbekanntes → undefined; eine
@@ -1895,7 +2002,7 @@ Hooks.once('babele.init', (babele) => {
     // Item-Kategorien (system.category); die Groß- und Kleinschreibvarianten
     // des Originals sind bewusst mitgeführt.
     categoryTranslation: (category) => {
-      if (typeof category !== 'string') return category;
+      if (typeof category !== 'string') return undefined;
       const map = {
         "Armored Suits": "Gepanzerte Anzüge",
         "Energy Armor": "Kraftfeld",
@@ -2071,7 +2178,7 @@ Hooks.once('babele.init', (babele) => {
         "Voidlings, Ancestry": "Leerlinge, Abstammung",
         "Yetis, Ancestry": "Yetis, Abstammung",
       };
-      return map[category] ?? category;
+      return map[category];
     },
 
     // GILT AUCH FÜR DIE FOLGENDEN DREI CONVERTER:
@@ -2126,15 +2233,19 @@ Hooks.once('babele.init', (babele) => {
     // prototypeToken.name, hängt daran aber den Converter "name": der wirft
     // Original UND Übersetzung weg und liefert den übersetzten Akteursnamen -
     // ein hinterlegter Token-Name käme nie an. Dieser Converter nimmt die
-    // Übersetzung, wenn es eine gibt, und fällt sonst auf das bisherige
-    // Verhalten zurück. Der Rückfall muss bleiben, weil die Actor-Zuordnung
-    // modulübergreifend gilt.
-    scifiTokenName: (tokenName, translation, _source, _tc, allTranslations) => {
+    // Übersetzung, wenn es eine gibt, und fällt sonst auf das Verhalten des
+    // eingebauten Felds zurück. Der Rückfall muss bleiben, weil die Actor-Zuordnung
+    // modulübergreifend gilt. Eigennamen aus dem Abenteuer gehen der Übersetzung
+    // der Vorlage vor (siehe argaAbenteuerEigennamen).
+    scifiTokenName: (tokenName, translation, source, _tc, allTranslations) => {
+      const eigenname = argaAbenteuerEigennamen[source?._id]?.tokenName;
+      if (eigenname) return eigenname;
       if (typeof translation === 'string' && translation) return translation;
       const akteursname = allTranslations?.name;
       if (typeof akteursname === 'string' && akteursname) return akteursname;
       return undefined;
     },
+    scifiActorName: argaActorName,
     // Statblock-Felder der Mächte (Rang / Reichweite / Dauer). Eintrags-
     // Übersetzung zuerst, dann Wortersatz statt starrer Tabelle - eingebettete
     // Mächte schreiben die Reichweite anders als das powers-Pack ("Sm" statt
@@ -2162,6 +2273,7 @@ Hooks.once('babele.init', (babele) => {
         .replace(/\bSelf\b/g, "Selbst")
         .replace(/\bTouch\b/g, "Berührung")
         .replace(/\bCone Template\b/g, "Kegelschablone")
+        .replace(/^Cone$/, "Kegel")
         .replace(/\bSound\b/g, "Geräusch")
         .replace(/\bSilence\b/g, "Stille")
         // "Verstand x2" / "Verstand x 2" / "Verstand ×2" → einheitlich "Verstand ×2"
@@ -2170,11 +2282,29 @@ Hooks.once('babele.init', (babele) => {
       // unveränderte Originaltext eine fremde Übersetzung.
       return ersetzt === range ? undefined : ersetzt;
     },
+    // Reichweite von Waffen: nur das alleinstehende "Cone" der Flammenwaffen.
+    scifiWeaponRange: (range, uebersetzung) => {
+      if (typeof uebersetzung === 'string' && uebersetzung) return uebersetzung;
+      return range === 'Cone' ? 'Kegel' : undefined;
+    },
+    // Munition der Psi-Waffen: bei Nachladeart "Machtpunkte" nennt das Feld
+    // den Machtpunkte-Topf des Trägers.
+    scifiWeaponAmmo: (ammo, uebersetzung) => {
+      if (typeof uebersetzung === 'string' && uebersetzung) return uebersetzung;
+      return ammo === 'Psionics' ? 'Psionik' : undefined;
+    },
+    // Mindeststärke von Servorüstungen ("d12+2 unpowered"); reines Anzeigefeld.
+    scifiMinStr: (minStr, uebersetzung) => {
+      if (typeof uebersetzung === 'string' && uebersetzung) return uebersetzung;
+      if (typeof minStr !== 'string' || !/\bunpowered\b/.test(minStr)) return undefined;
+      return minStr.replace(/\bunpowered\b/g, 'ohne Energie');
+    },
     scifiPowerDuration: (duration, uebersetzung) => {
       if (typeof uebersetzung === 'string' && uebersetzung) return uebersetzung;
       if (typeof duration !== 'string' || !duration) return undefined;
       const ganzeTexte = {
         "Permanent ( lock ); Instant ( unlock )": "Permanent (Verriegeln); Sofort (Entriegeln)",
+        "Permanent (<em>lock</em>); Instant (<em>unlock</em>)": "Permanent (Verriegeln); Sofort (Entriegeln)",
         "Until the end of the victim's next turn": "Bis zum Ende des nächsten Zugs des Opfers",
         "A brief conversation of about five minutes": "Ein kurzes Gespräch von etwa fünf Minuten",
       };
@@ -2320,6 +2450,14 @@ Hooks.once('babele.init', (babele) => {
         "Bolt": "Geschoss",
         "Burst": "Strahl",
         "Blast": "Flächenschlag",
+        "Natural Bite": "Biss",
+        "Tentacles": "Tentakel",
+        "Teleport": "Teleportation",
+        "Puppet": "Marionette",
+        "Sloth/Speed": "Trägheit/Beschleunigung",
+        "Invisibility": "Unsichtbarkeit",
+        "Armor": "Panzerung",
+        "Fear": "Furcht",
       };
       const mutationMap = {
         "Boost Trait* (Fighting, Strength, and Vigor only)": "Eigenschaft erhöhen* (nur Kämpfen, Stärke und Konstitution)",
@@ -2332,6 +2470,9 @@ Hooks.once('babele.init', (babele) => {
         "Mind Reading*": "Gedankenlesen*",
         "Relief*": "Linderung*",
         "Stun*": "Betäuben*",
+        "Speed": "Beschleunigung",
+        "Tentacles (1)": "Tentakel (1)",
+        "Tentacles (2)": "Tentakel (2)",
         // `mutation.name` ist der Name, den SWADE dem Item NACH der Auswahl
         // gibt. Bleibt er englisch, heißt die gezogene Fähigkeit anschließend
         // englisch, obwohl Dialog und Beschreibung deutsch sind. Gebildet wie
@@ -2421,6 +2562,8 @@ Hooks.once('babele.init', (babele) => {
       const effectMap = {
         "Celestial Symphony (Stars)": "Himmlische Symphonie (Sterne)",
         "Celestial Symphony (Planet)": "Himmlische Symphonie (Planeten)",
+        "Heightened Senses (Hearing)": "Schärfere Sinne (Gehör)",
+        "Heightened Senses (Smell)": "Schärfere Sinne (Geruch)",
       };
       // Nur zurückgeben, wenn wirklich etwas übersetzt wurde. Da Arrays sich
       // nicht teilweise mischen lassen: vollständige Fassung bei einer
@@ -2503,6 +2646,7 @@ Hooks.once('babele.init', (babele) => {
     'Item.armor': {
       description: 'system.description',
       scifiNotes: { path: 'system.notes', converter: 'scifiItemNotes' },
+      scifiMinStr: { path: 'system.minStr', converter: 'scifiMinStr' },
     },
     // Schild-Items führen ihre Beschreibung ebenfalls als String unter
     // system.description.
@@ -2517,6 +2661,8 @@ Hooks.once('babele.init', (babele) => {
       scifiNotes: { path: 'system.notes', converter: 'scifiItemNotes' },
       scifiActions: { path: 'system.actions.additional', converter: 'scifiActionButtons' },
       scifiTrait: { path: 'system.actions.trait', converter: 'scifiActionTrait' },
+      scifiWeaponRange: { path: 'system.range', converter: 'scifiWeaponRange' },
+      scifiWeaponAmmo: { path: 'system.ammo', converter: 'scifiWeaponAmmo' },
     },
     'Item.action': {
       description: 'system.description',
@@ -2541,9 +2687,11 @@ Hooks.once('babele.init', (babele) => {
       // des powers-Packs weiter greifen; der Converter füllt nur die
       // eingebetteten Mächte.
       trapping: { path: 'system.trapping', converter: 'scifiPowerTrapping' },
-      rank: { path: 'system.rank', converter: 'scifiPowerRank' },
-      range: { path: 'system.range', converter: 'scifiPowerRange' },
-      duration: { path: 'system.duration', converter: 'scifiPowerDuration' },
+      // Eigene Feldnamen: Unter einem Namen, den auch ein anderes Modul für
+      // Item.power vergibt, bliebe nur die zuletzt registrierte Zuordnung übrig.
+      scifiPowerRank: { path: 'system.rank', converter: 'scifiPowerRank' },
+      scifiPowerRange: { path: 'system.range', converter: 'scifiPowerRange' },
+      scifiPowerDuration: { path: 'system.duration', converter: 'scifiPowerDuration' },
     },
   });
 
@@ -2606,11 +2754,42 @@ function argaResortScifiBanners(root) {
 // Sortierbaum der Sidebar aber nicht neu auf - der steht zu diesem Zeitpunkt
 // längst mit den englischen Labels. Angezeigt werden deutsche Namen, sortiert
 // wird nach englischen, die Liste wirkt willkürlich. Deshalb wird beim Zeichnen
-// im DOM nachsortiert, IMMER und unabhängig von der Sortier-Einstellung des
-// Ordners: der Modul-Ordner steht ab Werk auf manuell, und keines der Packs hat
-// einen eigenen sort-Wert. Eine von Hand gezogene Reihenfolge hält hier
-// deshalb nicht - gewollt, denn nur die deutsche Sortierung passt zu den
-// angezeigten Namen. Rein kosmetisch: es werden <li>-Elemente umgeordnet.
+// im DOM nachsortiert. Rein kosmetisch: es werden <li>-Elemente umgeordnet.
+//
+// Die deutsche Reihenfolge gilt nur, wenn die Ebene der Zeile auf
+// „alphabetisch" steht; bei manueller Sortierung bleibt die gezogene
+// Reihenfolge stehen.
+function argaSortsAlphabetically(row) {
+  const folderId = row.closest('li.folder[data-folder-id]')?.dataset?.folderId;
+  if (folderId) {
+    const folder = game.folders?.get(folderId);
+    if (folder) return folder.sorting === 'a';
+  }
+  try { return game.packs?.sortingMode === 'a'; } catch (e) { return false; }
+}
+
+// Der Kompendium-Ordner des Originals steht ab Werk auf „manuell". Er wird
+// einmalig auf „alphabetisch" gestellt; der Merker ist eine Welteinstellung,
+// damit eine spätere Umstellung durch den Nutzer bestehen bleibt. Ordner darf
+// nur der SL ändern.
+async function argaVoreinstellungOrdnerSortierung() {
+  try {
+    if (!game.user?.isGM) return;
+    if (game.settings.get(MODULE_ID, 'ordnerSortierungVoreingestellt') === true) return;
+    const folder = game.packs?.get(ARGA_BOOK_PACK)?.folder;
+    if (folder && folder.sorting !== 'a') await folder.update({ sorting: 'a' });
+    await game.settings.set(MODULE_ID, 'ordnerSortierungVoreingestellt', true);
+    ui.compendium?.render();
+  } catch (e) {
+    console.warn(`${MODULE_ID} | Ordner-Sortierung konnte nicht voreingestellt werden`, e);
+  }
+}
+
+Hooks.once('ready', () => {
+  if (!argaActive()) return;
+  argaVoreinstellungOrdnerSortierung();
+});
+
 function argaSortScifiDirectory(root) {
   const collator = new Intl.Collator(game.i18n.lang);
   const titleOf = (li) => (li.querySelector('.compendium-name, .entry-name')?.textContent ?? '').trim();
@@ -2625,9 +2804,10 @@ function argaSortScifiDirectory(root) {
 
   for (const [parent, items] of byParent) {
     if (items.length < 2) continue;
+    if (!argaSortsAlphabetically(items[0])) continue;
     if (items.some((li) => !titleOf(li))) continue;
     const sorted = items.slice().sort((a, b) => collator.compare(titleOf(a), titleOf(b)));
-    if (items.every((li, i) => li === sorted[i])) continue;   // steht schon richtig
+    if (items.every((li, i) => li === sorted[i])) continue;
     // An genau der Stelle wieder einsetzen, an der die Gruppe stand – Packs
     // anderer Module in derselben Liste bleiben dadurch, wo sie sind.
     const anchor = items[0].previousSibling;
@@ -2645,7 +2825,7 @@ const ARGA_ADVENTURES_PACK = `${ORIGINAL_ID}.adventures`;
 function argaMoveSavageTalesLast(root) {
   for (const adv of root.querySelectorAll(`li[data-pack="${ARGA_ADVENTURES_PACK}"]`)) {
     const parent = adv.parentElement;
-    if (!parent) continue;
+    if (!parent || !argaSortsAlphabetically(adv)) continue;
     // Nur innerhalb der eigenen Gruppe, Packs anderer Module bleiben stehen.
     const sibs = Array.from(parent.children).filter(
       (li) => li.matches?.(`li[data-pack^="${ORIGINAL_ID}."]`)
@@ -2662,7 +2842,7 @@ const ARGA_BOOK_PACK = `${ORIGINAL_ID}.book`;
 function argaMoveRulesFirst(root) {
   for (const book of root.querySelectorAll(`li[data-pack="${ARGA_BOOK_PACK}"]`)) {
     const parent = book.parentElement;
-    if (!parent) continue;
+    if (!parent || !argaSortsAlphabetically(book)) continue;
     // Nur innerhalb der eigenen Gruppe, Packs anderer Module bleiben stehen.
     const sibs = Array.from(parent.children).filter(
       (li) => li.matches?.(`li[data-pack^="${ORIGINAL_ID}."]`)
@@ -2758,7 +2938,7 @@ async function argaUebersetzeZusatzwerte() {
   try {
     felder = game.settings.get('swade', 'settingFields');
   } catch {
-    return;                                  // System nicht bereit – nichts tun
+    return;                                  // Einstellung noch nicht registriert
   }
   const akteurswerte = felder?.actor;
   if (!akteurswerte || typeof akteurswerte !== 'object') return;
@@ -2766,7 +2946,7 @@ async function argaUebersetzeZusatzwerte() {
   const neu = foundry.utils.deepClone(felder);
   let geaendert = false;
   for (const [schluessel, texte] of Object.entries(argaZusatzwertText)) {
-    if (akteurswerte[schluessel]?.label !== texte.en) continue;   // nur den Originalwert ersetzen
+    if (akteurswerte[schluessel]?.label !== texte.en) continue;
     neu.actor[schluessel].label = texte.de;
     geaendert = true;
   }
@@ -2782,6 +2962,45 @@ Hooks.once('ready', argaUebersetzeZusatzwerte);
 Hooks.on('updateSetting', (setting) => {
   if (setting?.key !== 'swade.settingFields') return;
   argaUebersetzeZusatzwerte();
+});
+
+
+// Die fünf Bogen-Designs des Originalmoduls für die Einstellung „Design der
+// Bögen" des GRW-Moduls. Das Original meldet je Design einen Charakter-, einen
+// Fahrzeug- und einen Gegenstandsbogen an; der Gegenstandsbogen gilt für alle
+// Gegenstandstypen. Ein Eintrag mit einem nicht angemeldeten Bogen wird vom
+// GRW-Modul als Ganzes verworfen.
+const ARGA_BOGEN_GEGENSTANDSTYPEN = ['weapon', 'armor', 'ancestry', 'shield', 'gear', 'edge', 'hindrance', 'skill',
+  'power', 'ability', 'consumable', 'action'];
+
+const argaBogenDesigns = [
+  { id: 'scifi-cyberpunk', label: 'SciFi – Cyberpunk', klasse: 'Cyberpunk', ring: 'cyberpunk' },
+  { id: 'scifi-militaer', label: 'SciFi – Militär', klasse: 'Military', ring: 'military' },
+  { id: 'scifi-pulp', label: 'SciFi – Pulp', klasse: 'Pulp', ring: 'pulp' },
+  { id: 'scifi-space-opera', label: 'SciFi – Space Opera', klasse: 'SpaceOpera', ring: 'space-opera' },
+  { id: 'scifi-techno-horror', label: 'SciFi – Techno-Horror', klasse: 'TechnoHorror', ring: 'techno-horror' },
+];
+
+// Das GRW-Modul ruft den Hook in seinem „ready"-Hook auf; die Anmeldung muss
+// deshalb schon beim Laden des Skripts stehen.
+Hooks.on('argasBogenDesigns', (designs) => {
+  if (!Array.isArray(designs) || !argaActive()) return;
+  for (const design of argaBogenDesigns) {
+    const gegenstandsbogen = `swade.SwadeSfcItem${design.klasse}`;
+    designs.push({
+      id: design.id,
+      label: design.label,
+      modul: ORIGINAL_ID,
+      sheetClasses: {
+        Actor: {
+          character: `swade.SwadeSfc${design.klasse}`,
+          vehicle: `swade.SwadeSfcVehicleV2${design.klasse}`,
+        },
+        Item: Object.fromEntries(ARGA_BOGEN_GEGENSTANDSTYPEN.map((typ) => [typ, gegenstandsbogen])),
+      },
+      tokenRing: `${ORIGINAL_ID}-${design.ring}`,
+    });
+  }
 });
 
 
@@ -2813,6 +3032,32 @@ const ARGA_GRW_TITEL = "Arga's SWADE Translation (German)";
 const ARGA_GRW_DIALOG = '.arga-welcome-dialog';
 
 let argaWelcomeOpen = false;
+
+// Motive, deren Umriss in der Schließ-Animation erscheint (Klassen `arga-sfc-motiv-…` in
+// welcome.css). Jedes Öffnen des Fensters nimmt das nächste der Reihe.
+const ARGA_WELCOME_SCHATTEN = ['kampflaeufer', 'sternenkreuzer', 'roboter', 'leichter-jaeger', 'cyborg', 'patrouillengleiter'];
+
+function argaModulVersion() {
+  try { return String(game.modules.get(MODULE_ID)?.version ?? ''); } catch (e) { return ''; }
+}
+
+// Das Ausblenden gilt nur für die Modulversion, bei der es gesetzt wurde. Bei jeder anderen
+// Version wird der Haken zurückgenommen, damit die Moduleinstellung den Zustand zeigt.
+function argaWelcomeAusgeblendet() {
+  if (game.settings.get(MODULE_ID, 'welcomeDismissed') !== true) return false;
+  if (game.settings.get(MODULE_ID, 'welcomeDismissedVersion') === argaModulVersion()) return true;
+  game.settings.set(MODULE_ID, 'welcomeDismissed', false);
+  return false;
+}
+
+function argaNaechsterSchatten() {
+  let stelle = 0;
+  try {
+    stelle = Number(game.settings.get(MODULE_ID, 'welcomeSchatten')) || 0;
+    game.settings.set(MODULE_ID, 'welcomeSchatten', (stelle + 1) % ARGA_WELCOME_SCHATTEN.length);
+  } catch (e) {}
+  return ARGA_WELCOME_SCHATTEN[stelle % ARGA_WELCOME_SCHATTEN.length];
+}
 
 // Die Stilvorlage steht in module.json unter "styles". Foundry liest diese Datei
 // aber nur beim SERVERSTART ein – wer das Modul aktualisiert und die Welt bloß
@@ -2875,7 +3120,7 @@ async function argaShowWelcomeDialog() {
   // „Nicht mehr anzeigen" gilt nur, solange die Voraussetzung erfüllt ist.
   if (grwAktiv) {
     try {
-      if (game.settings.get(MODULE_ID, 'welcomeDismissed') === true) return;
+      if (argaWelcomeAusgeblendet()) return;
     } catch (e) {
       return;
     }
@@ -2910,14 +3155,15 @@ async function argaShowWelcomeDialog() {
       <img src="${LOGO}" alt="" width="436" height="255" style="width:150px;height:auto;">
       <div class="arga-sfc-center">Danke für das Installieren von</div>
       <div class="arga-sfc-title">Arga's SWADE SciFi Companion (German)</div>
-      <div>Es handelt sich um ein inoffizielles Fan-Produkt, welches (mit vorliegender Genehmigung) das kostenpflichtige englische Originalmodul</div>
+      <div>Es handelt sich um ein Fan-Produkt, welches mit ausdrücklicher Genehmigung von Ulisses Spiele das kostenpflichtige englische Originalmodul</div>
       <div class="arga-sfc-original">Savage Worlds Science Fiction Companion (swade-scifi-companion)</div>
       <div>mittels des Moduls <strong>Babele</strong> ins Deutsche übersetzt. Die Originaldateien werden dabei nicht verändert. Items, die bei aktivem Modul erstellt wurden, bleiben allerdings dauerhaft deutsch.</div>
+      <div style="margin-top:0.4rem;">Englische Inhalte, die schon in deiner Spielwelt liegen, überträgt der Konverter des Moduls <strong><em>${ARGA_GRW_TITEL}</em></strong> bei Bedarf dauerhaft ins Deutsche (zu finden in den Moduleinstellungen).</div>
       <div class="arga-sfc-center" style="margin-top:0.4rem;">Viel Spaß – Arga.</div>
       ${hinweis}
       <hr>
       <label class="arga-sfc-dismiss">
-        <input type="checkbox" name="dismiss"> Nicht mehr anzeigen
+        <input type="checkbox" name="dismiss"> Begrüßungsfenster nicht mehr anzeigen
       </label>
     </div>
   `;
@@ -2982,6 +3228,7 @@ async function argaShowWelcomeDialog() {
     // ist gleichgültig, wann Foundry die Höhe misst - es misst im Augenblick
     // des Öffnens, wodurch das Fenster sonst am unteren Rand landet.
     el.classList.add('arga-sfc-zentriert');
+    el.classList.add(`arga-sfc-motiv-${argaNaechsterSchatten()}`);
 
     // Liegt ein GRW-Begrüßungsfenster darüber, legt sich dieses dahinter; es
     // ist breiter und schaut deshalb seitlich hervor. Beide bleiben mittig.
@@ -3039,6 +3286,10 @@ Hooks.once('ready', () => {
   // Datei sonst – deshalb hier wie beim Begrüßungsfenster notfalls nachladen.
   argaEnsureStylesheet('anzeige.css');
 
+  // Vor dem Öffnen der Fenster, weil Nachbarmodule die Einstellung `welcomeDismissed` lesen,
+  // um ihr eigenes Fenster auszurichten.
+  try { argaWelcomeAusgeblendet(); } catch (e) {}
+
   // Kurz warten: Dieses Modul lädt alphabetisch VOR dem GRW-Modul, dessen
   // Begrüßungsfenster gäbe es beim sofortigen Öffnen also noch nicht – das
   // eigene ließe sich weder dahinter legen noch daran ausrichten.
@@ -3047,8 +3298,9 @@ Hooks.once('ready', () => {
 
 // Wird die GRW-Übersetzung im laufenden Spiel abgeschaltet, ist die
 // Voraussetzung sofort wieder offen – dann erinnert das Fenster gleich daran.
-Hooks.on('updateSetting', (setting) => {
-  const key = setting?.key ?? `${setting?.namespace ?? ''}.${setting?.name ?? ''}`;
+// Client-Einstellungen lösen kein 'updateSetting' aus, sondern
+// 'clientSettingChanged'.
+Hooks.on('clientSettingChanged', (key) => {
   if (key !== `${ARGA_GRW_ID}.moduleDisabled`) return;
   if (argaGrwUebersetzungAktiv()) return;
   argaShowWelcomeDialog();

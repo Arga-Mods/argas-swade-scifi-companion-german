@@ -18,3 +18,20 @@
 
 /* Die Schriftgröße bleibt unverändert; in den beiden längsten Namen steht
    hinter dem „/" ein unsichtbares Trennzeichen (U+200B). */
+
+/* Schiffsnamen und andere Hervorhebungen stehen in kursiv gesetzten Vorlesetexten aufrecht. */
+.argas-aufrecht {
+  font-style: normal;
+}
+
+/* Die Initiale (Impact, 5em) ist höher als drei Textzeilen. Mit den Rändern des
+   Originals ragt ihr Fuß in die vierte Zeile, die unter ihr umbricht. Die Ränder
+   schieben sie um 0,125em nach oben, sodass sie auf der Grundlinie der dritten
+   Zeile steht; ihre Summe bleibt gleich, damit weiter drei Zeilen neben ihr laufen. */
+.swadesfc-wrapper .journal-entry-content p.drop-caps.drop-caps::first-letter,
+.swadesfc-wrapper .editor-content p.drop-caps.drop-caps::first-letter,
+.swadesfc-wrapper details .content.description p.drop-caps.drop-caps::first-letter,
+.swadesfc-wrapper details .content > .description p.drop-caps.drop-caps::first-letter {
+  margin-top: -0.175em;
+  margin-bottom: -0.075em;
+}

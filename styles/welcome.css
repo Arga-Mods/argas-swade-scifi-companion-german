@@ -87,6 +87,9 @@
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
+  /* Mit dem Zeilenabstand des Kastens (0.55rem) ergibt das oben denselben
+     Abstand zur Linie wie unten zum Kastenrand (0.9rem). */
+  margin-top: 0.35rem;
 }
 
 /* Knopfleiste: liegt bei DialogV2 mit im Fensterinhalt, also ebenfalls über
@@ -118,4 +121,150 @@
 .application.dialog.arga-scifi-welcome .form-footer button:hover {
   background: rgba(114, 167, 183, 0.35);
   box-shadow: 0 0 8px rgba(114, 167, 183, 0.6);
+}
+
+/* Schließen: Foundry setzt dabei die Klasse `minimizing` und `max-height: 0`, blendet den Inhalt
+   aus und wartet auf das Ende eines CSS-Übergangs (höchstens eine Sekunde). Hier bleibt das
+   Fenster stattdessen in voller Größe stehen, geht in weißem Bildrauschen unter und fällt wie
+   ein abgeschalteter Röhrenbildschirm zur Mitte hin zusammen. Der Übergang auf `outline-offset`
+   ist unsichtbar und dient nur als Endsignal für Foundry; die Übergänge der Kindelemente sind
+   abgeschaltet, weil ihr Ende das Signal vorzeitig auslösen würde. */
+.application.dialog.arga-scifi-welcome.minimizing {
+  max-height: 100vh !important;
+  outline-offset: 1px;
+  transition: outline-offset 0.85s linear;
+  /* Foundry legt den Drehpunkt der Fenster nach oben links. */
+  transform-origin: center;
+  animation: arga-sfc-abschalten 0.85s linear forwards;
+}
+
+/* `scale` wirkt vor `transform` und staucht die Verschiebung der Zentrierung mit; das Fenster
+   wandert dann beim Zusammenfallen nach unten. `translate` wird nicht gestaucht. */
+.application.dialog.arga-scifi-welcome.arga-sfc-zentriert.minimizing {
+  transform: none;
+  translate: -50% -50%;
+}
+
+/* Das Korn ist ein eingebettetes SVG-Rauschen; es springt in kurzen Schritten, damit es flimmert. */
+.application.dialog.arga-scifi-welcome.minimizing::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  border-radius: inherit;
+  background: #e6edf2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='1' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.13 0 0 0 0 0.2 0 0 0 0 0.27 7 0 0 0 -3.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") 0 0 / 500px 500px;
+  image-rendering: pixelated;
+  opacity: 0;
+  animation: arga-sfc-rauschen 0.85s ease-in forwards, arga-sfc-krisseln 0.2s steps(1) infinite;
+}
+
+/* Schattenbild über dem Rauschen. Das freigestellte Bild aus dem Originalmodul dient nur als
+   Maske einer dunklen Fläche; es wird verlinkt und nicht mitgeliefert. Welches Motiv gezeigt
+   wird, bestimmt die Klasse `arga-sfc-motiv-…`, die register.js setzt. Die Fahrzeug-Token zeigen
+   mit dem Bug nach unten und werden deshalb gedreht (`--arga-sfc-drehung`). */
+.application.dialog.arga-scifi-welcome[class*="arga-sfc-motiv-"].minimizing::before {
+  content: "";
+  position: absolute;
+  inset: 13% 16%;
+  z-index: 11;
+  pointer-events: none;
+  background: #1b2c3c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='1' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.9 0 0 0 0 0.94 0 0 0 0 0.97 7 0 0 0 -3.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") 0 0 / 500px 500px;
+  image-rendering: pixelated;
+  -webkit-mask: var(--arga-sfc-motiv) center / contain no-repeat;
+  mask: var(--arga-sfc-motiv) center / contain no-repeat;
+  rotate: var(--arga-sfc-drehung, 0deg);
+  filter: blur(5px);
+  opacity: 0;
+  animation: arga-sfc-schatten 0.85s ease-out forwards, arga-sfc-krisseln 0.2s steps(1) infinite;
+}
+
+.application.dialog.arga-scifi-welcome.arga-sfc-motiv-kampflaeufer {
+  --arga-sfc-motiv: url("../../swade-scifi-companion/assets/art/dos-20-predominator-unique-soparie.webp");
+}
+
+.application.dialog.arga-scifi-welcome.arga-sfc-motiv-sternenkreuzer {
+  --arga-sfc-motiv: url("../../swade-scifi-companion/assets/tokens/vehicles/commercial-starliner-pickard.webp");
+  --arga-sfc-drehung: 180deg;
+}
+
+.application.dialog.arga-scifi-welcome.arga-sfc-motiv-roboter {
+  --arga-sfc-motiv: url("../../swade-scifi-companion/assets/art/iron-mad-robot-donald-crank.webp");
+}
+
+.application.dialog.arga-scifi-welcome.arga-sfc-motiv-leichter-jaeger {
+  --arga-sfc-motiv: url("../../swade-scifi-companion/assets/tokens/vehicles/light-fighter-pickard.webp");
+  --arga-sfc-drehung: 180deg;
+}
+
+.application.dialog.arga-scifi-welcome.arga-sfc-motiv-cyborg {
+  --arga-sfc-motiv: url("../../swade-scifi-companion/assets/art/cyborg-scifi.webp");
+}
+
+.application.dialog.arga-scifi-welcome.arga-sfc-motiv-patrouillengleiter {
+  --arga-sfc-motiv: url("../../swade-scifi-companion/assets/tokens/vehicles/vtol-patrol-craft-picard.webp");
+  --arga-sfc-drehung: 180deg;
+}
+
+.application.dialog.arga-scifi-welcome.minimizing * {
+  transition: none !important;
+}
+
+.application.dialog.arga-scifi-welcome.minimizing .window-content {
+  display: flex;
+}
+
+@keyframes arga-sfc-rauschen {
+  0% { opacity: 0; }
+  28% { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+@keyframes arga-sfc-krisseln {
+  0% { background-position: 0 0; }
+  25% { background-position: -67px 43px; }
+  50% { background-position: 91px -118px; }
+  75% { background-position: -143px -59px; }
+}
+
+@keyframes arga-sfc-schatten {
+  0% { opacity: 0; scale: 0.95; }
+  24% { opacity: 0; scale: 0.95; }
+  42% { opacity: 0.5; scale: 1; }
+  52% { opacity: 0.38; scale: 1.01; }
+  62% { opacity: 0.55; scale: 1.02; }
+  100% { opacity: 0.5; scale: 1.05; }
+}
+
+@keyframes arga-sfc-abschalten {
+  0% {
+    scale: 1 1;
+    opacity: 1;
+    filter: none;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+  }
+  28% {
+    scale: 1 1;
+    opacity: 1;
+    filter: none;
+    box-shadow: 0 0 46px 10px rgba(190, 225, 240, 0.75), 0 0 110px 30px rgba(114, 167, 183, 0.4);
+  }
+  76% {
+    scale: 1 1;
+    opacity: 1;
+    filter: none;
+    box-shadow: 0 0 46px 10px rgba(190, 225, 240, 0.75), 0 0 110px 30px rgba(114, 167, 183, 0.4);
+  }
+  90% {
+    scale: 1 0.012;
+    opacity: 1;
+    filter: brightness(1.6);
+    box-shadow: 0 0 30px 6px rgba(220, 240, 250, 0.9);
+  }
+  100% {
+    scale: 0 0.012;
+    opacity: 0;
+    filter: brightness(2);
+    box-shadow: 0 0 0 0 rgba(220, 240, 250, 0);
+  }
 }

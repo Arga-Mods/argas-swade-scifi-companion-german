@@ -5,14 +5,14 @@
 
 
 <p align="center">
-  <img src="screenshots/scifi-kompendium.webp" alt="Fan-Logo" width="570">
+  <img src="assets/icons/Savage-Worlds-Fanprodukt-Logo.webp" alt="scifi" width="250">
 
-  <img src="assets/icons/Savage-Worlds-Fanprodukt-Logo.webp" alt="scifi" width="300">
+  <img src="screenshots/scifi-kompendium.webp" alt="Fan-Logo" width="500">
 </p>
 
 # Arga's SWADE SciFi Companion (German)
 
-Dieses inoffizielle Modul für Foundry VTT übersetzt das komplette offizielle (kostenpflichtige) englische Modul ***Savage Worlds Science Fiction Companion*** von Pinnacle ins Deutsche. Die Übersetzung wird über das Modul ***Babele*** realisiert und die Originalinhalte werden dabei nicht verändert.<br>
+Dieses Fan-Modul für Foundry VTT übersetzt das komplette (kostenpflichtige) englische Originalmodul ***Savage Worlds Science Fiction Companion*** von Pinnacle ins Deutsche. Die Übersetzung wird über das Modul ***Babele*** realisiert und die Originalinhalte werden dabei nicht verändert.<br>
 Die Übersetzungstexte basieren auf dem deutschen ***Science-Fiction-Kompendium*** von Ulisses Spiele. Eine Genehmigung zur Nutzung der Texte liegt vor.
 
 Übersetzt werden **alle 17 Kompendien** des Originalmoduls, einschließlich der kompletten Regeln, der Items sowie Makros und Tabellen.
@@ -28,7 +28,7 @@ Die Übersetzungstexte basieren auf dem deutschen ***Science-Fiction-Kompendium*
 
 <br>
 
-> **Hinweis:** Items und Akteure, die bei aktivem Modul aus den Kompendien in die Spielwelt gezogen wurden, bleiben dauerhaft deutsch – auch dann, wenn das Übersetzungsmodul später deaktiviert wird.
+Items und Akteure, die bei aktivem Modul aus den Kompendien in die Spielwelt gezogen wurden, bleiben dauerhaft deutsch – auch dann, wenn das Übersetzungsmodul später deaktiviert wird.
 
 <br>
 
@@ -70,21 +70,19 @@ In allen Kompendien funktioniert die Suche auch mit Umlauten.
 ## Manifest-URL
 https://github.com/Arga-Mods/argas-swade-scifi-companion-german/releases/latest/download/module.json
 
+## FoundryVTT.com
+https://foundryvtt.com/packages/argas-swade-scifi-companion-german
+
 <br>
 
 ## Rechte
-**Savage Worlds** und **SWADE** sind Eigentum der ***Pinnacle Entertainment Group***; die deutschsprachigen Rechte liegen bei ***Ulisses Spiele***. Dieses inoffizielle Fan-Projekt liefert (mit vorliegender Genehmigung) die deutschen Regeltexte von Ulisses Spiele als Babele-Übersetzung für das kostenpflichtige englische Originalmodul `swade-scifi-companion`, welches installiert sein muss und durch ***Arga's SWADE SciFi Companion (German)*** nicht ersetzt wird.
+**Savage Worlds** und **SWADE** sind Eigentum der ***Pinnacle Entertainment Group***; die deutschsprachigen Rechte liegen bei ***Ulisses Spiele***. Dieses Fan-Projekt liefert mit ausdrücklicher Genehmigung von Ulisses Spiele die deutschen Regeltexte des Verlags als Babele-Übersetzung für das kostenpflichtige englische Originalmodul `swade-scifi-companion`, welches installiert sein muss und durch ***Arga's SWADE SciFi Companion (German)*** nicht ersetzt wird.
 
 <br>
 
 ---
 
-## Wirf auch gerne einen Blick auf meine anderen Module
-
-* **[Arga's SWADE Translation (German)](https://github.com/Arga-Mods/argas-swade-translation-german)** – Die deutsche Übersetzung des ***SWADE-Grundregelwerks***; Voraussetzung für dieses Modul.
-* **[Arga's Dice Roller](https://github.com/Arga-Mods/argas-dice-roller)** – Ein *systemunabhängiges* Würfelmodul mit einem SL-Button für einen Schicksalswurf sowie zusätzlichen Funktionen und Würfelmechaniken speziell für das ***Savage-Worlds-System***, wie Patzer-Erkennung, Benny-Wiederholungswürfe, Wurfanforderungen und Dramatische Aufgaben.
-* **[Arga's Benny & Wound Panel (SWADE)](https://github.com/Arga-Mods/argas-benny-and-wound-panel-swade)** – Ein Panel für ***Savage Worlds*** zum schnellen Anpassen von Bennys, Wunden und Erschöpfung.
-* **[Arga's Day-Night Slider](https://github.com/Arga-Mods/argas-day-night-slider)** – Ein Schieberegler für einen sanften Tag-Nacht-Übergang in deinen Szenen.
+<p align="center"><a href="https://github.com/Arga-Mods"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arga-Mods/Arga-Mods/main/assets/more-de-dark.svg"><img src="https://raw.githubusercontent.com/Arga-Mods/Arga-Mods/main/assets/more-de-light.svg" width="560" alt="Weitere Module von Arga"></picture></a></p>
 
 ---
 

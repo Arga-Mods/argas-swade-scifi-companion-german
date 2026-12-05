@@ -27,7 +27,7 @@
   },
   "2et9h9rnoQ9JF001": {
    "name": "Attraktiv (einmal) (c)",
-   "description": "<p><strong>Stress 2(2):</strong></p> <p>Verchromte oder modellierte Züge sind darauf ausgelegt zu gefallen. Der Charakter erhält einen Bonus von +1 auf Darbietungs- und Überredenproben. Kann ein zweites Mal erworben werden, um den Bonus auf +2 zu erhöhen. Der maximale Bonus dieses Implantats, des Talents Attraktiv/Sehr Attraktiv oder des Implantats Fertigkeitsbonus beträgt +2, aber sie sind bis zu diesem Punkt kumulativ.</p>",
+   "description": "<p><strong>Stress 2(2):</strong></p> <p>Verchromte oder modellierte Züge sind darauf ausgelegt zu gefallen. Der Charakter erhält einen Bonus von +1 auf Darbietungs- und Überredenproben. Kann ein zweites Mal erworben werden, um den Bonus auf +2 zu erhöhen. Der maximale Bonus dieses Implantats, des Talents <em>Attraktiv/Sehr Attraktiv</em> oder des Implantats Fertigkeitsbonus beträgt +2, aber sie sind bis zu diesem Punkt kumulativ.</p>",
    "effects": {
     "Attractive (Strain)": {
      "name": "Attraktiv (Stress)"
@@ -124,7 +124,7 @@
   },
   "2et9h9rnoQ9JF012": {
    "name": "Maultier (c)",
-   "description": "<p><strong>Stress 1(1):</strong></p> <p>Das Skelett des Charakters wurde gestärkt. Er behandelt seine Stärke als einen Würfeltyp höher, wenn er Belastung und Mindeststärke bestimmt, um Ausrüstung ohne Abzug zu benutzen. Dies ist kumulativ mit Talenten wie Kräftig und Soldat.</p>",
+   "description": "<p><strong>Stress 1(1):</strong></p> <p>Das Skelett des Charakters wurde gestärkt. Er behandelt seine <em>Stärke</em> als einen Würfeltyp höher, wenn er Belastung und Mindeststärke bestimmt, um Ausrüstung ohne Abzug zu benutzen. Dies ist kumulativ mit Talenten wie <em>Kräftig</em> und <em>Soldat</em>.</p>",
    "effects": {
     "Mule (Strain)": {
      "name": "Maultier (Stress)"
@@ -149,7 +149,7 @@
   },
   "2et9h9rnoQ9JF015": {
    "name": "Ersatzorgane (c)",
-   "description": "<p><strong>Stress 1(U):</strong></p> <p>Diese kybernetischen Einbauten ersetzen oder verstärken Organe, die durch Traumata oder Krankheiten beschädigt wurden. Damit werden permanente Verletzungen oder Handicaps wie Einäugig usw. automatisch behoben.</p>",
+   "description": "<p><strong>Stress 1(U):</strong></p> <p>Diese kybernetischen Einbauten ersetzen oder verstärken Organe, die durch Traumata oder Krankheiten beschädigt wurden. Damit werden permanente Verletzungen oder Handicaps wie <em>Einäugig</em> usw. automatisch behoben.</p>",
    "effects": {
     "Replacement Organs (Strain)": {
      "name": "Ersatzorgane (Stress)"
@@ -179,7 +179,7 @@
   },
   "2et9h9rnoQ9JF018": {
    "name": "Fertigkeitsbonus (c)",
-   "description": "<p><strong>Stress 1(U):</strong></p> <p>Dies ist eine Reihe verschiedener Geräte, die einen Bonus von +1 auf eine beliebige Fertigkeit geben. Ein Auge mit überlagertem Zielkreuz der Waffe kann zum Beispiel einen Bonus auf Schießen geben. Wenn es zweimal gekauft wird, erhöht sich der Bonus auf +2. Der Charakter kann beliebig viele dieser Implantate haben, aber sie können nie mehr als +2 auf eine Fertigkeit geben.</p>",
+   "description": "<p><strong>Stress 1(U):</strong></p> <p>Dies ist eine Reihe verschiedener Geräte, die einen Bonus von +1 auf eine beliebige Fertigkeit geben. Ein Auge mit überlagertem Zielkreuz der Waffe kann zum Beispiel einen Bonus auf <em>Schießen</em> geben. Wenn es zweimal gekauft wird, erhöht sich der Bonus auf +2. Der Charakter kann beliebig viele dieser Implantate haben, aber sie können nie mehr als +2 auf eine Fertigkeit geben.</p>",
    "effects": {
     "Skill Bonus (Strain)": {
      "name": "Fertigkeitsbonus (Stress)"
@@ -217,11 +217,11 @@
   },
   "4x2t8tNpXav5T002": {
    "name": "Offene Kanzel (w)",
-   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Der Mech ist offen und setzt seinen Träger den Witterungsbedingungen aus. Er kann als Angesagtes Ziel anvisiert werden und erhält keinen Bonus durch die Panzerung des Mechs (auch nicht, wenn das Fahrzeug einen Kritischen Fahrzeugtreffer erleidet).</p>"
+   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Der Mech ist offen und setzt seinen Träger den Witterungsbedingungen aus. Er kann als <em>Angesagtes Ziel</em> anvisiert werden und erhält keinen Bonus durch die Panzerung des Mechs (auch nicht, wenn das Fahrzeug einen Kritischen Fahrzeugtreffer erleidet).</p>"
   },
   "4x2t8tNpXav5T003": {
    "name": "Feedback (w)",
-   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Die Verbindung zwischen dem Piloten und dem Mech ist ungewöhnlich stark. Der Pilot wird jedes Mal Angeschlagen, wenn der Mech eine Wunde erleidet.</p>"
+   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Die Verbindung zwischen dem Piloten und dem Mech ist ungewöhnlich stark. Der Pilot wird jedes Mal <em>Angeschlagen</em>, wenn der Mech eine <em>Wunde</em> erleidet.</p>"
   },
   "4x2t8tNpXav5T004": {
    "name": "Knifflig (w)",
@@ -229,7 +229,7 @@
   },
   "4x2t8tNpXav5T005": {
    "name": "Anfällig (w)",
-   "description": "<p><strong>Mods: -2(2)</strong></p> <p>Der Rahmen des Mechs ist für seine Masse besonders zerbrechlich. Verringere die Anzahl der Wunden jedes Mal um -1, wenn diese negative Eigenschaft gewählt wird.</p>"
+   "description": "<p><strong>Mods: -2(2)</strong></p> <p>Der Rahmen des Mechs ist für seine Masse besonders zerbrechlich. Verringere die Anzahl der <em>Wunden</em> jedes Mal um -1, wenn diese negative Eigenschaft gewählt wird.</p>"
   },
   "4x2t8tNpXav5T006": {
    "name": "Ineffizient (w)",
@@ -245,19 +245,19 @@
   },
   "4x2t8tNpXav5T009": {
    "name": "Verringerte Manövrierfähigkeit (w)",
-   "description": "<p><strong>Mods: -2(6)</strong></p> <p>Ziehe jedes Mal -1 von der Manövrierfähigkeit des Mechs ab, wenn diese Eigenschaft gewählt wird, bis zu einem maximalen Abzug von -6. Kann nicht mit Manövrierfähig kombiniert werden.</p>"
+   "description": "<p><strong>Mods: -2(6)</strong></p> <p>Ziehe jedes Mal -1 von der Manövrierfähigkeit des Mechs ab, wenn diese Eigenschaft gewählt wird, bis zu einem maximalen Abzug von -6. Kann nicht mit <em>Manövrierfähig</em> kombiniert werden.</p>"
   },
   "4x2t8tNpXav5T010": {
    "name": "Verringerte Geschwindigkeit (w)",
-   "description": "<p><strong>Mods: -2(3)</strong></p> <p>Der Mech opfert Geschwindigkeit für niedrigere Kosten und mehr Platz. Verringere seine @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom09walker.JournalEntryPage.09basics00000000#geschwindigkeitsstufen]{Geschwindigkeitsstufe} jedes Mal um eine Stufe, wenn diese Mod genommen wird. Diese Mod kann nicht mit Erhöhte Geschwindigkeit kombiniert werden.</p>"
+   "description": "<p><strong>Mods: -2(3)</strong></p> <p>Der Mech opfert Geschwindigkeit für niedrigere Kosten und mehr Platz. Verringere seine @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom09walker.JournalEntryPage.09basics00000000#geschwindigkeitsstufen]{Geschwindigkeitsstufe} jedes Mal um eine Stufe, wenn diese Mod genommen wird. Diese Mod kann nicht mit Erhöhte <em>Geschwindigkeit</em> kombiniert werden.</p>"
   },
   "4x2t8tNpXav5T011": {
    "name": "Verringerte Stärke (w)",
-   "description": "<p><strong>Mods: -2(4)</strong></p> <p>Die Kunstmuskeln des Mechs sind schwächer als sonst. Reduziere seine Stärke jedes Mal um einen Würfeltyp, wenn diese Mod genommen wird.</p>"
+   "description": "<p><strong>Mods: -2(4)</strong></p> <p>Die Kunstmuskeln des Mechs sind schwächer als sonst. Reduziere seine <em>Stärke</em> jedes Mal um einen Würfeltyp, wenn diese Mod genommen wird.</p>"
   },
   "4x2t8tNpXav5T012": {
    "name": "Rauer Ritt (w)",
-   "description": "<p><strong>Mods:-2(1)</strong></p> <p>Der Abzug für den Unsicheren Grund des Mechs beträgt -4 statt der üblichen -2. Den Passagieren wird regelmäßig schlecht, also packe extra Kotztüten ein.</p>"
+   "description": "<p><strong>Mods:-2(1)</strong></p> <p>Der Abzug für den <em>Unsicheren Grund</em> des Mechs beträgt -4 statt der üblichen -2. Den Passagieren wird regelmäßig schlecht, also packe extra Kotztüten ein.</p>"
   },
   "4x2t8tNpXav5T013": {
    "name": "Tandempiloten (w)",
@@ -270,7 +270,7 @@
   },
   "4x2t8tNpXav5T014": {
    "name": "Unsicher (w)",
-   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Der Mech hat keine ausreichenden Sicherheitsmaßnahmen, oder sie wurden entfernt, um Platz für mehr Waffen zu schaffen. Die Passagiere erleiden bei Kollisionen den vollen Schaden, es gibt kein Äquivalent zu Airbags &amp; Sicherheitsgurten, wie im Fahrzeugkapitel von Savage Worlds beschrieben. Proben zum Wegspringen erleiden einen Abzug von -2 (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom09walker.JournalEntryPage.09combat00000000#totalschaden]{Totalschaden}).</p>"
+   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Der Mech hat keine ausreichenden Sicherheitsmaßnahmen, oder sie wurden entfernt, um Platz für mehr Waffen zu schaffen. Die Passagiere erleiden bei Kollisionen den vollen Schaden, es gibt kein Äquivalent zu Airbags &amp; Sicherheitsgurten, wie im Fahrzeugkapitel von Savage Worlds beschrieben. Proben zum Wegspringen erleiden einen Abzug von -2 (siehe <em>@UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom09walker.JournalEntryPage.09combat00000000#totalschaden]{Totalschaden}</em>).</p>"
   },
   "4x2t8tNpXav5T015": {
    "name": "Künstliche Intelligenz (KI) (w)",
@@ -294,7 +294,7 @@
   },
   "4x2t8tNpXav5T020": {
    "name": "Erhöhte Stärke (w)",
-   "description": "<p><strong>Mods: 2(5)</strong></p> <p>Die Stärke des Mechs erhöht sich um einen Würfeltyp dank verbesserter Hydrauliksysteme, stärkerer Servomotoren oder effizienter Energienutzung.</p>"
+   "description": "<p><strong>Mods: 2(5)</strong></p> <p>Die <em>Stärke</em> des Mechs erhöht sich um einen Würfeltyp dank verbesserter Hydrauliksysteme, stärkerer Servomotoren oder effizienter Energienutzung.</p>"
   },
   "4x2t8tNpXav5T021": {
    "name": "Scanner (w)",
@@ -302,7 +302,7 @@
   },
   "4x2t8tNpXav5T022": {
    "name": "Sensorphalanx (w)",
-   "description": "<p><strong>Mods: 4(1)</strong></p> <p>Der Mech verfügt über eine ausfahrbare Satellitenschüssel, die Hitze, Licht, Gravitationskräfte, elektromagnetische Wellen, Radiowellen und jede andere signifikante Menge an bekannter Materie oder Energie bis zu einem Lichtjahr entfernt im Weltraum oder in Sichtweite des Planeten scannen kann. Wenn der zugehörige Minisatellit gestartet wird oder andere Satelliten angeschlossen sind, kann das System stattdessen eine Planetenhalbkugel scannen. Der Einsatz des Systems dauert eine ganze Runde, in der sich der Mech nicht bewegen kann und Verwundbar ist.</p>"
+   "description": "<p><strong>Mods: 4(1)</strong></p> <p>Der Mech verfügt über eine ausfahrbare Satellitenschüssel, die Hitze, Licht, Gravitationskräfte, elektromagnetische Wellen, Radiowellen und jede andere signifikante Menge an bekannter Materie oder Energie bis zu einem Lichtjahr entfernt im Weltraum oder in Sichtweite des Planeten scannen kann. Wenn der zugehörige Minisatellit gestartet wird oder andere Satelliten angeschlossen sind, kann das System stattdessen eine Planetenhalbkugel scannen. Der Einsatz des Systems dauert eine ganze Runde, in der sich der Mech nicht bewegen kann und <em>Verwundbar</em> ist.</p>"
   },
   "4x2t8tNpXav5T023": {
    "name": "Variable Form (w)",
@@ -318,7 +318,7 @@
   },
   "4x2t8tNpXav5T026": {
    "name": "Armschild (w)",
-   "description": "<p><strong>Mods: 2(1)</strong></p> <p>Der Mech trägt einen physischen Schild, der +2 Parade und -2 Deckung bietet (siehe Schilde, Savage Worlds ). Der Schild hat eine Härte von 20 und bietet +10 Schwere Panzerung, falls jemand versucht, durch ihn hindurch zu schießen (siehe Hindernisse in Savage Worlds ). Erfordert einen Arm.</p>"
+   "description": "<p><strong>Mods: 2(1)</strong></p> <p>Der Mech trägt einen physischen Schild, der +2 Parade und -2 Deckung bietet (siehe Schilde, Savage Worlds ). Der Schild hat eine Härte von 20 und bietet +10 <em>Schwere Panzerung</em>, falls jemand versucht, durch ihn hindurch zu schießen (siehe Hindernisse in Savage Worlds ). Erfordert einen Arm.</p>"
   },
   "4x2t8tNpXav5T027": {
    "name": "Panzerung (w)",
@@ -330,15 +330,15 @@
   },
   "4x2t8tNpXav5T029": {
    "name": "Reparaturdrohnen (w)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Der Mech verfügt über Drohnen, die versuchen können, Wunden und Kritische Treffer nach den üblichen Regeln mit einem W6 zu Reparieren. Ein Kritischer Fehlschlag bedeutet, dass die Reparatur über das hinausgeht, was die Drohnen tun können, und dass sie diese Reparatur nicht mehr versuchen dürfen.</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Der Mech verfügt über Drohnen, die versuchen können, <em>Wunden</em> und <em>Kritische Treffer</em> nach den üblichen Regeln mit einem W6 zu <em>Reparieren</em>. Ein <em>Kritischer Fehlschlag</em> bedeutet, dass die Reparatur über das hinausgeht, was die Drohnen tun können, und dass sie diese Reparatur nicht mehr versuchen dürfen.</p>"
   },
   "4x2t8tNpXav5T030": {
    "name": "Reparaturnanobots (w)",
-   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Die automatischen Reparatursysteme des Mechs entsenden Nanobots, die als begrenzte Aktion mit W6 Reparieren. Jeder Erfolg und jede Steigerung entfernt eine Wunde. Nachdem drei Wunden repariert wurden, sind die Nanobots zu ausgedünnt und bringen keinen weiteren Nutzen mehr, bis sie sich 24 Stunden später wieder aufgefüllt haben.</p>"
+   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Die automatischen Reparatursysteme des Mechs entsenden Nanobots, die als begrenzte Aktion mit W6 <em>Reparieren</em>. Jeder Erfolg und jede Steigerung entfernt eine <em>Wunde</em>. Nachdem drei <em>Wunden</em> repariert wurden, sind die Nanobots zu ausgedünnt und bringen keinen weiteren Nutzen mehr, bis sie sich 24 Stunden später wieder aufgefüllt haben.</p>"
   },
   "4x2t8tNpXav5T031": {
    "name": "Schilde (w)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Der Mech wird durch ein starkes Energiefeld vor eingehenden Angriffen geschützt. Der Schild hat eine Anzahl von Ladungen, die der abgerundeten Hälfte der grundlegenden Wunden des Mechs (vor allen Modifikationen) entspricht. Der Pilot (oder die KI des Mechs) muss diese Ladungen jedes Mal nutzen, wenn der Mech Schaden erleiden würde, indem er mittels Elektronik versucht, Schaden wegzustecken. Das ist eine freie Aktion, und der Charakter muss so lange Ladungen ausgeben, bis alle Wunden negiert sind oder das Feld keine Ladungen mehr enthält. Schilde laden sich außerhalb des Kampfes in 10 Minuten auf, aber im Notfall kann ein Charakter die Energie vom Antrieb und den Waffen (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03energymanage00#energie-verteilung]{Energieverteilung}) abziehen, um eine Elektronikprobe abzulegen. Bei Erfolg wird die Hälfte der üblichen Ladungen des Schildes (aufgerundet) und bei einer Steigerung werden alle Ladungen wiederhergestellt.</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Der Mech wird durch ein starkes Energiefeld vor eingehenden Angriffen geschützt. Der Schild hat eine Anzahl von Ladungen, die der abgerundeten Hälfte der grundlegenden Wunden des Mechs (vor allen Modifikationen) entspricht. Der Pilot (oder die KI des Mechs) muss diese Ladungen jedes Mal nutzen, wenn der Mech Schaden erleiden würde, indem er mittels <em>Elektronik</em> versucht, Schaden wegzustecken. Das ist eine freie Aktion, und der Charakter muss so lange Ladungen ausgeben, bis alle <em>Wunden</em> negiert sind oder das Feld keine Ladungen mehr enthält. Schilde laden sich außerhalb des Kampfes in 10 Minuten auf, aber im Notfall kann ein Charakter die Energie vom Antrieb und den Waffen (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03energymanage00#energie-verteilung]{Energieverteilung}) abziehen, um eine Elektronikprobe abzulegen. Bei Erfolg wird die Hälfte der üblichen Ladungen des Schildes (aufgerundet) und bei einer Steigerung werden alle Ladungen wiederhergestellt.</p>"
   },
   "4x2t8tNpXav5T032": {
    "name": "Abgeschrägte Panzerung (w)",
@@ -346,7 +346,7 @@
   },
   "4x2t8tNpXav5T033": {
    "name": "Tarnsystem (w)",
-   "description": "<p><strong>Mods: Größe(1)</strong></p> <p>Radarabsorbierende Materialien, Hitzeleitbleche und Signalverzerrung machen den Mech für Sensoren weniger auffindbar. Proben, um den Mech mit Elektronik zu erfassen, erleiden einen Abzug von -4, solange das System aktiv ist. Auf ES II erleiden Proben, um den Mech zu scannen oder anzugreifen -2, bzw. -4 auf ES III. Das Aktivieren und Deaktivieren des Tarnmodus ist eine begrenzte Aktion. Der Tarnmodus wird in jeder Runde negiert, in welcher der Mech Waffen abfeuert oder aktiv mit seinen Sensoren scannt.</p>"
+   "description": "<p><strong>Mods: Größe(1)</strong></p> <p>Radarabsorbierende Materialien, Hitzeleitbleche und Signalverzerrung machen den Mech für Sensoren weniger auffindbar. Proben, um den Mech mit <em>Elektronik</em> zu erfassen, erleiden einen Abzug von -4, solange das System aktiv ist. Auf ES II erleiden Proben, um den Mech zu scannen oder anzugreifen -2, bzw. -4 auf ES III. Das Aktivieren und Deaktivieren des Tarnmodus ist eine begrenzte Aktion. Der Tarnmodus wird in jeder Runde negiert, in welcher der Mech Waffen abfeuert oder aktiv mit seinen Sensoren scannt.</p>"
   },
   "4x2t8tNpXav5T034": {
    "name": "Robustheit (w)",
@@ -384,11 +384,11 @@
   },
   "4x2t8tNpXav5T040": {
    "name": "Vierbeiner (w)",
-   "description": "<p><strong>Mods: 2(1)</strong></p> <p>Der Mech ist vierbeinig statt zweibeinig. Er erhält eine Freie Wurfwiederholung bei Pilotenproben, um Außer Kontrolle zu verhindern.</p>"
+   "description": "<p><strong>Mods: 2(1)</strong></p> <p>Der Mech ist vierbeinig statt zweibeinig. Er erhält eine Freie Wurfwiederholung bei Pilotenproben, um <em>Außer Kontrolle</em> zu verhindern.</p>"
   },
   "4x2t8tNpXav5T041": {
    "name": "Schubdüsen (w)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Turbinen und Manövriertriebwerke ermöglichen es dem Mech, mit Geschwindigkeit 8 (160 km/h) zu fliegen. Erhöhte Geschwindigkeit gilt auch für die Schubdüsen und erhöht die Geschwindigkeit beim Fliegen entsprechend.</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Turbinen und Manövriertriebwerke ermöglichen es dem Mech, mit Geschwindigkeit 8 (160 km/h) zu fliegen. <em>Erhöhte Geschwindigkeit</em> gilt auch für die Schubdüsen und erhöht die Geschwindigkeit beim Fliegen entsprechend.</p>"
   },
   "4x2t8tNpXav5T042": {
    "name": "Armklinge (w)",
@@ -396,7 +396,7 @@
   },
   "4x2t8tNpXav5T043": {
    "name": "Getragene Waffe (w)",
-   "description": "<p><strong>Mods: Siehe Text(1)</strong></p> <p>Die ausgewählte Waffe wird zu einem übergroßen Gewehr, das vom Mech getragen wird. Die Verwendung der Waffe erfordert beide Arme und zählt als Pivotlafette, nutzt aber nur die Mods einer festmontierten Waffe. Die Waffe kann als Aktion „geholstert“ oder gezogen werden. Jeder Mech mit zwei Händen kann eine getragene Waffe benutzen. Wenn die Waffe zu groß ist (mehr Mods als die Wunden des Mechs oder SL-Entscheidung), erleidet sie den Schnellschuss-Malus. Getragene Waffen müssen einen Kritischen Treffer Waffe erleiden, um fallengelassen zu werden.</p>"
+   "description": "<p><strong>Mods: Siehe Text(1)</strong></p> <p>Die ausgewählte Waffe wird zu einem übergroßen Gewehr, das vom Mech getragen wird. Die Verwendung der Waffe erfordert beide Arme und zählt als Pivotlafette, nutzt aber nur die Mods einer festmontierten Waffe. Die Waffe kann als Aktion „geholstert“ oder gezogen werden. Jeder Mech mit zwei Händen kann eine getragene Waffe benutzen. Wenn die Waffe zu groß ist (mehr Mods als die <em>Wunden</em> des Mechs oder SL-Entscheidung), erleidet sie den Schnellschuss-Malus. Getragene Waffen müssen einen Kritischen Treffer <em>Waffe</em> erleiden, um fallengelassen zu werden.</p>"
   },
   "4x2t8tNpXav5T044": {
    "name": "Energieklinge (w)",
@@ -412,7 +412,7 @@
   },
   "4x2t8tNpXav5T047": {
    "name": "Stabilisator (w)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Der Mech verfügt über ein Waffenstabilisierungssystem, das die Abzüge für Unsicheren Grund und Laufen für alle angeschlossenen direkt feuernden Waffen aufhebt (es hilft nicht beim Abfeuern von Gelenkten Waffen).</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Der Mech verfügt über ein Waffenstabilisierungssystem, das die Abzüge für <em>Unsicheren Grund</em> und Laufen für alle angeschlossenen direkt feuernden Waffen aufhebt (es hilft nicht beim Abfeuern von Gelenkten Waffen).</p>"
   },
   "4x2t8tNpXav5T048": {
    "name": "Zielsystem (w)",
@@ -432,7 +432,7 @@
   },
   "5EUKTBlPahqN9002": {
    "name": "Anfällig (s)",
-   "description": "<p><strong>Mods: -2(2)</strong></p> <p>Der Rumpf des Schiffes ist für seine Masse besonders anfällig oder es stecken zu viele Systeme in einem zu kleinen Rumpf. Verringere die Anzahl der maximalen Wunden jedes Mal um -1, wenn diese negative Eigenschaft gewählt wird.</p>"
+   "description": "<p><strong>Mods: -2(2)</strong></p> <p>Der Rumpf des Schiffes ist für seine Masse besonders anfällig oder es stecken zu viele Systeme in einem zu kleinen Rumpf. Verringere die Anzahl der maximalen <em>Wunden</em> jedes Mal um -1, wenn diese negative Eigenschaft gewählt wird.</p>"
   },
   "5EUKTBlPahqN9003": {
    "name": "Ineffizient (s)",
@@ -448,7 +448,7 @@
   },
   "5EUKTBlPahqN9006": {
    "name": "Verringerte Manövrierfähigkeit (s)",
-   "description": "<p><strong>Mods: -2(6)</strong></p> <p>Ziehe jedes Mal -1 von der Manövrierfähigkeit des Fahrzeugs ab, wenn diese Eigenschaft gewählt wird, bis zu einem maximalen Abzug von -6. Kann nicht mit Manövrierfähig kombiniert werden.</p>"
+   "description": "<p><strong>Mods: -2(6)</strong></p> <p>Ziehe jedes Mal -1 von der Manövrierfähigkeit des Fahrzeugs ab, wenn diese Eigenschaft gewählt wird, bis zu einem maximalen Abzug von -6. Kann nicht mit <em>Manövrierfähig</em> kombiniert werden.</p>"
   },
   "5EUKTBlPahqN9007": {
    "name": "Verringerte Lebenserhaltung (s)",
@@ -456,11 +456,11 @@
   },
   "5EUKTBlPahqN9008": {
    "name": "Verringerte Geschwindigkeit (s)",
-   "description": "<p><strong>Mods: -2(3)</strong></p> <p>Das Schiff opfert Geschwindigkeit für niedrigere Kosten und mehr Platz. Verringere seine Geschwindigkeit jedes Mal um eine Stufe in der Tabelle @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom07starsh.JournalEntryPage.07combat00000000#geschwindigkeitsstufen]{Geschwindigkeitsstufen}, wenn diese Mod gewählt wird. Diese Mod kann nicht mit Erhöhte Geschwindigkeit kombiniert werden.</p>"
+   "description": "<p><strong>Mods: -2(3)</strong></p> <p>Das Schiff opfert Geschwindigkeit für niedrigere Kosten und mehr Platz. Verringere seine Geschwindigkeit jedes Mal um eine Stufe in der Tabelle @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom07starsh.JournalEntryPage.07combat00000000#geschwindigkeitsstufen]{Geschwindigkeitsstufen}, wenn diese Mod gewählt wird. Diese Mod kann nicht mit Erhöhte <em>Geschwindigkeit</em> kombiniert werden.</p>"
   },
   "5EUKTBlPahqN9009": {
    "name": "Unsicher (s)",
-   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Das Schiff hat keine ausreichenden Sicherheitsmaßnahmen, oder sie wurden entfernt, um Platz für mehr Waffen zu schaffen. Die Passagiere erleiden bei Kollisionen den vollen Schaden, es gibt kein Äquivalent zu Airbags &amp; Sicherheitsgurten, wie im Fahrzeugkapitel von Savage Worlds beschrieben. Proben, um Raumschiffe der Größe 8 und größer über Rettungskapseln oder andere Mittel zu verlassen, erleiden einen Abzug von -2 (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom07starsh.JournalEntryPage.07combat00000000#totalschaden-von-raumschiffen]{Totalschaden von Raumschiffen}).</p>"
+   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Das Schiff hat keine ausreichenden Sicherheitsmaßnahmen, oder sie wurden entfernt, um Platz für mehr Waffen zu schaffen. Die Passagiere erleiden bei Kollisionen den vollen Schaden, es gibt kein Äquivalent zu Airbags &amp; Sicherheitsgurten, wie im Fahrzeugkapitel von Savage Worlds beschrieben. Proben, um Raumschiffe der Größe 8 und größer über Rettungskapseln oder andere Mittel zu verlassen, erleiden einen Abzug von -2 (siehe <em>@UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom07starsh.JournalEntryPage.07combat00000000#totalschaden-von-raumschiffen]{Totalschaden von Raumschiffen}</em>).</p>"
   },
   "5EUKTBlPahqN9010": {
    "name": "Künstliche Schwerkraft (s)",
@@ -476,7 +476,7 @@
   },
   "5EUKTBlPahqN9013": {
    "name": "Kryoschlafkammern (s)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Schiff enthält genügend Kryoschlafkammern für die gesamte Besatzung und die Passagiere. Dadurch wird die Person darin mit minimalem Energieaufwand für bis zu 100 Jahre in einen „Scheintod“ versetzt (bei ES II und III viel länger, wie von der Spielleiterin festgelegt). Wer plötzlich aus dem Kryoschlaf erwacht (aufgrund eines Notfalls oder einer Fehlfunktion), wird Betäubt. Dies ist ein wichtiger Mod, wenn du mit einer Geschwindigkeit reist, die langsamer als das Licht ist.</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Schiff enthält genügend Kryoschlafkammern für die gesamte Besatzung und die Passagiere. Dadurch wird die Person darin mit minimalem Energieaufwand für bis zu 100 Jahre in einen „Scheintod“ versetzt (bei ES II und III viel länger, wie von der Spielleiterin festgelegt). Wer plötzlich aus dem Kryoschlaf erwacht (aufgrund eines Notfalls oder einer Fehlfunktion), wird <em>Betäubt</em>. Dies ist ein wichtiger Mod, wenn du mit einer Geschwindigkeit reist, die langsamer als das Licht ist.</p>"
   },
   "5EUKTBlPahqN9014": {
    "name": "Verknüpfte Kommunikation (s)",
@@ -504,7 +504,7 @@
   },
   "5EUKTBlPahqN9020": {
    "name": "Panzerung (s)",
-   "description": "<p>Erhöht die Panzerung des Schiffes jedes Mal um +2, bis zu dem Maximum, das in der Tabelle Raumschiffrümpfe angegeben ist. Alle Raumschiffe müssen über mindestens 4 Punkte Schwerer Panzerung verfügen, um die Gefahren des Weltraums überstehen zu können. Alle Raumschiffe haben bereits Schwere Panzerung.</p>"
+   "description": "<p>Erhöht die Panzerung des Schiffes jedes Mal um +2, bis zu dem Maximum, das in der Tabelle <em>Raumschiffrümpfe</em> angegeben ist. Alle Raumschiffe müssen über mindestens 4 Punkte Schwerer Panzerung verfügen, um die Gefahren des Weltraums überstehen zu können. Alle Raumschiffe haben bereits <em>Schwere Panzerung</em>.</p>"
   },
   "5EUKTBlPahqN9021": {
    "name": "EMP-Abschirmung (s)",
@@ -512,11 +512,11 @@
   },
   "5EUKTBlPahqN9022": {
    "name": "Reparaturdrohnen (s)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Schiff verfügt über Drohnen, die versuchen können, Wunden und kritische Treffer nach den üblichen Regeln mit einem W6 zu Reparieren. Ein Kritischer Fehlschlag bedeutet, dass die Reparatur über das hinausgeht, was die Drohnen tun können, und dass sie diese Reparatur nicht mehr versuchen dürfen.</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Schiff verfügt über Drohnen, die versuchen können, <em>Wunden</em> und kritische Treffer nach den üblichen Regeln mit einem W6 zu Reparieren. Ein <em>Kritischer Fehlschlag</em> bedeutet, dass die Reparatur über das hinausgeht, was die Drohnen tun können, und dass sie diese Reparatur nicht mehr versuchen dürfen.</p>"
   },
   "5EUKTBlPahqN9023": {
    "name": "Reparaturnanobots (s)",
-   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Die automatischen Reparatursysteme des Schiffs entsenden Nanobots, die als begrenzte Aktion mit W6 Reparieren. Jeder Erfolg und jede Steigerung entfernt eine Wunde. Nachdem drei Wunden repariert wurden, sind die Nanobots zu ausgedünnt und bringen keinen weiteren Nutzen mehr, bis sie sich 24 Stunden später wieder regeneriert haben.</p>"
+   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Die automatischen Reparatursysteme des Schiffs entsenden Nanobots, die als begrenzte Aktion mit W6 <em>Reparieren</em>. Jeder Erfolg und jede Steigerung entfernt eine <em>Wunde</em>. Nachdem drei Wunden repariert wurden, sind die Nanobots zu ausgedünnt und bringen keinen weiteren Nutzen mehr, bis sie sich 24 Stunden später wieder regeneriert haben.</p>"
   },
   "5EUKTBlPahqN9024": {
    "name": "Sicherer Innenraum (s)",
@@ -524,7 +524,7 @@
   },
   "5EUKTBlPahqN9025": {
    "name": "Schilde (s)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Schiff wird durch ein starkes Energiefeld vor eingehenden Angriffen geschützt. Der Schild hat eine Anzahl von Ladungen, die der abgerundeten Hälfte der grundlegenden Wunden des Schiffes (vor allen Modifikationen) entspricht. Ein Besatzungsmitglied (oder die KI des Raumschiffs) muss diese Ladungen jedes Mal nutzen, wenn das Schiff Schaden erleiden würde, indem es mittels Elektronik versucht, Schaden wegzustecken. Das ist eine freie Aktion, und der Charakter muss so lange Ladungen ausgeben, bis alle Wunden negiert sind oder das Feld keine Ladungen mehr enthält. Schilde laden sich außerhalb des Kampfes in 10 Minuten auf, aber im Notfall kann ein Charakter die Energie vom Antrieb und den Waffen (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03energymanage00#energie-verteilung]{Energieverteilung}) abziehen, um eine Elektronikprobe abzulegen. Bei Erfolg wird die Hälfte der üblichen Ladungen des Schildes (aufgerundet) und bei einer Steigerung werden alle Ladungen wiederhergestellt.</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Schiff wird durch ein starkes Energiefeld vor eingehenden Angriffen geschützt. Der Schild hat eine Anzahl von Ladungen, die der abgerundeten Hälfte der grundlegenden <em>Wunden</em> des Schiffes (vor allen Modifikationen) entspricht. Ein Besatzungsmitglied (oder die KI des Raumschiffs) muss diese Ladungen jedes Mal nutzen, wenn das Schiff Schaden erleiden würde, indem es mittels <em>Elektronik</em> versucht, <em>Schaden wegzustecken</em>. Das ist eine freie Aktion, und der Charakter muss so lange Ladungen ausgeben, bis alle <em>Wunden</em> negiert sind oder das Feld keine Ladungen mehr enthält. Schilde laden sich außerhalb des Kampfes in 10 Minuten auf, aber im Notfall kann ein Charakter die Energie vom Antrieb und den Waffen (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03energymanage00#energie-verteilung]{Energieverteilung}) abziehen, um eine Elektronikprobe abzulegen. Bei Erfolg wird die Hälfte der üblichen Ladungen des Schildes (aufgerundet) und bei einer Steigerung werden alle Ladungen wiederhergestellt.</p>"
   },
   "5EUKTBlPahqN9026": {
    "name": "Abgeschrägte Panzerung (s)",
@@ -532,7 +532,7 @@
   },
   "5EUKTBlPahqN9027": {
    "name": "Tarnsystem (s)",
-   "description": "<p><strong>Mods: Größe(1)</strong></p> <p>Radarabsorbierende Materialien, Hitzeleitbleche und Signalverzerrung machen das Schiff für Sensoren weniger auffindbar. Proben, um das Schiff mit Elektronik zu erfassen, erleiden einen Abzug von -4. Auf ES II erleiden Proben, um das Schiff zu scannen oder mit Waffen mit direktem Feuer anzugreifen, -2, bzw. -4 auf ES III. Das Aktivieren und Deaktivieren des Tarnmodus ist eine begrenzte Aktion. Der Tarnmodus wird in jeder Runde negiert, in welcher das Schiff Waffen abfeuert oder aktiv mit seinen Sensoren scannt.</p>"
+   "description": "<p><strong>Mods: Größe(1)</strong></p> <p>Radarabsorbierende Materialien, Hitzeleitbleche und Signalverzerrung machen das Schiff für Sensoren weniger auffindbar. Proben, um das Schiff mit <em>Elektronik</em> zu erfassen, erleiden einen Abzug von -4. Auf ES II erleiden Proben, um das Schiff zu scannen oder mit Waffen mit direktem Feuer anzugreifen, -2, bzw. -4 auf ES III. Das Aktivieren und Deaktivieren des Tarnmodus ist eine begrenzte Aktion. Der Tarnmodus wird in jeder Runde negiert, in welcher das Schiff Waffen abfeuert oder aktiv mit seinen Sensoren scannt.</p>"
   },
   "5EUKTBlPahqN9028": {
    "name": "Robustheit (s)",
@@ -582,15 +582,15 @@
   },
   "5EUKTBlPahqN9037": {
    "name": "Durchbruchset (s)",
-   "description": "<p><strong>Mods: 2(1)</strong></p> <p>Das Schiff ist mit einem gehärteten Rammbock (oder einem Energierammbock auf ES II) und einer Sturmklammer ausgestattet. Wenn ein Rammen-Manöver erfolgreich ist, bricht das Schiff automatisch durch und heftet sich ans Ziel. Siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom07starsh.JournalEntryPage.07combat00000000#enteraktionen]{Enteraktionen} für mehr Informationen zu Enteraktionen.</p>"
+   "description": "<p><strong>Mods: 2(1)</strong></p> <p>Das Schiff ist mit einem gehärteten Rammbock (oder einem Energierammbock auf ES II) und einer Sturmklammer ausgestattet. Wenn ein <em>Rammen</em>-Manöver erfolgreich ist, bricht das Schiff automatisch durch und heftet sich ans Ziel. Siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom07starsh.JournalEntryPage.07combat00000000#enteraktionen]{Enteraktionen} für mehr Informationen zu Enteraktionen.</p>"
   },
   "5EUKTBlPahqN9038": {
    "name": "Entertorpedos (s)",
-   "description": "<p><strong>Mods: 2(U)</strong></p> <p>Jede dieser kleinen Kapseln ist mit fünf Sitzen für Soldaten, einem eigenen Durchbruchset und genug Schubkraft ausgestattet, um einen gefährlichen Einwegflug zu einem Ziel zu absolvieren. Die Entertorpedos müssen wie Flugkörper und Torpedos aufgeschaltet werden (Reichweite 150/300/600), aber jeder dient als eigener Werfer. Bei einer erfolgreichen Elektronikprobe muss das Ziel versuchen, Wegzuspringen (-2 mit einer Steigerung der Elektronikprobe des Angreifers) oder die ankommenden Torpedos mittels Punktverteidigung zu zerstören; jeder Entertorpedo hat Robustheit 20 (4) mit einer Wunde. Wenn sich das Ziel Entzieht, fungiert die Kapsel einen Tag lang als Rettungsboot samt Luft. Wenn die Kapsel das Ziel trifft, schafft sie ein Loch für die Soldaten an Bord, die sofort eine Enteraktion starten. Entertorpedos haben keine eigene Besatzung, sondern werden durch das Personal des eigenen Schiffes bemannt.</p>"
+   "description": "<p><strong>Mods: 2(U)</strong></p> <p>Jede dieser kleinen Kapseln ist mit fünf Sitzen für Soldaten, einem eigenen Durchbruchset und genug Schubkraft ausgestattet, um einen gefährlichen Einwegflug zu einem Ziel zu absolvieren. Die Entertorpedos müssen wie Flugkörper und Torpedos aufgeschaltet werden (Reichweite 150/300/600), aber jeder dient als eigener Werfer. Bei einer erfolgreichen Elektronikprobe muss das Ziel versuchen, <em>Wegzuspringen</em> (-2 mit einer Steigerung der Elektronikprobe des Angreifers) oder die ankommenden Torpedos mittels Punktverteidigung zu zerstören; jeder Entertorpedo hat Robustheit 20 (4) mit einer <em>Wunde</em>. Wenn sich das Ziel <em>Entzieht</em>, fungiert die Kapsel einen Tag lang als Rettungsboot samt Luft. Wenn die Kapsel das Ziel trifft, schafft sie ein Loch für die Soldaten an Bord, die sofort eine Enteraktion starten. Entertorpedos haben keine eigene Besatzung, sondern werden durch das Personal des eigenen Schiffes bemannt.</p>"
   },
   "5EUKTBlPahqN9039": {
    "name": "FTL-Hemmer (s)",
-   "description": "<p><strong>Mods: 10(1)</strong></p> <p>Das Schiff sendet Energie- oder Gravitationswellen aus, die FTL-Reisen unterbrechen. Fahrzeuge, die sich innerhalb von 1,6 Millionen Kilometern befinden, während der Hemmer aktiv ist, ziehen -4 von ihren Proben auf Naturwissenschaften (Astronavigation) ab, um auf Lichtgeschwindigkeit zu springen.</p>"
+   "description": "<p><strong>Mods: 10(1)</strong></p> <p>Das Schiff sendet Energie- oder Gravitationswellen aus, die FTL-Reisen unterbrechen. Fahrzeuge, die sich innerhalb von 1,6 Millionen Kilometern befinden, während der Hemmer aktiv ist, ziehen -4 von ihren Proben auf <em>Naturwissenschaften (Astronavigation)</em> ab, um auf Lichtgeschwindigkeit zu springen.</p>"
   },
   "5EUKTBlPahqN9040": {
    "name": "Zielsystem (s)",
@@ -598,7 +598,7 @@
   },
   "5EUKTBlPahqN9041": {
    "name": "Besatzungssitze/-quartiere (s)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Dieser Mod fügt dem Schiff zusätzliche Sitzplätze (Schiffe der Größe 7 oder weniger) oder Quartiere (Größe 8+) hinzu. Jedes Mal, wenn diese Mod gewählt wird, werden zusätzliche Unterkünfte für eine Anzahl von Personen hinzugefügt, die der Besatzungsstärke des Schiffes entspricht (siehe die Tabelle @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom07starsh.JournalEntryPage.07customstarsh00]{Raumschiffrümpfe}).</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Dieser Mod fügt dem Schiff zusätzliche Sitzplätze (Schiffe der Größe 7 oder weniger) oder Quartiere (Größe 8+) hinzu. Jedes Mal, wenn diese Mod gewählt wird, werden zusätzliche Unterkünfte für eine Anzahl von Personen hinzugefügt, die der Besatzungsstärke des Schiffes entspricht (siehe die Tabelle <em>@UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom07starsh.JournalEntryPage.07customstarsh00]{Raumschiffrümpfe}</em>).</p>"
   },
   "5EUKTBlPahqN9042": {
    "name": "Luxusausstattung (s)",
@@ -639,7 +639,7 @@
   },
   "65v02MYYAEkXa000": {
    "name": "Exotischer Alienschnaps",
-   "description": "<p><strong><em>Anmerkungen:</em></strong> Wem nach dem Konsum eine Konstitutionsprobe gelingt, der erhält +2 auf Willenskraft und willenskraftbasierte Fertigkeiten. Bei einem Fehlschlag gibt es für eine Stunde einen Abzug von −2 auf Verstand, Geschicklichkeit und damit verbundene Fertigkeiten. Kritische Fehlschläge führen außerdem zu Erschöpfung.</p>"
+   "description": "<p><strong><em>Anmerkungen:</em></strong> Wem nach dem Konsum eine Konstitutionsprobe gelingt, der erhält +2 auf <em>Willenskraft</em> und willenskraftbasierte Fertigkeiten. Bei einem Fehlschlag gibt es für eine Stunde einen Abzug von −2 auf <em>Verstand</em>, <em>Geschicklichkeit</em> und damit verbundene Fertigkeiten. <em>Kritische Fehlschläge</em> führen außerdem zu <em>Erschöpfung</em>.</p>"
   },
   "65v02MYYAEkXa001": {
    "name": "Futter, Tier"
@@ -666,7 +666,7 @@
   },
   "7bWbAK97g3W2lk4w": {
    "name": "Mech-Mods & Größe",
-   "description": "<p>Der einfachste Weg, einen benutzerdefinierten Mech zu erstellen, ist, einen der am Ende dieses Kapitels oder in einem anderen Setting vorgestellten Mechs zu nehmen und sich die Zahl in Klammern in der Spalte Mods des Mechs anzusehen. Das ist die Anzahl der ungenutzten Modifikationsplätze, die du für zusätzliche Panzerung, Waffen oder andere Systeme nutzen kannst.</p> <p>Du kannst auch vorhandene Mods durch solche ersetzen, die dir eher zusagen. Schon ein paar einfache Veränderungen können dafür sorgen, dass sich zwei Varianten desselben Mechs völlig einzigartig anfühlen und sie zu einem einprägsameren Teil deiner Geschichten werden.</p> <p>Wenn du einen Mech von Grund auf neu bauen möchtest, fang mit einem Konzept an, bestimme die Größe, wähle seine Fortbewegungsart und benutze dann die Tabelle Mechrahmen, um seine Anfangswerte zu bestimmen. Von dort aus kannst du Modifikationen hinzufügen, um das Fahrzeug anzupassen und sein endgültiges Profil zu bestimmen.</p> <p>Die SL kann diese Werte verändern, um außerirdische Technologie, andere Settings, Tropen eines bestimmten Genres oder viel höhere Entwicklungsstufen zu berücksichtigen.</p>"
+   "description": "<p>Der einfachste Weg, einen benutzerdefinierten Mech zu erstellen, ist, einen der am Ende dieses Kapitels oder in einem anderen Setting vorgestellten Mechs zu nehmen und sich die Zahl in Klammern in der Spalte Mods des Mechs anzusehen. Das ist die Anzahl der ungenutzten Modifikationsplätze, die du für zusätzliche Panzerung, Waffen oder andere Systeme nutzen kannst.</p> <p>Du kannst auch vorhandene Mods durch solche ersetzen, die dir eher zusagen. Schon ein paar einfache Veränderungen können dafür sorgen, dass sich zwei Varianten desselben Mechs völlig einzigartig anfühlen und sie zu einem einprägsameren Teil deiner Geschichten werden.</p> <p>Wenn du einen Mech von Grund auf neu bauen möchtest, fang mit einem Konzept an, bestimme die Größe, wähle seine Fortbewegungsart und benutze dann die Tabelle <em>Mechrahmen</em>, um seine Anfangswerte zu bestimmen. Von dort aus kannst du Modifikationen hinzufügen, um das Fahrzeug anzupassen und sein endgültiges Profil zu bestimmen.</p> <p>Die SL kann diese Werte verändern, um außerirdische Technologie, andere Settings, Tropen eines bestimmten Genres oder viel höhere Entwicklungsstufen zu berücksichtigen.</p>"
   },
   "8JpdYAo2grtQe58F": {
    "name": "Größe 2 (c)",
@@ -758,7 +758,7 @@
   },
   "aNZRSvsw1b8CV001": {
    "name": "Offene Kanzel (pa)",
-   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Der Anzug ist offen und setzt seinen Träger den Witterungsbedingungen aus. Er kann als Angesagtes Ziel mit −4 anvisiert werden und erhält keinen Bonus durch die Panzerung des Anzugs.</p>"
+   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Der Anzug ist offen und setzt seinen Träger den Witterungsbedingungen aus. Er kann als <em>Angesagtes Ziel</em> mit −4 anvisiert werden und erhält keinen Bonus durch die Panzerung des Anzugs.</p>"
   },
   "aNZRSvsw1b8CV002": {
    "name": "Knifflig (pa)",
@@ -766,7 +766,7 @@
   },
   "aNZRSvsw1b8CV003": {
    "name": "Zerbrechlich (pa)",
-   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Der Anzug ist aus minderwertigem Material hergestellt oder seine inneren Systeme sind zerbrechlich. Er erleidet jedes Mal einen kritischen Treffer, wenn der Benutzer Angeschlagen wird, nicht nur bei einer Wunde.</p>"
+   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Der Anzug ist aus minderwertigem Material hergestellt oder seine inneren Systeme sind zerbrechlich. Er erleidet jedes Mal einen kritischen Treffer, wenn der Benutzer <em>Angeschlagen</em> wird, nicht nur bei einer Wunde.</p>"
   },
   "aNZRSvsw1b8CV004": {
    "name": "Ineffizient (pa)",
@@ -774,7 +774,7 @@
   },
   "aNZRSvsw1b8CV005": {
    "name": "Leichte Panzerung (pa)",
-   "description": "<p><strong>Mods: -2(1)</strong></p><p>Der Anzug und alle gekauften Mods für die Panzerung zählen nicht mehr als Schwere Panzerung.</p><p></p>"
+   "description": "<p><strong>Mods: -2(1)</strong></p><p>Der Anzug und alle gekauften Mods für die Panzerung zählen nicht mehr als <em>Schwere Panzerung</em>.</p><p></p>"
   },
   "aNZRSvsw1b8CV006": {
    "name": "Verringerte Bewegungsweite (pa)",
@@ -782,7 +782,7 @@
   },
   "aNZRSvsw1b8CV007": {
    "name": "Verringerte Stärke (pa)",
-   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Die Panzerung trägt sich nur selbst, verwende für alles andere die Stärke des Trägers. Dies kann nicht mit Verbesserte Stärke kombiniert werden.</p>"
+   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Die Panzerung trägt sich nur selbst, verwende für alles andere die <em>Stärke</em> des Trägers. Dies kann nicht mit Verbesserte Stärke kombiniert werden.</p>"
   },
   "aNZRSvsw1b8CV008": {
    "name": "Kommandostation (pa)",
@@ -798,11 +798,11 @@
   },
   "aNZRSvsw1b8CV011": {
    "name": "Flugkörperabwehr / Elektronische Gegenmaßnahmen (pa)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Dies sind verbundene Systeme aus elektronischen Störsendern, Leuchtfeuern und Radartäuschkörpern, die 2 Punkte Abzug beim Wegspringen gegen @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#gelenkte-waffe]{gelenkte Waffen} eliminieren.</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Dies sind verbundene Systeme aus elektronischen Störsendern, Leuchtfeuern und Radartäuschkörpern, die 2 Punkte Abzug beim <em>Wegspringen</em> gegen @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#gelenkte-waffe]{gelenkte Waffen} eliminieren.</p>"
   },
   "aNZRSvsw1b8CV012": {
    "name": "Panzerung (pa)",
-   "description": "<p><strong>Mods: 1(Siehe Text)</strong></p> <p>Erhöht die Panzerung des Anzugs jedes Mal um +2, bis zu dem Maximum, das in der Tabelle @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom05powera.JournalEntryPage.05custompowera00]{Servorüstungsgestelle} angegeben ist. Servorüstungen haben Schwere Panzerung, es sei denn, sie haben den Mod Leichte Panzerung.</p>"
+   "description": "<p><strong>Mods: 1(Siehe Text)</strong></p> <p>Erhöht die Panzerung des Anzugs jedes Mal um +2, bis zu dem Maximum, das in der Tabelle @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom05powera.JournalEntryPage.05custompowera00]{Servorüstungsgestelle} angegeben ist. Servorüstungen haben <em>Schwere Panzerung</em>, es sei denn, sie haben den Mod Leichte Panzerung.</p>"
   },
   "aNZRSvsw1b8CV013": {
    "name": "Ballistischer Schutz (pa)",
@@ -810,7 +810,7 @@
   },
   "aNZRSvsw1b8CV014": {
    "name": "EMP-Abschirmung (pa)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Die kritischen Systeme des Anzugs werden durch spezielle Metalle, schnelle Reboots oder andere Technologien vor elektromagnetischen Angriffen geschützt. Der Träger ignoriert 2 Punkte des -4 Abzugs auf Benutzung und Reparieren beim Zurücksetzen nach einem EMP-Angriff (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#waffeneigenschaften]{EMPs}).</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Die kritischen Systeme des Anzugs werden durch spezielle Metalle, schnelle Reboots oder andere Technologien vor elektromagnetischen Angriffen geschützt. Der Träger ignoriert 2 Punkte des -4 Abzugs auf Benutzung und <em>Reparieren</em> beim Zurücksetzen nach einem EMP-Angriff (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#waffeneigenschaften]{EMPs}).</p>"
   },
   "aNZRSvsw1b8CV015": {
    "name": "Energieüberzug (pa)",
@@ -818,27 +818,27 @@
   },
   "aNZRSvsw1b8CV016": {
    "name": "Reparaturnanobots (pa)",
-   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Nanobots können als begrenzte Aktion mit W6 Reparieren. Jeder Erfolg und jede Steigerung entfernt einen Kritischen Treffer. Nachdem drei Treffer repariert wurden, sind die Nanobots zu ausgedünnt und bringen keinen weiteren Nutzen mehr, bis sie sich 24 Stunden später wieder aufgefüllt haben.</p>"
+   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Nanobots können als begrenzte Aktion mit W6 <em>Reparieren</em>. Jeder Erfolg und jede Steigerung entfernt einen Kritischen Treffer. Nachdem drei Treffer repariert wurden, sind die Nanobots zu ausgedünnt und bringen keinen weiteren Nutzen mehr, bis sie sich 24 Stunden später wieder aufgefüllt haben.</p>"
   },
   "aNZRSvsw1b8CV017": {
    "name": "Selbstversiegelung (pa)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Der Anzug dichtet Durchschläge automatisch mit einer schnell härtenden Dichtungsmasse ab, wenn der Träger eine Wunde erleidet. Das ist besonders wichtig, wenn der Anzug im Vakuum oder einer giftigen Atmosphäre eingesetzt werden soll. Die Selbstversiegelung hat keine Wirkung, wenn der Träger drei oder mehr Wunden durch einen Angriff erleidet.</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Der Anzug dichtet Durchschläge automatisch mit einer schnell härtenden Dichtungsmasse ab, wenn der Träger eine <em>Wunde</em> erleidet. Das ist besonders wichtig, wenn der Anzug im Vakuum oder einer giftigen Atmosphäre eingesetzt werden soll. Die Selbstversiegelung hat keine Wirkung, wenn der Träger drei oder mehr <em>Wunden</em> durch einen Angriff erleidet.</p>"
   },
   "aNZRSvsw1b8CV018": {
    "name": "Sensorphalanx (pa)",
-   "description": "<p><strong>Mods: 4(1)</strong></p> <p>Der Anzug verfügt über eine ausfahrbare Satellitenschüssel, die Hitze, Licht, Gravitationskräfte, elektromagnetische Wellen, Radiowellen und jede andere signifikante Menge an bekannter Materie oder Energie bis zu einem Lichtjahr entfernt im Weltraum oder in Sichtweite des Planeten scannen kann. Wenn der zugehörige Minisatellit gestartet wird oder andere Satelliten angeschlossen sind, kann das System stattdessen eine Planetenhalbkugel scannen. Der Einsatz des Systems dauert eine ganze Runde, in der sich der Anzug nicht bewegen kann und Verwundbar ist.</p>"
+   "description": "<p><strong>Mods: 4(1)</strong></p> <p>Der Anzug verfügt über eine ausfahrbare Satellitenschüssel, die Hitze, Licht, Gravitationskräfte, elektromagnetische Wellen, Radiowellen und jede andere signifikante Menge an bekannter Materie oder Energie bis zu einem Lichtjahr entfernt im Weltraum oder in Sichtweite des Planeten scannen kann. Wenn der zugehörige Minisatellit gestartet wird oder andere Satelliten angeschlossen sind, kann das System stattdessen eine Planetenhalbkugel scannen. Der Einsatz des Systems dauert eine ganze Runde, in der sich der Anzug nicht bewegen kann und <em>Verwundbar</em> ist.</p>"
   },
   "aNZRSvsw1b8CV019": {
    "name": "Schilde (pa)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Der Anzug wird durch ein starkes Energiefeld vor eingehenden Angriffen geschützt. Der Schild hat Ladungen gleich seiner Größe. Der Pilot muss diese Ladungen jedes Mal nutzen, wenn der Anzug Schaden erleiden würde, indem er mittels Elektronik versucht, Schaden wegzustecken. Das ist eine freie Aktion, und der Charakter muss so lange Ladungen ausgeben, bis alle Wunden negiert sind oder das Feld keine Ladungen mehr enthält. Schilde laden sich außerhalb des Kampfes in 10 Minuten auf, aber im Notfall kann ein Charakter die Energie vom Antrieb und den Waffen (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03energymanage00#energie-verteilung]{Energieverteilung}) abziehen, um eine Elektronikprobe abzulegen. Bei Erfolg wird die Hälfte der üblichen Ladungen des Schildes (aufgerundet) und bei einer Steigerung werden alle Ladungen wiederhergestellt.</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Der Anzug wird durch ein starkes Energiefeld vor eingehenden Angriffen geschützt. Der Schild hat Ladungen gleich seiner Größe. Der Pilot muss diese Ladungen jedes Mal nutzen, wenn der Anzug Schaden erleiden würde, indem er mittels <em>Elektronik</em> versucht, Schaden wegzustecken. Das ist eine freie Aktion, und der Charakter muss so lange Ladungen ausgeben, bis alle <em>Wunden</em> negiert sind oder das Feld keine Ladungen mehr enthält. Schilde laden sich außerhalb des Kampfes in 10 Minuten auf, aber im Notfall kann ein Charakter die Energie vom Antrieb und den Waffen (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03energymanage00#energie-verteilung]{Energieverteilung}) abziehen, um eine Elektronikprobe abzulegen. Bei Erfolg wird die Hälfte der üblichen Ladungen des Schildes (aufgerundet) und bei einer Steigerung werden alle Ladungen wiederhergestellt.</p>"
   },
   "aNZRSvsw1b8CV020": {
    "name": "Tarnsystem (pa)",
-   "description": "<p><strong>Mods: Größe(1)</strong></p> <p>Radarabsorbierende Materialien, Hitzeleitbleche und Signalverzerrung machen den Anzug für Sensoren weniger auffindbar. Der Benutzer erleidet nicht den üblichen Abzug auf Heimlichkeitsproben, und Proben, um die Rüstung mit Elektronik zu erfassen, erleiden einen Abzug von −4. Auf ES II kann sich der Anzug ähnlich wie ein Chamäleon an seine Umgebung anpassen. Wahrnehmungsproben oder Angriffe auf den Anzug mit direkt feuernden Waffen erleiden −2 bzw. −4 auf ES III. Das Aktivieren und Deaktivieren des Tarnmodus ist eine begrenzte Aktion. Der Tarnmodus wird in jeder Runde negiert, in welcher der Anzug eine Waffe abfeuert oder eine andere Aktion durchführt, die erhebliche Energie freisetzt. Er ist auch für elektronische Sensoren sichtbar, wenn er einen aktiven Scan durchführt.</p>"
+   "description": "<p><strong>Mods: Größe(1)</strong></p> <p>Radarabsorbierende Materialien, Hitzeleitbleche und Signalverzerrung machen den Anzug für Sensoren weniger auffindbar. Der Benutzer erleidet nicht den üblichen Abzug auf Heimlichkeitsproben, und Proben, um die Rüstung mit <em>Elektronik</em> zu erfassen, erleiden einen Abzug von −4. Auf ES II kann sich der Anzug ähnlich wie ein Chamäleon an seine Umgebung anpassen. Wahrnehmungsproben oder Angriffe auf den Anzug mit direkt feuernden Waffen erleiden −2 bzw. −4 auf ES III. Das Aktivieren und Deaktivieren des Tarnmodus ist eine begrenzte Aktion. Der Tarnmodus wird in jeder Runde negiert, in welcher der Anzug eine Waffe abfeuert oder eine andere Aktion durchführt, die erhebliche Energie freisetzt. Er ist auch für elektronische Sensoren sichtbar, wenn er einen aktiven Scan durchführt.</p>"
   },
   "aNZRSvsw1b8CV021": {
    "name": "Stärke (pa)",
-   "description": "<p><strong>Mods: 2(5)</strong></p> <p>Erhöhe die Stärke des Anzugs um einen Würfeltyp dank verbesserter Hydrauliksysteme, künstlicher Muskulatur, stärkerer Servomotoren oder effizienter Energienutzung.</p>",
+   "description": "<p><strong>Mods: 2(5)</strong></p> <p>Erhöhe die <em>Stärke</em> des Anzugs um einen Würfeltyp dank verbesserter Hydrauliksysteme, künstlicher Muskulatur, stärkerer Servomotoren oder effizienter Energienutzung.</p>",
    "effects": {
     "Strength": {
      "name": "Stärke"
@@ -847,7 +847,7 @@
   },
   "aNZRSvsw1b8CV022": {
    "name": "Traumaset (pa)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Automatisierte Systeme im Anzug liefern je nach Bedarf schwache Antibiotika, Aufputsch- oder Betäubungsmittel, die einen Soldaten nach einem Trauma am Leben erhalten sollen. Der Träger ignoriert bis zu 2 Punkte Wundabzüge sowie Erschöpfung und erhält +2, um Verbluten zu widerstehen. Die Medikamente wirken eine Stunde lang nachdem die Injektion ausgelöst wurde (eine freie Aktion). Danach muss der Vorrat aufgefrischt werden.</p>",
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Automatisierte Systeme im Anzug liefern je nach Bedarf schwache Antibiotika, Aufputsch- oder Betäubungsmittel, die einen Soldaten nach einem Trauma am Leben erhalten sollen. Der Träger ignoriert bis zu 2 Punkte Wundabzüge sowie <em>Erschöpfung</em> und erhält +2, um Verbluten zu widerstehen. Die Medikamente wirken eine Stunde lang nachdem die Injektion ausgelöst wurde (eine freie Aktion). Danach muss der Vorrat aufgefrischt werden.</p>",
    "effects": {
     "Trauma Pack": {
      "name": "Traumaset"
@@ -896,15 +896,15 @@
   },
   "aNZRSvsw1b8CV033": {
    "name": "Schwere Waffenhalterung (pa)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Ein System aus Kabeln, Bolzen oder Schwerkraftfeldern bohrt sich in den Boden und verstrebt den Anzug so, dass er Waffen abfeuern kann, die den Träger normalerweise umwerfen würden. Das Ausfahren oder Einziehen des Systems ist eine begrenzte Aktion. Einmal eingesetzt, ist der Anzug Verwundbar und kann sich nicht bewegen, zählt aber als Größe +5, wenn er eine getragene oder installierte Waffe abfeuert. (Siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#mindestgrosse]{Mindestgröße} für weitere Details.)</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Ein System aus Kabeln, Bolzen oder Schwerkraftfeldern bohrt sich in den Boden und verstrebt den Anzug so, dass er Waffen abfeuern kann, die den Träger normalerweise umwerfen würden. Das Ausfahren oder Einziehen des Systems ist eine begrenzte Aktion. Einmal eingesetzt, ist der Anzug <em>Verwundbar</em> und kann sich nicht bewegen, zählt aber als Größe +5, wenn er eine getragene oder installierte Waffe abfeuert. (Siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#mindestgrosse]{Mindestgröße} für weitere Details.)</p>"
   },
   "aNZRSvsw1b8CV034": {
    "name": "Integrierte Ausrüstung (pa)",
-   "description": "<p><strong>Mods: 1(U)</strong></p> <p>Mit der Erlaubnis der Spielleiterin können bis zu 5 kg Ausrüstung in den Anzug eingebaut werden. Integrierte Ausrüstung kann nicht abgelegt oder entwaffnet werden, ist aber unbrauchbar, solange der Charakter Gebunden ist. Waffen können als Ausrüstung integriert werden und als begrenzte freie Aktion aus- oder eingezogen werden.</p>"
+   "description": "<p><strong>Mods: 1(U)</strong></p> <p>Mit der Erlaubnis der Spielleiterin können bis zu 5 kg Ausrüstung in den Anzug eingebaut werden. Integrierte Ausrüstung kann nicht abgelegt oder entwaffnet werden, ist aber unbrauchbar, solange der Charakter <em>Gebunden</em> ist. Waffen können als Ausrüstung integriert werden und als begrenzte freie Aktion aus- oder eingezogen werden.</p>"
   },
   "aNZRSvsw1b8CV035": {
    "name": "Stabilisator (pa)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Der Anzug verfügt über ein Waffenstabilisierungssystem, das die Abzüge Unsicherer Grund, Rückstoß und Sprinten für alle angeschlossenen direkt feuernden Waffen aufhebt (es hilft nicht beim Abfeuern von Gelenkten Waffen).</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Der Anzug verfügt über ein Waffenstabilisierungssystem, das die Abzüge <em>Unsicherer Grund</em>, <em>Rückstoß</em> und <em>Sprinten</em> für alle angeschlossenen direkt feuernden Waffen aufhebt (es hilft nicht beim Abfeuern von Gelenkten Waffen).</p>"
   },
   "aNZRSvsw1b8CV036": {
    "name": "Zielsystem (pa)",
@@ -952,7 +952,7 @@
   },
   "ddJIDPXk7pDB5005": {
    "name": "Ineffizient (r)",
-   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Die Energie des Roboters reicht nicht aus, um ihn aus eigener Kraft zu betreiben. Er muss innerhalb von 24 Stunden mindestens eine Stunde über eine starke Energiequelle aufgeladen werden. Wenn das nicht geschieht, erleidet der Roboter jeden Tag eine Stufe Erschöpfung, die ihn Ausschalten kann. Jede Stufe Erschöpfung wird durch eine Stunde Aufladen wiederhergestellt.</p>"
+   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Die Energie des Roboters reicht nicht aus, um ihn aus eigener Kraft zu betreiben. Er muss innerhalb von 24 Stunden mindestens eine Stunde über eine starke Energiequelle aufgeladen werden. Wenn das nicht geschieht, erleidet der Roboter jeden Tag eine Stufe <em>Erschöpfung</em>, die ihn <em>Ausschalten</em> kann. Jede Stufe <em>Erschöpfung</em> wird durch eine Stunde Aufladen wiederhergestellt.</p>"
   },
   "ddJIDPXk7pDB5006": {
    "name": "Nonverbal (r)",
@@ -960,7 +960,7 @@
   },
   "ddJIDPXk7pDB5007": {
    "name": "Pazifist (r)",
-   "description": "<p><strong>Mods: -1(1)</strong></p> <p>Der Roboter hat „Asimov-Schaltkreise“, benannt zu Ehren des Science-Fiction-Autors Isaac Asimov und seines Werks I, Robot, die ihm das schwere Handicap Pazifistisch verleihen. Der Roboter kann weder durch eine Handlung noch durch Untätigkeit einem intelligenten Wesen Schaden zufügen.</p>"
+   "description": "<p><strong>Mods: -1(1)</strong></p> <p>Der Roboter hat „Asimov-Schaltkreise“, benannt zu Ehren des Science-Fiction-Autors Isaac Asimov und seines Werks I, Robot, die ihm das schwere Handicap <em>Pazifistisch</em> verleihen. Der Roboter kann weder durch eine Handlung noch durch Untätigkeit einem intelligenten Wesen Schaden zufügen.</p>"
   },
   "ddJIDPXk7pDB5008": {
    "name": "Verringerte Bewegungsweite (r)",
@@ -1014,7 +1014,7 @@
   },
   "ddJIDPXk7pDB5018": {
    "name": "Furchtlos (r)",
-   "description": "<p><strong>Mods: -(1)</strong></p> <p>Die Selbsterhaltung steht nicht auf der Liste der programmierten Prioritäten des Roboters. Der Roboter ist immun gegen Furcht und Einschüchtern.</p>"
+   "description": "<p><strong>Mods: -(1)</strong></p> <p>Die Selbsterhaltung steht nicht auf der Liste der programmierten Prioritäten des Roboters. Der Roboter ist immun gegen Furcht und <em>Einschüchtern</em>.</p>"
   },
   "ddJIDPXk7pDB5019": {
    "name": "Reichweite (r)",
@@ -1026,7 +1026,7 @@
   },
   "ddJIDPXk7pDB5021": {
    "name": "Sensorphalanx (r)",
-   "description": "<p><strong>Mods: 4(1)</strong></p> <p>Der Roboter verfügt über eine ausfahrbare Satellitenschüssel, die Hitze, Licht, Gravitationskräfte, elektromagnetische Wellen, Radiowellen und jede andere signifikante Menge an bekannter Materie oder Energie bis zu einem Lichtjahr entfernt im Weltraum oder in Sichtweite des Planeten scannen kann. Wenn der zugehörige Minisatellit gestartet wird oder andere Satelliten angeschlossen sind, kann das System stattdessen eine Planetenhalbkugel scannen. Der Einsatz des Systems dauert eine ganze Runde, in der sich der Roboter nicht bewegen kann und Verwundbar ist.</p>"
+   "description": "<p><strong>Mods: 4(1)</strong></p> <p>Der Roboter verfügt über eine ausfahrbare Satellitenschüssel, die Hitze, Licht, Gravitationskräfte, elektromagnetische Wellen, Radiowellen und jede andere signifikante Menge an bekannter Materie oder Energie bis zu einem Lichtjahr entfernt im Weltraum oder in Sichtweite des Planeten scannen kann. Wenn der zugehörige Minisatellit gestartet wird oder andere Satelliten angeschlossen sind, kann das System stattdessen eine Planetenhalbkugel scannen. Der Einsatz des Systems dauert eine ganze Runde, in der sich der Roboter nicht bewegen kann und <em>Verwundbar</em> ist.</p>"
   },
   "ddJIDPXk7pDB5022": {
    "name": "Fertigkeit (r)",
@@ -1058,31 +1058,31 @@
   },
   "ddJIDPXk7pDB5029": {
    "name": "Zäh (r)",
-   "description": "<p><strong>Mods: 2(1)</strong></p> <p>Der Roboter erleidet keine Wunde, wenn er zweimal Angeschlagen wird.</p>"
+   "description": "<p><strong>Mods: 2(1)</strong></p> <p>Der Roboter erleidet keine <em>Wunde</em>, wenn er zweimal <em>Angeschlagen</em> wird.</p>"
   },
   "ddJIDPXk7pDB5030": {
    "name": "Schwere Panzerung (r)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Die Panzerung des Roboters wird zu Schwerer Panzerung. Erfordert mindestens +4 Panzerung.</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Die Panzerung des Roboters wird zu <em>Schwerer Panzerung</em>. Erfordert mindestens +4 Panzerung.</p>"
   },
   "ddJIDPXk7pDB5031": {
    "name": "Keine lebenswichtigen Systeme (r)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Der Roboter hat versteckte, gepanzerte oder redundante lebenswichtige Systeme. Angesagte Ziele gegen ihn verursachen keinen zusätzlichen Schaden.</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Der Roboter hat versteckte, gepanzerte oder redundante lebenswichtige Systeme. <em>Angesagte Ziele</em> gegen ihn verursachen keinen zusätzlichen Schaden.</p>"
   },
   "ddJIDPXk7pDB5032": {
    "name": "Reparaturnanobots (r)",
-   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Nanobots können als begrenzte Aktion mit W6 Reparieren. Jeder Erfolg und jede Steigerung entfernt eine Wunde. Nachdem drei Treffer repariert wurden, sind die Nanobots zu ausgedünnt und bringen keinen weiteren Nutzen mehr, bis sie sich 24 Stunden später wieder aufgefüllt haben.</p>"
+   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Nanobots können als begrenzte Aktion mit W6 <em>Reparieren</em>. Jeder Erfolg und jede Steigerung entfernt eine Wunde. Nachdem drei Treffer repariert wurden, sind die Nanobots zu ausgedünnt und bringen keinen weiteren Nutzen mehr, bis sie sich 24 Stunden später wieder aufgefüllt haben.</p>"
   },
   "ddJIDPXk7pDB5033": {
    "name": "Widerstandsfähig (r)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Nur Nicht-Wildcards. Der Roboter kann eine Wunde erleiden, bevor er Ausgeschaltet wird (zwei, wenn er diese Mod zwei Mal wählt).</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Nur Nicht-Wildcards. Der Roboter kann eine <em>Wunde</em> erleiden, bevor er <em>Ausgeschaltet</em> wird (zwei, wenn er diese Mod zwei Mal wählt).</p>"
   },
   "ddJIDPXk7pDB5034": {
    "name": "Schilde (r)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Der Roboter wird durch ein starkes Energiefeld vor eingehenden Angriffen geschützt. Der Schild hat Ladungen in Höhe der Hälfte seiner grundlegenden Wunden (vor allen Modifikationen, abgerundet). Er muss diese Ladungen jedes Mal ausgeben, wenn er Schaden erleiden würde, indem er mittels Elektronik versucht, Schaden wegzustecken. Das ist eine freie Aktion, und der Roboter muss so lange Ladungen ausgeben, bis alle Wunden negiert sind oder das Feld keine Ladungen mehr enthält. Schilde laden sich außerhalb des Kampfes in 10 Minuten auf, aber im Notfall kann ein Charakter die Energie vom Antrieb und den Waffen (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03energymanage00#energie-verteilung]{Energieverteilung}) abziehen, um eine Elektronikprobe abzulegen. Bei Erfolg wird die Hälfte der üblichen Ladungen des Schildes (aufgerundet) und bei einer Steigerung werden alle Ladungen wiederhergestellt.</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Der Roboter wird durch ein starkes Energiefeld vor eingehenden Angriffen geschützt. Der Schild hat Ladungen in Höhe der Hälfte seiner grundlegenden <em>Wunden</em> (vor allen Modifikationen, abgerundet). Er muss diese Ladungen jedes Mal ausgeben, wenn er Schaden erleiden würde, indem er mittels <em>Elektronik</em> versucht, <em>Schaden wegzustecken</em>. Das ist eine freie Aktion, und der Roboter muss so lange Ladungen ausgeben, bis alle <em>Wunden</em> negiert sind oder das Feld keine Ladungen mehr enthält. Schilde laden sich außerhalb des Kampfes in 10 Minuten auf, aber im Notfall kann ein Charakter die Energie vom Antrieb und den Waffen (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03energymanage00#energie-verteilung]{Energieverteilung}) abziehen, um eine Elektronikprobe abzulegen. Bei Erfolg wird die Hälfte der üblichen Ladungen des Schildes (aufgerundet) und bei einer Steigerung werden alle Ladungen wiederhergestellt.</p>"
   },
   "ddJIDPXk7pDB5035": {
    "name": "Tarnsystem (r)",
-   "description": "<p><strong>Mods: Größe(1)</strong></p> <p>Radarabsorbierende Materialien, Hitzeleitbleche und Signalverzerrung machen den Roboter für Sensoren weniger auffindbar. Er erhält +2 auf Heimlichkeitsproben, und Proben, um ihn mit Elektronik zu erfassen, erleiden einen Abzug von −4. Auf ES II kann sich der Roboter ähnlich wie ein Chamäleon an seine Umgebung anpassen. Wahrnehmungsproben oder Angriffe auf ihn mit direkt feuernden Waffen erleiden −2 bzw. −4 auf ES III. Das Aktivieren und Deaktivieren des Tarnmodus ist eine begrenzte Aktion. Der Tarnmodus wird in jeder Runde negiert, in welcher der Roboter eine Waffe abfeuert oder eine andere Aktion durchführt, die erhebliche Energie freisetzt. Er ist auch für elektronische Sensoren sichtbar, wenn er einen aktiven Scan durchführt.</p>"
+   "description": "<p><strong>Mods: Größe(1)</strong></p> <p>Radarabsorbierende Materialien, Hitzeleitbleche und Signalverzerrung machen den Roboter für Sensoren weniger auffindbar. Er erhält +2 auf Heimlichkeitsproben, und Proben, um ihn mit <em>Elektronik</em> zu erfassen, erleiden einen Abzug von −4. Auf ES II kann sich der Roboter ähnlich wie ein Chamäleon an seine Umgebung anpassen. Wahrnehmungsproben oder Angriffe auf ihn mit direkt feuernden Waffen erleiden −2 bzw. −4 auf ES III. Das Aktivieren und Deaktivieren des Tarnmodus ist eine begrenzte Aktion. Der Tarnmodus wird in jeder Runde negiert, in welcher der Roboter eine Waffe abfeuert oder eine andere Aktion durchführt, die erhebliche Energie freisetzt. Er ist auch für elektronische Sensoren sichtbar, wenn er einen aktiven Scan durchführt.</p>"
   },
   "ddJIDPXk7pDB5036": {
    "name": "Robustheit (r)",
@@ -1098,7 +1098,7 @@
   },
   "ddJIDPXk7pDB5039": {
    "name": "Sprungrucksack (r)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Nur für Roboter mit Beinen. Der Roboter verfügt über Sprungdüsen, die es ihm ermöglichen, 8\" (16 Meter) horizontal oder 4\" (8 Meter) vertikal zu springen. Dies fügt +2 Schaden hinzu, wenn ein Rücksichtsloser Angriff in Verbindung mit einem Sprung ausgeführt wird.</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Nur für Roboter mit Beinen. Der Roboter verfügt über Sprungdüsen, die es ihm ermöglichen, 8\" (16 Meter) horizontal oder 4\" (8 Meter) vertikal zu springen. Dies fügt +2 Schaden hinzu, wenn ein <em>Rücksichtsloser Angriff</em> in Verbindung mit einem Sprung ausgeführt wird.</p>"
   },
   "ddJIDPXk7pDB5040": {
    "name": "Magnetpads (r)",
@@ -1110,7 +1110,7 @@
   },
   "ddJIDPXk7pDB5042": {
    "name": "Kettenantrieb (r)",
-   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Der Roboter hat Ketten anstelle von Beinen. Er ignoriert Schwieriges Gelände, seine Bewegungsweite erhöht sich auf 12 und er kann nicht sprinten.</p>",
+   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Der Roboter hat Ketten anstelle von Beinen. Er ignoriert <em>Schwieriges Gelände</em>, seine Bewegungsweite erhöht sich auf 12 und er kann nicht sprinten.</p>",
    "effects": {
     "Tracked": {
      "name": "Kettenfahrzeug"
@@ -1144,7 +1144,7 @@
   },
   "ddJIDPXk7pDB5048": {
    "name": "Schwere Waffenhalterung (r)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Ein System aus Kabeln, Bolzen oder Schwerkraftfeldern bohrt sich in den Boden und verstrebt den Roboter so, dass er Waffen abfeuern kann, die ihn normalerweise umwerfen würden. Das Ausfahren oder Einziehen des Systems ist eine begrenzte Aktion. Einmal eingesetzt, ist der Roboter Verwundbar und kann sich nicht bewegen, zählt aber als Größe +5, wenn er eine getragene oder installierte Waffe abfeuert. (Siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#mindestgrosse]{Mindestgröße} für weitere Details.)</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Ein System aus Kabeln, Bolzen oder Schwerkraftfeldern bohrt sich in den Boden und verstrebt den Roboter so, dass er Waffen abfeuern kann, die ihn normalerweise umwerfen würden. Das Ausfahren oder Einziehen des Systems ist eine begrenzte Aktion. Einmal eingesetzt, ist der Roboter <em>Verwundbar</em> und kann sich nicht bewegen, zählt aber als Größe +5, wenn er eine getragene oder installierte Waffe abfeuert. (Siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#mindestgrosse]{Mindestgröße} für weitere Details.)</p>"
   },
   "ddJIDPXk7pDB5049": {
    "name": "Integrierte Ausrüstung (r)",
@@ -1152,7 +1152,7 @@
   },
   "ddJIDPXk7pDB5050": {
    "name": "Stabilisator (r)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Der Roboter verfügt über ein Waffenstabilisierungssystem, das die Abzüge Unsicherer Grund, Rückstoß und Sprinten für alle angeschlossenen direkt feuernden Waffen aufhebt (es hilft nicht beim Abfeuern von Gelenkten Waffen).</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Der Roboter verfügt über ein Waffenstabilisierungssystem, das die Abzüge <em>Unsicherer Grund</em>, <em>Rückstoß</em> und <em>Sprinten</em> für alle angeschlossenen direkt feuernden Waffen aufhebt (es hilft nicht beim Abfeuern von Gelenkten Waffen).</p>"
   },
   "ddJIDPXk7pDB5051": {
    "name": "Zielsystem (r)",
@@ -1164,7 +1164,7 @@
   },
   "Ed5FncfYeg95i001": {
    "name": "Tarnanzug",
-   "description": "<p>Anmerkungen: Dieser Ganzkörperanzug verändert Farbe und Schatten, um sich seiner Umgebung anzupassen, und fügt +2 zu den Heimlichkeitsproben des Benutzers hinzu. Bei ES II verdoppeln sich die Kosten, um dem Anzug die Macht Unsichtbarkeit zu verleihen, wenn er eingeschaltet ist (eine Stunde Energie, bei ES III ein Tag)., Gewicht: 1</p>",
+   "description": "<p><em>Anmerkungen</em>: Dieser Ganzkörperanzug verändert Farbe und Schatten, um sich seiner Umgebung anzupassen, und fügt +2 zu den Heimlichkeitsproben des Benutzers hinzu. Bei ES II verdoppeln sich die Kosten, um dem Anzug die Macht <em>Unsichtbarkeit</em> zu verleihen, wenn er eingeschaltet ist (eine Stunde Energie, bei ES III ein Tag)., Gewicht: 1</p>",
    "effects": {
     "Camouflage Suit - Worn": {
      "name": "Tarnanzug - getragen"
@@ -1173,7 +1173,7 @@
   },
   "Ed5FncfYeg95i002": {
    "name": "Schutzanzug",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Verringert Abzüge auf Konstitutionsproben, die abgelegt werden, um Erschöpfung zwischen 65° bis −45° zu widerstehen, um 2 Punkte. Mit einer optionalen Universalbatterie sorgt der Anzug für kühle oder warme Luft und hebt die Probe ganz auf oder reduziert die Abzüge bei größeren Extremen nach Ermessen der SL.</p>",
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Verringert Abzüge auf Konstitutionsproben, die abgelegt werden, um <em>Erschöpfung</em> zwischen 65° bis −45° zu widerstehen, um 2 Punkte. Mit einer optionalen Universalbatterie sorgt der Anzug für kühle oder warme Luft und hebt die Probe ganz auf oder reduziert die Abzüge bei größeren Extremen nach Ermessen der SL.</p>",
    "effects": {
     "Environment Wear - Vs Fatigue": {
      "name": "Schutzanzug - gegen Erschöpfung"
@@ -1234,7 +1234,7 @@
   },
   "ESIFR5wngTxUP004": {
    "name": "Integrierte Ausrüstung (c)",
-   "description": "<p><strong>Stress 1(U):</strong></p> <p>Mit der Erlaubnis der Spielleiterin können bis zu 5 kg Ausrüstung in den Körper des Cyborgs eingebaut werden. Integrierte Ausrüstung kann nicht abgelegt oder entwaffnet werden, ist aber unbrauchbar, solange der Charakter Gebunden ist. Waffen können als Ausrüstung integriert werden und als begrenzte freie Aktion aus- oder eingezogen werden.",
+   "description": "<p><strong>Stress 1(U):</strong></p> <p>Mit der Erlaubnis der Spielleiterin können bis zu 5 kg Ausrüstung in den Körper des Cyborgs eingebaut werden. Integrierte Ausrüstung kann nicht abgelegt oder entwaffnet werden, ist aber unbrauchbar, solange der Charakter <em>Gebunden</em> ist. Waffen können als Ausrüstung integriert werden und als begrenzte freie Aktion aus- oder eingezogen werden.",
    "effects": {
     "Integrated Gear (Strain)": {
      "name": "Integrierte Ausrüstung (Stress)"
@@ -1243,7 +1243,7 @@
   },
   "ESIFR5wngTxUP005": {
    "name": "Mächtiger Schlag (c)",
-   "description": "<p><strong>Stress 2(1):</strong></p><p>Diese Armverbesserung schlägt mit erhöhter Beschleunigung und Stärke zu und fügt unbewaffneten Angriffen oder jeder Nahkampf- oder natürlichen Waffe (wie Klauen) +4 Schaden hinzu. Wenn das Ziel mindestens eine Wunde erleidet und die gleiche oder eine geringere Größe als der Angreifer hat, wird es außerdem um [[/r 1d6]]\" zurückgeworfen und fällt zu Boden, es sei denn, ihm gelingt eine um -2 erschwerte Athletikprobe.</p>",
+   "description": "<p><strong>Stress 2(1):</strong></p><p>Diese Armverbesserung schlägt mit erhöhter Beschleunigung und Stärke zu und fügt unbewaffneten Angriffen oder jeder Nahkampf- oder natürlichen Waffe (wie Klauen) +4 Schaden hinzu. Wenn das Ziel mindestens eine <em>Wunde</em> erleidet und die gleiche oder eine geringere Größe als der Angreifer hat, wird es außerdem um [[/r 1d6]]\" zurückgeworfen und fällt zu Boden, es sei denn, ihm gelingt eine um -2 erschwerte Athletikprobe.</p>",
    "effects": {
     "Power Punch (Strain)": {
      "name": "Mächtiger Schlag (Stress)"
@@ -1271,7 +1271,7 @@
   },
   "Eu53F9CvUbiBWo6U": {
    "name": "Attraktiv (zweimal genommen) (c)",
-   "description": "<p><strong>Stress 2(2):</strong></p> <p>Verchromte oder modellierte Züge sind darauf ausgelegt zu gefallen. Der Charakter erhält einen Bonus von +1 auf Darbietungs- und Überredenproben. Kann ein zweites Mal erworben werden, um den Bonus auf +2 zu erhöhen. Der maximale Bonus dieses Implantats, des Talents Attraktiv/Sehr Attraktiv oder des Implantats Fertigkeitsbonus beträgt +2, aber sie sind bis zu diesem Punkt kumulativ.</p>",
+   "description": "<p><strong>Stress 2(2):</strong></p> <p>Verchromte oder modellierte Züge sind darauf ausgelegt zu gefallen. Der Charakter erhält einen Bonus von +1 auf Darbietungs- und Überredenproben. Kann ein zweites Mal erworben werden, um den Bonus auf +2 zu erhöhen. Der maximale Bonus dieses Implantats, des Talents <em>Attraktiv/Sehr Attraktiv</em> oder des Implantats Fertigkeitsbonus beträgt +2, aber sie sind bis zu diesem Punkt kumulativ.</p>",
    "effects": {
     "Attractive (Strain)": {
      "name": "Attraktiv (Stress)"
@@ -1283,7 +1283,7 @@
   },
   "FJSxrkoAkBG95RCg": {
    "name": "Fertigkeitsbonus +2 (c)",
-   "description": "<p><strong>Stress 1(U):</strong></p> <p>Dies ist eine Reihe verschiedener Geräte, die einen Bonus von +1 auf eine beliebige Fertigkeit geben. Ein Auge mit überlagertem Zielkreuz der Waffe kann zum Beispiel einen Bonus auf Schießen geben. Wenn es zweimal gekauft wird, erhöht sich der Bonus auf +2. Der Charakter kann beliebig viele dieser Implantate haben, aber sie können nie mehr als +2 auf eine Fertigkeit geben.</p>",
+   "description": "<p><strong>Stress 1(U):</strong></p> <p>Dies ist eine Reihe verschiedener Geräte, die einen Bonus von +1 auf eine beliebige Fertigkeit geben. Ein Auge mit überlagertem Zielkreuz der Waffe kann zum Beispiel einen Bonus auf <em>Schießen</em> geben. Wenn es zweimal gekauft wird, erhöht sich der Bonus auf +2. Der Charakter kann beliebig viele dieser Implantate haben, aber sie können nie mehr als +2 auf eine Fertigkeit geben.</p>",
    "effects": {
     "Skill Bonus +2 (Strain)": {
      "name": "Fertigkeitsbonus +2 (Stress)"
@@ -1292,15 +1292,15 @@
   },
   "GfXLAGwG6m34S000": {
    "name": "Gleitanzug",
-   "description": "<p><strong><em>Anmerkungen:</em></strong> Ein Körperanzug mit Flügeln ermöglicht es dem Benutzer, mit Bewegungsweite 48 (193 km/h) über Distanzen zu gleiten, die ungefähr dem Zehnfachen der Starthöhe entsprechen. Pilot wird zum Manövrieren und Landen eingesetzt. Eine misslungene Landeprobe führt zu 3W6 Schaden, während ein Kritischer Fehlschlag oder eine Kollision mit voller Geschwindigkeit 5W6 Schaden verursacht.</p>"
+   "description": "<p><strong><em>Anmerkungen:</em></strong> Ein Körperanzug mit Flügeln ermöglicht es dem Benutzer, mit Bewegungsweite 48 (193 km/h) über Distanzen zu gleiten, die ungefähr dem Zehnfachen der Starthöhe entsprechen. <em>Pilot</em> wird zum Manövrieren und Landen eingesetzt. Eine misslungene Landeprobe führt zu 3W6 Schaden, während ein <em>Kritischer Fehlschlag</em> oder eine Kollision mit voller Geschwindigkeit 5W6 Schaden verursacht.</p>"
   },
   "GfXLAGwG6m34S001": {
    "name": "Sprungrucksack",
-   "description": "<p><strong><em>Anmerkungen:</em></strong> In ES I ist ein Sprungrucksack ein lauter, schwerer Rucksack, der die Sprungdistanz verdoppelt und es den Charakteren erlaubt, sich beim Sprinten automatisch ihren vollen Würfeltyp zu bewegen und dabei die meisten niedrigen Terrainelemente zu ignorieren (SL-Entscheidung). Der Träger ignoriert außerdem 2 Punkte Abzüge beim Wegspringen, wenn der Rucksack getragen wird. Auf ES II ist dies ein geräuschloses Anti-Schwerkraft-Band, das nur 2,5 kg wiegt.</p>"
+   "description": "<p><strong><em>Anmerkungen:</em></strong> In ES I ist ein Sprungrucksack ein lauter, schwerer Rucksack, der die Sprungdistanz verdoppelt und es den Charakteren erlaubt, sich beim Sprinten automatisch ihren vollen Würfeltyp zu bewegen und dabei die meisten niedrigen Terrainelemente zu ignorieren (SL-Entscheidung). Der Träger ignoriert außerdem 2 Punkte Abzüge beim <em>Wegspringen</em>, wenn der Rucksack getragen wird. Auf ES II ist dies ein geräuschloses Anti-Schwerkraft-Band, das nur 2,5 kg wiegt.</p>"
   },
   "GfXLAGwG6m34S002": {
    "name": "Schweres Verlade-Exoskelett",
-   "description": "<p><strong><em>Anmerkungen:</em></strong> Ein großes und schweres Exoskelett, das zum Heben von schweren Lasten oder Rüstungsgütern entwickelt wurde. Im Zweifel können seine metallenen Klauen auch eingesetzt werden, um mit großen und tödlichen außerirdischen Bedrohungen fertig zu werden. Der Anzug bietet keine Panzerung, hat aber eine eingebaute Stärke von W12+4. Siehe Kapitel 5 für Anzüge mit mehr Funktionen und Schutz.</p>",
+   "description": "<p><strong><em>Anmerkungen:</em></strong> Ein großes und schweres Exoskelett, das zum Heben von schweren Lasten oder Rüstungsgütern entwickelt wurde. Im Zweifel können seine metallenen Klauen auch eingesetzt werden, um mit großen und tödlichen außerirdischen Bedrohungen fertig zu werden. Der Anzug bietet keine Panzerung, hat aber eine eingebaute <em>Stärke</em> von W12+4. Siehe Kapitel 5 für Anzüge mit mehr Funktionen und Schutz.</p>",
    "effects": {
     "Power Loader- Worn": {
      "name": "Schweres Verlade-Exoskelett - getragen"
@@ -1309,11 +1309,11 @@
   },
   "GfXLAGwG6m34S003": {
    "name": "Raketenrucksack",
-   "description": "<p><strong><em>Anmerkungen:</em></strong> Diese laute Rakete wird als Rucksack getragen und ermöglicht es dem Benutzer, mit bis zu 40 km/h zu fliegen (Geschwindigkeit 4). Er hat eine maximale Reichweite von 160 km und benötigt die Fertigkeit Pilot. In ES II ist der Raketenrucksack viel leiser und hat eine Höchstgeschwindigkeit von 400 km/h (Geschwindigkeit 12). In ES III wiegt der Raketenrucksack nur noch halb so viel und kann den Benutzer auf bis zu 1287 km/h beschleunigen (Geschwindigkeit 15).</p>"
+   "description": "<p><strong><em>Anmerkungen:</em></strong> Diese laute Rakete wird als Rucksack getragen und ermöglicht es dem Benutzer, mit bis zu 40 km/h zu fliegen (Geschwindigkeit 4). Er hat eine maximale Reichweite von 160 km und benötigt die Fertigkeit <em>Pilot</em>. In ES II ist der Raketenrucksack viel leiser und hat eine Höchstgeschwindigkeit von 400 km/h (Geschwindigkeit 12). In ES III wiegt der Raketenrucksack nur noch halb so viel und kann den Benutzer auf bis zu 1287 km/h beschleunigen (Geschwindigkeit 15).</p>"
   },
   "GfXLAGwG6m34S004": {
    "name": "Teleporter-Gürtel",
-   "description": "<p><strong><em>Anmerkungen:</em></strong> Wenn er durch eine freie Aktion aktiviert wird, verschwindet der Träger und taucht sofort an einem verknüpften Teleporter in einer Basis oder einem Raumschiff wieder auf. Wenn mehrere Teleporter mit dem Gürtel gekoppelt sind, kann der Benutzer wählen, zu welchem er reisen möchte. Der Benutzer kann sich als begrenzte Aktion zusätzlich zu seiner Bewegung bis zu 12″ (24 Meter) in Sichtweite teleportieren.</p>"
+   "description": "<p><strong><em>Anmerkungen:</em></strong> Wenn er durch eine freie Aktion aktiviert wird, verschwindet der Träger und taucht sofort an einem verknüpften Teleporter in einer Basis oder einem Raumschiff wieder auf. Wenn mehrere Teleporter mit dem Gürtel gekoppelt sind, kann der Benutzer wählen, zu welchem er reisen möchte. Der Benutzer kann sich als begrenzte Aktion zusätzlich zu seiner Bewegung bis zu 12\" (24 Meter) in Sichtweite teleportieren.</p>"
   },
   "GfXLAGwG6m34S005": {
    "name": "Außenbordmanöverantrieb",
@@ -1321,7 +1321,7 @@
   },
   "gV7sL0DvrxuQ84aw": {
    "name": "Betäubungswaffe (Drohne)",
-   "description": "<ul><li><strong>Betäubungswaffe:</strong> Die Drohne enthält eine Betäubungswaffe mit einer Reichweite von 5/10/20, Schießen W6 und jeder, der von der Waffe getroffen wird, muss eine Konstitutionsprobe ablegen (bei -2 mit einer Steigerung) oder wird Betäubt. Sie hat 10 Schuss, bevor sie eine Stunde lang aufgeladen werden muss.</li></ul>"
+   "description": "<ul><li><strong>Betäubungswaffe:</strong> Die Drohne enthält eine Betäubungswaffe mit einer Reichweite von 5/10/20, <em>Schießen</em> W6 und jeder, der von der Waffe getroffen wird, muss eine Konstitutionsprobe ablegen (bei -2 mit einer Steigerung) oder wird <em>Betäubt</em>. Sie hat 10 Schuss, bevor sie eine Stunde lang aufgeladen werden muss.</li></ul>"
   },
   "Gxl1n1ulgx8f7vaK": {
    "name": "Fabrik",
@@ -1329,7 +1329,7 @@
   },
   "hZJORJHiIZbkWZxh": {
    "name": "Regenerations-Gel",
-   "description": "<p><strong><em>Anmerkungen:</em></strong> Eine Dosis benötigt eine Aktion, um angewendet zu werden, und heilt automatisch eine Wunde, unabhängig von der Goldenen Stunde. Heilt eine permanente Verletzung, wenn es bei jemandem ohne Wunden angewendet wird.</p>"
+   "description": "<p><strong><em>Anmerkungen:</em></strong> Eine Dosis benötigt eine Aktion, um angewendet zu werden, und heilt automatisch eine Wunde, unabhängig von der Goldenen Stunde. Heilt eine permanente Verletzung, wenn es bei jemandem ohne <em>Wunden</em> angewendet wird.</p>"
   },
   "I2qhclyFRGPdQ000": {
    "name": "Cyberhund"
@@ -1342,7 +1342,7 @@
   },
   "I2qhclyFRGPdQ003": {
    "name": "Überbrückungshalsband",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Wenn es einer Kreatur mit Tier-Verstand um den Hals oder den Kopf gelegt wird, wird sie loyal gegenüber demjenigen, der das verbundene Komlink kontrolliert. Das Tier gehorcht einfachen Befehlen im Rahmen seines begrenzten Verständnisses, wird sich aber nicht wissentlich opfern. Multipliziere die Kosten und das Gewicht mit der Größe, wenn das Ziel größer als 1 ist.</p>"
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Wenn es einer Kreatur mit Tier-<em>Verstand</em> um den Hals oder den Kopf gelegt wird, wird sie loyal gegenüber demjenigen, der das verbundene Komlink kontrolliert. Das Tier gehorcht einfachen Befehlen im Rahmen seines begrenzten Verständnisses, wird sich aber nicht wissentlich opfern. Multipliziere die Kosten und das Gewicht mit der Größe, wenn das Ziel größer als 1 ist.</p>"
   },
   "I2qhclyFRGPdQ004": {
    "name": "Quatha"
@@ -1389,7 +1389,7 @@
   },
   "jK1LwLDpiLwb0002": {
    "name": "Batterie, Universal-",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Ein universeller Akku für die meisten elektronischen Geräte. Sie lassen sich in zivilisierten Gegenden leicht aufladen (oder sind auf ES III selbstladend), aber ein Kritischer Fehlschlag bei der Benutzung des Geräts, das sie mit Energie versorgt, bedeutet, dass die Batterie leer ist und ersetzt werden muss.</p>"
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Ein universeller Akku für die meisten elektronischen Geräte. Sie lassen sich in zivilisierten Gegenden leicht aufladen (oder sind auf ES III selbstladend), aber ein <em>Kritischer Fehlschlag</em> bei der Benutzung des Geräts, das sie mit Energie versorgt, bedeutet, dass die Batterie leer ist und ersetzt werden muss.</p>"
   },
   "jK1LwLDpiLwb0003": {
    "name": "Fernglas",
@@ -1427,7 +1427,7 @@
   },
   "jK1LwLDpiLwb0010": {
    "name": "Drohne, Kommerziell",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Eine kommerzielle Drohne der Größe −2, die eine hochauflösende Kamera und ein Mikrofon enthält. Sie hat eine Robustheit von 3, eine Bewegungsweite von 12 und wird über eine App und die Fertigkeit Pilot gesteuert.</p>"
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Eine kommerzielle Drohne der Größe −2, die eine hochauflösende Kamera und ein Mikrofon enthält. Sie hat eine Robustheit von 3, eine Bewegungsweite von 12 und wird über eine App und die Fertigkeit <em>Pilot</em> gesteuert.</p>"
   },
   "jK1LwLDpiLwb0011": {
    "name": "Notrufbake",
@@ -1443,7 +1443,7 @@
   },
   "jK1LwLDpiLwb0014": {
    "name": "Exoskelett",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Erhöhe die Stärke um zwei Würfeltypen. Erfordert eine Batterie. Kann über normaler Kleidung und Panzerung getragen werden. Die so verstärkte Stärke zählt nicht für Aufstiege.</p>",
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Erhöhe die <em>Stärke</em> um zwei Würfeltypen. Erfordert eine Batterie. Kann über normaler Kleidung und Panzerung getragen werden. Die so verstärkte <em>Stärke</em> zählt nicht für Aufstiege.</p>",
    "effects": {
     "Exoskeleton Worn": {
      "name": "Exoskelett getragen"
@@ -1456,7 +1456,7 @@
   },
   "jK1LwLDpiLwb0016": {
    "name": "Gravitationsfalle",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Die Falle ist eine kleine, schwarze Scheibe mit einem Durchmesser von etwa 30 cm und ein paar Zentimetern Dicke, die an eine Standardbatterie angeschlossen ist, was für eine einmalige Nutzung ausreicht. Das Aufstellen der Falle dauert etwa eine Minute (sie kann nicht geworfen oder als Waffe benutzt werden) und erzeugt ein Feld von der Größe einer GFS. Wenn sich ein Ziel innerhalb des Feldes bewegt, löst es einen Gravitationsbrunnen aus, der alles darüber in einer GFS einschließt. Der Benutzer kann die Aktivierungsprotokolle der Falle über deren KI einstellen, die Verstand W10 hat. Ziele ab Größe 7 brechen automatisch aus, bewegen sich aber so, als würden sie sich über Schwieriges Gelände bewegen. Alle anderen Ziele werden automatisch Gebunden und erhalten eine um −6 erschwerte Chance, sich zu befreien, oder werden so lange festgehalten, bis die Falle deaktiviert wird oder ihre Energie eine Stunde nach dem Auslösen verbraucht ist. Das Aufspüren einer Falle erfolgt über eine Wahrnehmungsprobe (−4, wenn sie geschickt vergraben oder versteckt wurde).</p>"
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Die Falle ist eine kleine, schwarze Scheibe mit einem Durchmesser von etwa 30 cm und ein paar Zentimetern Dicke, die an eine Standardbatterie angeschlossen ist, was für eine einmalige Nutzung ausreicht. Das Aufstellen der Falle dauert etwa eine Minute (sie kann nicht geworfen oder als Waffe benutzt werden) und erzeugt ein Feld von der Größe einer GFS. Wenn sich ein Ziel innerhalb des Feldes bewegt, löst es einen Gravitationsbrunnen aus, der alles darüber in einer GFS einschließt. Der Benutzer kann die Aktivierungsprotokolle der Falle über deren KI einstellen, die <em>Verstand</em> W10 hat. Ziele ab Größe 7 brechen automatisch aus, bewegen sich aber so, als würden sie sich über <em>Schwieriges Gelände</em> bewegen. Alle anderen Ziele werden automatisch <em>Gebunden</em> und erhalten eine um −6 erschwerte Chance, sich zu befreien, oder werden so lange festgehalten, bis die Falle deaktiviert wird oder ihre Energie eine Stunde nach dem Auslösen verbraucht ist. Das Aufspüren einer Falle erfolgt über eine Wahrnehmungsprobe (−4, wenn sie geschickt vergraben oder versteckt wurde).</p>"
   },
   "jK1LwLDpiLwb0017": {
    "name": "Universalübersetzer",
@@ -1493,7 +1493,7 @@
   },
   "jK1LwLDpiLwb0024": {
    "name": "Bewegungsdetektor",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Zeigt die Position von allem innerhalb von 25″ (50 Meter) an, was nicht absolut still steht. Wird nur durch Energie oder dichte Festkörper blockiert.</p>"
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Zeigt die Position von allem innerhalb von 25\" (50 Meter) an, was nicht absolut still steht. Wird nur durch Energie oder dichte Festkörper blockiert.</p>"
   },
   "jK1LwLDpiLwb0025": {
    "name": "Omnitool",
@@ -1501,15 +1501,15 @@
   },
   "jK1LwLDpiLwb0026": {
    "name": "Durchdringender Visor",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Hebt bis zu 4 Punkte Abzüge für Beleuchtung oder Reichweite auf und kann bis zu 6″ (12 Meter) durch alles außer Energie oder dichte feste Materie „sehen“.</p>"
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Hebt bis zu 4 Punkte Abzüge für Beleuchtung oder Reichweite auf und kann bis zu 6\" (12 Meter) durch alles außer Energie oder dichte feste Materie „sehen“.</p>"
   },
   "jK1LwLDpiLwb0027": {
    "name": "Holoprojektor mit projiziertem Licht",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Ein dreidimensionaler oder holografischer Lichtprojektor, der Bilder erzeugt, die eine KFS (4 Meter Durchmesser) ausfüllen können, die auf dem Gerät zentriert ist. Die Bilder können eine Furchtprobe auslösen oder den Angreifer nach dem Ermessen der SL Ablenken.</p>"
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Ein dreidimensionaler oder holografischer Lichtprojektor, der Bilder erzeugt, die eine KFS (4 Meter Durchmesser) ausfüllen können, die auf dem Gerät zentriert ist. Die Bilder können eine Furchtprobe auslösen oder den Angreifer nach dem Ermessen der SL <em>Ablenken</em>.</p>"
   },
   "jK1LwLDpiLwb0028": {
    "name": "Psiblocker",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Ein Stirnband, das dem Benutzer +4 auf Widerstandswürfe oder Panzerung gegen psionische Angriffe gewährt. Ist kumulativ zum Talent Arkane Resistenz.</p>"
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Ein Stirnband, das dem Benutzer +4 auf Widerstandswürfe oder Panzerung gegen psionische Angriffe gewährt. Ist kumulativ zum Talent <em>Arkane Resistenz</em>.</p>"
   },
   "jK1LwLDpiLwb0029": {
    "name": "Kreislaufatemgerät",
@@ -1517,11 +1517,11 @@
   },
   "jK1LwLDpiLwb0030": {
    "name": "Reparaturflicken",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Ein Blatt Nano-Reparatur-Bots, das Lücken verschweißt und bekannte Systeme wiederherstellt. Die Nanobots haben Reparieren W10+2 und halbieren die Zeit für die Reparatur (ein Viertel der Zeit mit einer Steigerung).</p>"
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Ein Blatt Nano-Reparatur-Bots, das Lücken verschweißt und bekannte Systeme wiederherstellt. Die Nanobots haben <em>Reparieren</em> W10+2 und halbieren die Zeit für die Reparatur (ein Viertel der Zeit mit einer Steigerung).</p>"
   },
   "jK1LwLDpiLwb0031": {
    "name": "Schockhalsband",
-   "description": "<p><em><strong>Anmerkungen:</strong></em> Sobald das Halsband dem Ziel um den Hals (oder eine ähnlich verwundbare Stelle) gelegt wurde, kann es durch eine freie Aktion per Komlink aktiviert werden, wodurch das Ziel eine um −4 erschwerte Konstitutionsprobe bestehen muss oder Betäubt wird. Multipliziere die Kosten und das Gewicht mit der Größe, wenn das Ziel größer als Größe 1 ist.</p>"
+   "description": "<p><em><strong>Anmerkungen:</strong></em> Sobald das Halsband dem Ziel um den Hals (oder eine ähnlich verwundbare Stelle) gelegt wurde, kann es durch eine freie Aktion per Komlink aktiviert werden, wodurch das Ziel eine um −4 erschwerte Konstitutionsprobe bestehen muss oder <em>Betäubt</em> wird. Multipliziere die Kosten und das Gewicht mit der Größe, wenn das Ziel größer als Größe 1 ist.</p>"
   },
   "jK1LwLDpiLwb0032": {
    "name": "Zeitstrecker",
@@ -1537,7 +1537,7 @@
   },
   "kgng07Rrc8qBW2BI": {
    "name": "Fahrzeug-Mods & Größe",
-   "description": "<p>Der einfachste Weg, ein eigenes Fahrzeug zu erstellen, ist, eines der am Ende dieses Kapitels oder in einem anderen Setting vorgestellten Fahrzeuge zu nehmen und sich die Zahl in Klammern in der Spalte Mods des Fahrzeugs anzusehen. Das ist die Anzahl der ungenutzten Modifikationsplätze, die du für zusätzliche Panzerung, Waffen oder andere Systeme nutzen kannst.</p><p>Du kannst auch vorhandene Mods durch solche ersetzen, die eher deinen Vorstellungen entsprechen. Schon ein paar einfache Veränderungen können dafür sorgen, dass sich zwei Varianten desselben Fahrzeugs völlig einzigartig anfühlen und sie zu einem einprägsameren Teil deiner Geschichten werden.</p><p>Wenn du ein Fahrzeug von Grund auf neu bauen möchtest, fang mit einem Konzept an, bestimme die Größe, wähle seine Fortbewegungsart und benutze dann die Tabelle Fahrzeugrahmen, um seine Anfangswerte zu bestimmen. Von dort aus kannst du Modifikationen hinzufügen, um das Fahrzeug anzupassen und sein endgültiges Profil zu bestimmen.</p><p>Beachte, dass ein Fahrzeug mehr als eine Art der Fortbewegung haben kann. Wähle die billigste zuerst, für weitere Formen sind Mods erforderlich, die der halben Größe des Fahrzeugs entsprechen und das Doppelte des normalen Preises kosten. Ein drittes benötigt die gleichen Mods und kostet das Dreifache des normalen Preises, und so weiter.</p>"
+   "description": "<p>Der einfachste Weg, ein eigenes Fahrzeug zu erstellen, ist, eines der am Ende dieses Kapitels oder in einem anderen Setting vorgestellten Fahrzeuge zu nehmen und sich die Zahl in Klammern in der Spalte Mods des Fahrzeugs anzusehen. Das ist die Anzahl der ungenutzten Modifikationsplätze, die du für zusätzliche Panzerung, Waffen oder andere Systeme nutzen kannst.</p><p>Du kannst auch vorhandene Mods durch solche ersetzen, die eher deinen Vorstellungen entsprechen. Schon ein paar einfache Veränderungen können dafür sorgen, dass sich zwei Varianten desselben Fahrzeugs völlig einzigartig anfühlen und sie zu einem einprägsameren Teil deiner Geschichten werden.</p><p>Wenn du ein Fahrzeug von Grund auf neu bauen möchtest, fang mit einem Konzept an, bestimme die Größe, wähle seine Fortbewegungsart und benutze dann die Tabelle <em>Fahrzeugrahmen</em>, um seine Anfangswerte zu bestimmen. Von dort aus kannst du Modifikationen hinzufügen, um das Fahrzeug anzupassen und sein endgültiges Profil zu bestimmen.</p><p>Beachte, dass ein Fahrzeug mehr als eine Art der Fortbewegung haben kann. Wähle die billigste zuerst, für weitere Formen sind Mods erforderlich, die der halben Größe des Fahrzeugs entsprechen und das Doppelte des normalen Preises kosten. Ein drittes benötigt die gleichen Mods und kostet das Dreifache des normalen Preises, und so weiter.</p>"
   },
   "lTm3UoqGscd39000": {
    "name": "Zerschlagen (v)",
@@ -1549,7 +1549,7 @@
   },
   "lTm3UoqGscd39002": {
    "name": "Offen (v)",
-   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Das Fahrzeug hat ein offenes Dach oder setzt seine Besatzung und Passagiere der Witterung aus. Sie können einzeln anvisiert werden und erhalten den Panzerungsbonus des Fahrzeugs nicht. Kann nicht mit Versiegelt kombiniert werden.</p>"
+   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Das Fahrzeug hat ein offenes Dach oder setzt seine Besatzung und Passagiere der Witterung aus. Sie können einzeln anvisiert werden und erhalten den Panzerungsbonus des Fahrzeugs nicht. Kann nicht mit <em>Versiegelt</em> kombiniert werden.</p>"
   },
   "lTm3UoqGscd39003": {
    "name": "Knifflig (v)",
@@ -1557,11 +1557,11 @@
   },
   "lTm3UoqGscd39004": {
    "name": "Anfällig (v)",
-   "description": "<p><strong>Mods: -2(2)</strong></p> <p>Der Rahmen des Fahrzeugs ist für seine Masse besonders zerbrechlich. Verringere die Anzahl der Wunden jedes Mal um -1, wenn diese negative Eigenschaft gewählt wird.</p>"
+   "description": "<p><strong>Mods: -2(2)</strong></p> <p>Der Rahmen des Fahrzeugs ist für seine Masse besonders zerbrechlich. Verringere die Anzahl der <em>Wunden</em> jedes Mal um -1, wenn diese negative Eigenschaft gewählt wird.</p>"
   },
   "lTm3UoqGscd39005": {
    "name": "Ineffizient (v)",
-   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Das Fahrzeug verbraucht mehr Energie als üblich. Verdopple die Menge an Treibstoff, die es pro Tag verbraucht. Wenn du die Regeln für Versorgungsstufen anwendest, wirf einen Würfel, wenn die Energie um eine Stufe sinkt. Ist das Ergebnis ungerade, sinkt sie stattdessen um zwei Stufen. Dies darf nicht mit einem @UUID[Compendium.swade-scifi-companion.gear.Item.lTm3UoqGscd39037]{Reaktor} kombiniert werden.</p>"
+   "description": "<p><strong>Mods: -2(1)</strong></p> <p>Das Fahrzeug verbraucht mehr Energie als üblich. Verdopple die Menge an Treibstoff, die es pro Tag verbraucht. Wenn du die Regeln für Versorgungsstufen anwendest, wirf einen Würfel, wenn die Energie um eine Stufe sinkt. Ist das Ergebnis ungerade, sinkt sie stattdessen um zwei Stufen. Dies darf nicht mit einem <em>@UUID[Compendium.swade-scifi-companion.gear.Item.lTm3UoqGscd39037]{Reaktor}</em> kombiniert werden.</p>"
   },
   "lTm3UoqGscd39006": {
    "name": "Manuell (v)",
@@ -1573,15 +1573,15 @@
   },
   "lTm3UoqGscd39008": {
    "name": "Verringerte Manövrierfähigkeit (v)",
-   "description": "<p><strong>Mods: -2(6)</strong></p> <p>Ziehe jedes Mal -1 von der Manövrierfähigkeit des Fahrzeugs ab, wenn diese Eigenschaft gewählt wird, bis zu einem maximalen Abzug von -6. Kann nicht mit Manövrierfähig kombiniert werden.</p>"
+   "description": "<p><strong>Mods: -2(6)</strong></p> <p>Ziehe jedes Mal -1 von der Manövrierfähigkeit des Fahrzeugs ab, wenn diese Eigenschaft gewählt wird, bis zu einem maximalen Abzug von -6. Kann nicht mit <em>Manövrierfähig</em> kombiniert werden.</p>"
   },
   "lTm3UoqGscd39009": {
    "name": "Verringerte Geschwindigkeit (v)",
-   "description": "<p><strong>Mods: -2(3)</strong></p> <p>Das Fahrzeug opfert Geschwindigkeit für niedrigere Kosten und mehr Platz. Verringere seine Geschwindigkeit jedes Mal um eine Stufe in der Tabelle @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom08vehicl.JournalEntryPage.08customvehicl00#geschwindigkeitsstufen]{Geschwindigkeitsstufen}, wenn diese Mod gewählt wird. Diese Mod kann nicht mit Erhöhte Geschwindigkeit kombiniert werden.</p>"
+   "description": "<p><strong>Mods: -2(3)</strong></p> <p>Das Fahrzeug opfert Geschwindigkeit für niedrigere Kosten und mehr Platz. Verringere seine Geschwindigkeit jedes Mal um eine Stufe in der Tabelle @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom08vehicl.JournalEntryPage.08customvehicl00#geschwindigkeitsstufen]{Geschwindigkeitsstufen}, wenn diese Mod gewählt wird. Diese Mod kann nicht mit Erhöhte <em>Geschwindigkeit</em> kombiniert werden.</p>"
   },
   "lTm3UoqGscd39010": {
    "name": "Rauer Ritt (v)",
-   "description": "<p><strong>Mods:-2(1)</strong></p> <p>Der Abzug für den Unsicheren Grund des Fahrzeugs beträgt -4 statt der üblichen -2. Den Passagieren wird regelmäßig schlecht, also packe extra Kotztüten ein.</p>"
+   "description": "<p><strong>Mods:-2(1)</strong></p> <p>Der Abzug für den <em>Unsicheren Grund</em> des Fahrzeugs beträgt -4 statt der üblichen -2. Den Passagieren wird regelmäßig schlecht, also packe extra Kotztüten ein.</p>"
   },
   "lTm3UoqGscd39011": {
    "name": "Unsicher (v)",
@@ -1609,7 +1609,7 @@
   },
   "lTm3UoqGscd39017": {
    "name": "Fernsteuerung (v)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Ein Fahrer mit den richtigen Zugangscodes und einem Sender (z.B. einem mobilen Gerät) kann das Fahrzeug aus der Ferne steuern, indem er Elektronik mit einem Malus von -2 anstelle der üblichen Manöverfertigkeit einsetzt.</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Ein Fahrer mit den richtigen Zugangscodes und einem Sender (z.B. einem mobilen Gerät) kann das Fahrzeug aus der Ferne steuern, indem er <em>Elektronik</em> mit einem Malus von -2 anstelle der üblichen Manöverfertigkeit einsetzt.</p>"
   },
   "lTm3UoqGscd39018": {
    "name": "Scanner (v)",
@@ -1617,7 +1617,7 @@
   },
   "lTm3UoqGscd39019": {
    "name": "Sensorphalanx (v)",
-   "description": "<p><strong>Mods: 4(1)</strong></p> <p>Das Fahrzeug verfügt über eine ausfahrbare Satellitenschüssel, die Hitze, Licht, Gravitationskräfte, elektromagnetische Wellen, Radiowellen und jede andere signifikante Menge an bekannter Materie oder Energie bis zu einem Lichtjahr entfernt im Weltraum oder in Sichtweite des Planeten scannen kann. Wenn der zugehörige Minisatellit gestartet wird oder andere Satelliten angeschlossen sind, kann das System stattdessen eine Planetenhalbkugel scannen. Der Einsatz des Systems dauert eine ganze Runde, in der sich das Fahrzeug nicht bewegen kann und Verwundbar ist.</p>"
+   "description": "<p><strong>Mods: 4(1)</strong></p> <p>Das Fahrzeug verfügt über eine ausfahrbare Satellitenschüssel, die Hitze, Licht, Gravitationskräfte, elektromagnetische Wellen, Radiowellen und jede andere signifikante Menge an bekannter Materie oder Energie bis zu einem Lichtjahr entfernt im Weltraum oder in Sichtweite des Planeten scannen kann. Wenn der zugehörige Minisatellit gestartet wird oder andere Satelliten angeschlossen sind, kann das System stattdessen eine Planetenhalbkugel scannen. Der Einsatz des Systems dauert eine ganze Runde, in der sich das Fahrzeug nicht bewegen kann und <em>Verwundbar</em> ist.</p>"
   },
   "lTm3UoqGscd39020": {
    "name": "Flugkörperabwehr / Elektronische Gegenmaßnahmen (v)",
@@ -1629,7 +1629,7 @@
   },
   "lTm3UoqGscd39022": {
    "name": "Panzerung (v)",
-   "description": "<p>Erhöht die Panzerung des Fahrzeugs jedes Mal um +2, bis zu dem Maximum, das in der Tabelle Fahrzeugrahmen angegeben ist. Fahrzeuge der Größe 4 und größer haben Schwere Panzerung.</p>"
+   "description": "<p>Erhöht die Panzerung des Fahrzeugs jedes Mal um +2, bis zu dem Maximum, das in der Tabelle <em>Fahrzeugrahmen</em> angegeben ist. Fahrzeuge der Größe 4 und größer haben <em>Schwere Panzerung</em>.</p>"
   },
   "lTm3UoqGscd39023": {
    "name": "EMP-Abschirmung (v)",
@@ -1641,15 +1641,15 @@
   },
   "lTm3UoqGscd39025": {
    "name": "Reparaturdrohnen (v)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Fahrzeug verfügt über Drohnen, die versuchen können, Wunden und kritische Treffer nach den üblichen Regeln mit einem W6 zu Reparieren. Ein Kritischer Fehlschlag bedeutet, dass die Reparatur über das hinausgeht, was die Drohnen tun können, und dass sie diese Reparatur nicht mehr versuchen dürfen.</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Fahrzeug verfügt über Drohnen, die versuchen können, Wunden und kritische Treffer nach den üblichen Regeln mit einem W6 zu <em>Reparieren</em>. Ein <em>Kritischer Fehlschlag</em> bedeutet, dass die Reparatur über das hinausgeht, was die Drohnen tun können, und dass sie diese Reparatur nicht mehr versuchen dürfen.</p>"
   },
   "lTm3UoqGscd39026": {
    "name": "Reparaturnanobots (v)",
-   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Die automatischen Reparatursysteme des Fahrzeugs entsenden Nanobots, die als begrenzte Aktion mit W6 Reparieren. Jeder Erfolg und jede Steigerung entfernt eine Wunde. Nachdem drei Wunden repariert wurden, sind die Nanobots zu ausgedünnt und bringen keinen weiteren Nutzen mehr, bis sie sich 24 Stunden später wieder aufgefüllt haben.</p>"
+   "description": "<p><strong>Mods: 3(1)</strong></p> <p>Die automatischen Reparatursysteme des Fahrzeugs entsenden Nanobots, die als begrenzte Aktion mit W6 <em>Reparieren</em>. Jeder Erfolg und jede Steigerung entfernt eine Wunde. Nachdem drei Wunden repariert wurden, sind die Nanobots zu ausgedünnt und bringen keinen weiteren Nutzen mehr, bis sie sich 24 Stunden später wieder aufgefüllt haben.</p>"
   },
   "lTm3UoqGscd39027": {
    "name": "Schilde (v)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Fahrzeug wird durch ein starkes Energiefeld vor eingehenden Angriffen geschützt. Der Schild hat eine Anzahl von Ladungen, die der abgerundeten Hälfte der grundlegenden Wunden des Fahrzeugs (vor allen Modifikationen) entspricht. Ein Besatzungsmitglied (oder die KI des Fahrzeugs) muss diese Ladungen jedes Mal nutzen, wenn das Fahrzeug Schaden erleiden würde, indem es mittels Elektronik versucht, Schaden wegzustecken. Das ist eine freie Aktion, und der Charakter muss so lange Ladungen ausgeben, bis alle Wunden negiert sind oder das Feld keine Ladungen mehr enthält. Schilde laden sich außerhalb des Kampfes in 10 Minuten auf, aber im Notfall kann ein Charakter die Energie vom Antrieb und den Waffen (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03energymanage00#energie-verteilung]{Energieverteilung}) abziehen, um eine Elektronikprobe abzulegen. Bei Erfolg wird die Hälfte der üblichen Ladungen des Schildes (aufgerundet) und bei einer Steigerung werden alle Ladungen wiederhergestellt.</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Fahrzeug wird durch ein starkes Energiefeld vor eingehenden Angriffen geschützt. Der Schild hat eine Anzahl von Ladungen, die der abgerundeten Hälfte der grundlegenden Wunden des Fahrzeugs (vor allen Modifikationen) entspricht. Ein Besatzungsmitglied (oder die KI des Fahrzeugs) muss diese Ladungen jedes Mal nutzen, wenn das Fahrzeug Schaden erleiden würde, indem es mittels <em>Elektronik</em> versucht, <em>Schaden wegzustecken</em>. Das ist eine freie Aktion, und der Charakter muss so lange Ladungen ausgeben, bis alle Wunden negiert sind oder das Feld keine Ladungen mehr enthält. Schilde laden sich außerhalb des Kampfes in 10 Minuten auf, aber im Notfall kann ein Charakter die Energie vom Antrieb und den Waffen (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom03settin.JournalEntryPage.03energymanage00#energie-verteilung]{Energieverteilung}) abziehen, um eine Elektronikprobe abzulegen. Bei Erfolg wird die Hälfte der üblichen Ladungen des Schildes (aufgerundet) und bei einer Steigerung werden alle Ladungen wiederhergestellt.</p>"
   },
   "lTm3UoqGscd39028": {
    "name": "Abgeschrägte Panzerung (v)",
@@ -1657,7 +1657,7 @@
   },
   "lTm3UoqGscd39029": {
    "name": "Tarnsystem (v)",
-   "description": "<p><strong>Mods: Größe(1)</strong></p> <p>Radarabsorbierende Materialien, Hitzeleitbleche und Signalverzerrung machen das Fahrzeug für Sensoren weniger auffindbar. Proben, um das Fahrzeug mit Elektronik zu erfassen, erleiden einen Abzug von -4. Auf ES II erleiden Proben, um das Fahrzeug zu scannen oder anzugreifen -2, bzw. -4 auf ES III. Das Aktivieren und Deaktivieren des Tarnmodus ist eine begrenzte Aktion. Der Tarnmodus wird in jeder Runde negiert, in welcher das Fahrzeug Waffen abfeuert oder aktiv mit seinen Sensoren scannt.</p>"
+   "description": "<p><strong>Mods: Größe(1)</strong></p> <p>Radarabsorbierende Materialien, Hitzeleitbleche und Signalverzerrung machen das Fahrzeug für Sensoren weniger auffindbar. Proben, um das Fahrzeug mit <em>Elektronik</em> zu erfassen, erleiden einen Abzug von -4. Auf ES II erleiden Proben, um das Fahrzeug zu scannen oder anzugreifen -2, bzw. -4 auf ES III. Das Aktivieren und Deaktivieren des Tarnmodus ist eine begrenzte Aktion. Der Tarnmodus wird in jeder Runde negiert, in welcher das Fahrzeug Waffen abfeuert oder aktiv mit seinen Sensoren scannt.</p>"
   },
   "lTm3UoqGscd39030": {
    "name": "Robustheit (v)",
@@ -1682,7 +1682,7 @@
   },
   "lTm3UoqGscd39034": {
    "name": "Allradantrieb (v)",
-   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Nur Fahrzeuge mit Rädern. Auf der Tischplatte wird jeder Zoll Schwieriges Gelände als 1,5\" gewertet statt 2\".</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p> <p>Nur Fahrzeuge mit Rädern. Auf der Tischplatte wird jeder Zoll <em>Schwieriges Gelände</em> als 1,5\" gewertet statt 2\".</p>"
   },
   "lTm3UoqGscd39035": {
    "name": "Manövrierfähig (v)",
@@ -1699,11 +1699,11 @@
   },
   "lTm3UoqGscd39037": {
    "name": "Reaktor (v)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Fahrzeug hat einen Kernreaktor oder einen anderen super effizienten Generator. Dadurch wird seine Energiekapazität mit 10 multipliziert, aber wenn die Tabelle @UUID[Compendium.swade-scifi-companion.tables.RollTable.gaT9gjvPzEVkO878]{Kritische Fahrzeugtreffer} (aus Savage Worlds) einen Treffer auf den Antrieb ergibt, wirf einen Würfel. Bei einem ungeraden Ergebnis explodiert der Reaktor mit XW10 Schaden (wobei X die Basiszahl der Wunden des Fahrzeugrahmens ist) in einem Radius von 10\" (20 Meter), wodurch das Fahrzeug automatisch Totalschaden erleidet.</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Das Fahrzeug hat einen Kernreaktor oder einen anderen super effizienten Generator. Dadurch wird seine Energiekapazität mit 10 multipliziert, aber wenn die Tabelle <em>@UUID[Compendium.swade-scifi-companion.tables.RollTable.gaT9gjvPzEVkO878]{Kritische Fahrzeugtreffer}</em> (aus Savage Worlds) einen Treffer auf den <em>Antrieb</em> ergibt, wirf einen Würfel. Bei einem ungeraden Ergebnis explodiert der Reaktor mit XW10 Schaden (wobei X die Basiszahl der <em>Wunden</em> des Fahrzeugrahmens ist) in einem Radius von 10\" (20 Meter), wodurch das Fahrzeug automatisch Totalschaden erleidet.</p>"
   },
   "lTm3UoqGscd39038": {
    "name": "Stabilisator (v)",
-   "description": "<p><strong>Mods: 1(1)</strong></p>\n <p>Das Fahrzeug verfügt über ein Waffenstabilisierungssystem, das die Abzüge für Unsicherer Grund und alle angeschlossenen direkt feuernden Waffen aufhebt (es hilft nicht beim Abfeuern von Gelenkten Waffen).</p>"
+   "description": "<p><strong>Mods: 1(1)</strong></p>\n <p>Das Fahrzeug verfügt über ein Waffenstabilisierungssystem, das die Abzüge für <em>Unsicherer Grund</em> und alle angeschlossenen direkt feuernden Waffen aufhebt (es hilft nicht beim Abfeuern von Gelenkten Waffen).</p>"
   },
   "lTm3UoqGscd39039": {
    "name": "Zielsystem (v)",
@@ -1711,7 +1711,7 @@
   },
   "lTm3UoqGscd39040": {
    "name": "Besatzungssitze/-quartiere (v)",
-   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Dieser Mod fügt dem Fahrzeug zusätzliche Sitzplätze (Fahrzeuge der Größe 7 oder weniger) oder Quartiere (Größe 8+) hinzu. Jedes Mal, wenn diese Mod gewählt wird, werden zusätzliche Unterkünfte für eine Anzahl von Personen hinzugefügt, die der Besatzungsstärke des Fahrzeugs entspricht (siehe die Tabelle @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom08vehicl.JournalEntryPage.08sampleprofil00]{Fahrzeugrahmen}).</p>"
+   "description": "<p><strong>Mods: Halbe Größe(1)</strong></p> <p>Dieser Mod fügt dem Fahrzeug zusätzliche Sitzplätze (Fahrzeuge der Größe 7 oder weniger) oder Quartiere (Größe 8+) hinzu. Jedes Mal, wenn diese Mod gewählt wird, werden zusätzliche Unterkünfte für eine Anzahl von Personen hinzugefügt, die der Besatzungsstärke des Fahrzeugs entspricht (siehe die Tabelle <em>@UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom08vehicl.JournalEntryPage.08sampleprofil00]{Fahrzeugrahmen}</em>).</p>"
   },
   "lTm3UoqGscd39041": {
    "name": "Luxusausstattung (v)",
@@ -1757,7 +1757,7 @@
   },
   "Meemd7WkrQ5Ji002": {
    "name": "Elektronischer Dietrich",
-   "description": "<p><strong><em>Anmerkungen:</em></strong> Diese Codeknacker-Hardware kann an einem elektronischen Schloss angebracht werden. Nach einer Minute legt sie eine Probe mit Elektronik W10 ab. Ein Erfolg öffnet das Schloss ohne Alarm. Ein Fehlschlag bedeutet, dass der Dietrich einen weiteren Versuch unternehmen kann, aber ein Kritischer Fehlschlag bedeutet, dass er dieses Schloss nicht öffnen kann. Auf ES III können die Nanobots auch physische Schlösser öffnen.</p>"
+   "description": "<p><strong><em>Anmerkungen:</em></strong> Diese Codeknacker-Hardware kann an einem elektronischen Schloss angebracht werden. Nach einer Minute legt sie eine Probe mit <em>Elektronik</em> W10 ab. Ein Erfolg öffnet das Schloss ohne Alarm. Ein Fehlschlag bedeutet, dass der Dietrich einen weiteren Versuch unternehmen kann, aber ein <em>Kritischer Fehlschlag</em> bedeutet, dass er dieses Schloss nicht öffnen kann. Auf ES III können die Nanobots auch physische Schlösser öffnen.</p>"
   },
   "Meemd7WkrQ5Ji003": {
    "name": "Navigationsbake",
@@ -1793,11 +1793,11 @@
   },
   "QsKRoMMVZfeNL001": {
    "name": "Sprengköpfe - EMP",
-   "description": "<p>EMP: Wenn der Angriff die Robustheit des Ziels erreicht oder überschreitet, wird es Ausgeschaltet, aber die durch den Angriff verursachten Wunden werden um 1 reduziert. Siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#elektromagnetisch-(emp)]{Elektromagnetisch (EMP)} für weitere Details.</p>"
+   "description": "<p>EMP: Wenn der Angriff die Robustheit des Ziels erreicht oder überschreitet, wird es <em>Ausgeschaltet</em>, aber die durch den Angriff verursachten <em>Wunden</em> werden um 1 reduziert. Siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#elektromagnetisch-(emp)]{Elektromagnetisch (EMP)} für weitere Details.</p>"
   },
   "QsKRoMMVZfeNL002": {
    "name": "Sprengköpfe - Hochexplosiv",
-   "description": "<p>Hochexplosiv: Vergrößere den Explosionsradius um eine Größe (eine GFS vergrößert ihren Durchmesser um 4\" (8 Meter)), reduziere aber den Schaden um einen Würfeltyp (aus 2W12 wird z.B. 2W10). Wenn ein Fahrzeug durch einen hochexplosiven Sprengkopf eine oder mehrere Wunden erleidet, erleidet es einen zusätzlichen Kritischen Treffer.</p>"
+   "description": "<p>Hochexplosiv: Vergrößere den Explosionsradius um eine Größe (eine GFS vergrößert ihren Durchmesser um 4\" (8 Meter)), reduziere aber den Schaden um einen Würfeltyp (aus 2W12 wird z.B. 2W10). Wenn ein Fahrzeug durch einen hochexplosiven Sprengkopf eine oder mehrere <em>Wunden</em> erleidet, erleidet es einen zusätzlichen <em>Kritischen Treffer</em>.</p>"
   },
   "QsKRoMMVZfeNL003": {
    "name": "Sprengköpfe - Brandgeschoss",
@@ -1805,7 +1805,7 @@
   },
   "QsKRoMMVZfeNL004": {
    "name": "Sprengköpfe - Nuklear",
-   "description": "<p>Nuklear: Nur Bomben, schwere Flugkörper oder Torpedos. Katastrophal, Schwere Waffe. Taktische Sprengköpfe haben einen Radius von 800 Metern und verursachen 100 Schaden. An Land wird in der Regel alles abseits gehärteter Gebäude eingeebnet und das Gebiet ist für Jahrhunderte von tödlicher Strahlung durchdrungen. Der Einsatz von Atomwaffen wird in den meisten zivilisierten Gesellschaften als verachtenswerte und kriminelle Aktion angesehen.</p>"
+   "description": "<p>Nuklear: Nur Bomben, schwere Flugkörper oder Torpedos. Katastrophal, <em>Schwere Waffe</em>. Taktische Sprengköpfe haben einen Radius von 800 Metern und verursachen 100 Schaden. An Land wird in der Regel alles abseits gehärteter Gebäude eingeebnet und das Gebiet ist für Jahrhunderte von tödlicher Strahlung durchdrungen. Der Einsatz von Atomwaffen wird in den meisten zivilisierten Gesellschaften als verachtenswerte und kriminelle Aktion angesehen.</p>"
   },
   "QsKRoMMVZfeNL005": {
    "name": "Sprengköpfe - Phasen",
@@ -1817,15 +1817,15 @@
   },
   "QsKRoMMVZfeNL007": {
    "name": "Sprengköpfe - Rauch",
-   "description": "<p>Rauch: Erzeugt einen Bereich aus Rauch, der die Sicht in einer GFS blockiert (Dunkle Beleuchtung). Zum doppelten Preis enthält der Rauch auch spiegelnde Partikel, die gelenkte Waffen und Laser stören (-4 auf Elektronik oder Schießen), die ihn durchdringen.</p>"
+   "description": "<p>Rauch: Erzeugt einen Bereich aus Rauch, der die Sicht in einer GFS blockiert (<em>Dunkle Beleuchtung</em>). Zum doppelten Preis enthält der Rauch auch spiegelnde Partikel, die gelenkte Waffen und Laser stören (-4 auf <em>Elektronik</em> oder <em>Schießen</em>), die ihn durchdringen.</p>"
   },
   "QsKRoMMVZfeNL008": {
    "name": "Sprengköpfe - Betäuben",
-   "description": "<p>Betäuben: Betäubungssprengköpfe haben keine Wirkung auf Fahrzeuge, aber ungeschützte Wesen, die sich im Wirkungsbereich befinden, müssen eine um -2 erschwerte Konstitutionsprobe (-4 mit Steigerung) bestehen oder werden Betäubt.</p>"
+   "description": "<p>Betäuben: Betäubungssprengköpfe haben keine Wirkung auf Fahrzeuge, aber ungeschützte Wesen, die sich im Wirkungsbereich befinden, müssen eine um -2 erschwerte Konstitutionsprobe (-4 mit Steigerung) bestehen oder werden <em>Betäubt</em>.</p>"
   },
   "QsKRoMMVZfeNL009": {
    "name": "Sprengköpfe - Zeit",
-   "description": "<p>Zeit: Diese Hightech-Munition explodiert beim Aufprall und verzerrt das Zeitfeld um jedes Ziel, das sie trifft. Ziele, die von dem Projektil getroffen werden oder in die Flächenschablone geraten, sind automatisch Abgelenkt, Verwundbar und reduzieren ihre Bewegung bis zum Ende ihres nächsten Zuges um die Hälfte.</p>"
+   "description": "<p>Zeit: Diese Hightech-Munition explodiert beim Aufprall und verzerrt das Zeitfeld um jedes Ziel, das sie trifft. Ziele, die von dem Projektil getroffen werden oder in die Flächenschablone geraten, sind automatisch <em>Abgelenkt</em>, <em>Verwundbar</em> und reduzieren ihre Bewegung bis zum Ende ihres nächsten Zuges um die Hälfte.</p>"
   },
   "RkuwaBghSRoYG9MG": {
    "name": "Passagiere, Militär",
@@ -1847,11 +1847,11 @@
   },
   "uZlIwvAH7y920DOs": {
    "name": "Feuerplattform (Drohne)",
-   "description": "<ul><li><strong>Feuerplattform:</strong> Die Drohne ist mit einem kleinen Blaster und Schießen W6 ausgestattet. Der Blaster hat Reichweite 5/10/20, Schaden 2W6, FR 3 und ignoriert Rückstoß. Die Drohne verfügt über 50 Schuss, bevor sie eine Stunde lang aufgeladen werden muss.</li></ul>"
+   "description": "<ul><li><strong>Feuerplattform:</strong> Die Drohne ist mit einem kleinen Blaster und <em>Schießen</em> W6 ausgestattet. Der Blaster hat Reichweite 5/10/20, Schaden 2W6, FR 3 und ignoriert Rückstoß. Die Drohne verfügt über 50 Schuss, bevor sie eine Stunde lang aufgeladen werden muss.</li></ul>"
   },
   "v4b6YjEUQQKermRs": {
    "name": "Raumschiff-Mods & Größe",
-   "description": "<p>Der einfachste Weg, ein benutzerdefiniertes Raumschiff zu erstellen, ist, eines der am Ende dieses Kapitels oder in einem anderen Setting vorgestellten Raumschiffe zu nehmen und sich die Zahl in Klammern in der Spalte Mods des Schiffs anzusehen. Das ist die Anzahl der ungenutzten Modifikationsplätze, die du für zusätzliche Panzerung, Waffen oder andere Systeme nutzen kannst.</p><p>Wenn du ein Raumschiff vom Rumpf an neu erstellen möchtest, fang mit einem Konzept an, bestimme die Größe und benutze dann die Tabelle Raumschiffrümpfe, um die Anfangswerte zu bestimmen. Von dort aus kannst du Modifikationen hinzufügen, um das Schiff anzupassen und sein endgültiges Profil zu bestimmen.</p><p>Die SL kann diese Werte verändern, um außerirdische Technologie, andere Settings, Tropen eines bestimmten Genres oder viel höhere Entwicklungsstufen zu berücksichtigen.</p>"
+   "description": "<p>Der einfachste Weg, ein benutzerdefiniertes Raumschiff zu erstellen, ist, eines der am Ende dieses Kapitels oder in einem anderen Setting vorgestellten Raumschiffe zu nehmen und sich die Zahl in Klammern in der Spalte Mods des Schiffs anzusehen. Das ist die Anzahl der ungenutzten Modifikationsplätze, die du für zusätzliche Panzerung, Waffen oder andere Systeme nutzen kannst.</p><p>Wenn du ein Raumschiff vom Rumpf an neu erstellen möchtest, fang mit einem Konzept an, bestimme die Größe und benutze dann die Tabelle <em>Raumschiffrümpfe</em>, um die Anfangswerte zu bestimmen. Von dort aus kannst du Modifikationen hinzufügen, um das Schiff anzupassen und sein endgültiges Profil zu bestimmen.</p><p>Die SL kann diese Werte verändern, um außerirdische Technologie, andere Settings, Tropen eines bestimmten Genres oder viel höhere Entwicklungsstufen zu berücksichtigen.</p>"
   },
   "VC0UBrT3eEGl4xjh": {
    "name": "Großfrachtraum",
@@ -1863,7 +1863,7 @@
   },
   "VxuRABAnCOWcp000": {
    "name": "Adrenalindrüse (c)",
-   "description": "<p><strong>Stress 2(1):</strong></p> <p>Die Nebenniere des Charakters wurde chirurgisch vergrößert. Er erhält +2 für die Erholungsprobe gegen Angeschlagen oder Betäubt. Dies ist kumulativ zu Talenten wie Kampfreflexe.</p>",
+   "description": "<p><strong>Stress 2(1):</strong></p> <p>Die Nebenniere des Charakters wurde chirurgisch vergrößert. Er erhält +2 für die Erholungsprobe gegen <em>Angeschlagen</em> oder <em>Betäubt</em>. Dies ist kumulativ zu Talenten wie <em>Kampfreflexe</em>.</p>",
    "effects": {
     "Adrenal Surge (Strain)": {
      "name": "Adrenalindrüse (Stress)"
@@ -1897,11 +1897,11 @@
   },
   "VxuRABAnCOWcp004": {
    "name": "EMP-Abschirmung (c)",
-   "description": "<p><strong>Stress 1(1):</strong></p><p>Die Cyberware des Charakters ist durch Speziallegierungen, Gewebe, schnelle Reboots oder andere Technologien vor elektromagnetischen Angriffen geschützt. Er ignoriert 2 Punkte des -4 Abzugs auf Benutzung und Reparieren beim Zurücksetzen nach einem EMP-Angriff (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#waffeneigenschaften]{EMPs}).</p>"
+   "description": "<p><strong>Stress 1(1):</strong></p><p>Die Cyberware des Charakters ist durch Speziallegierungen, Gewebe, schnelle Reboots oder andere Technologien vor elektromagnetischen Angriffen geschützt. Er ignoriert 2 Punkte des -4 Abzugs auf Benutzung und <em>Reparieren</em> beim Zurücksetzen nach einem EMP-Angriff (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02weaponnotes000#waffeneigenschaften]{EMPs}).</p>"
   },
   "VxuRABAnCOWcp005": {
    "name": "Abgehärtete Sinne (c)",
-   "description": "<p><strong>Stress 1(1):</strong></p> <p>Blitzschutz, Lautstärkeschutz und Neural-Sensorik-Hemmer fügen +4 zu Konstitutionsproben hinzu, um sich von Betäubt zu erholen.</p>",
+   "description": "<p><strong>Stress 1(1):</strong></p> <p>Blitzschutz, Lautstärkeschutz und Neural-Sensorik-Hemmer fügen +4 zu Konstitutionsproben hinzu, um sich von <em>Betäubt</em> zu erholen.</p>",
    "effects": {
     "Hardened Senses (Strain)": {
      "name": "Abgehärtete Sinne (Stress)"
@@ -1913,7 +1913,7 @@
   },
   "VxuRABAnCOWcp006": {
    "name": "Zäh (c)",
-   "description": "<p><strong>Stress 2(1):</strong></p> <p>Der Charakter erleidet keine Wunde, wenn er zweimal Angeschlagen wird.</p>",
+   "description": "<p><strong>Stress 2(1):</strong></p> <p>Der Charakter erleidet keine <em>Wunde</em>, wenn er zweimal <em>Angeschlagen</em> wird.</p>",
    "effects": {
     "Hardy (Strain)": {
      "name": "Zäh (Stress)"
@@ -1922,11 +1922,11 @@
   },
   "VxuRABAnCOWcp007": {
    "name": "Schmerzhemmer (c)",
-   "description": "<p><strong>Stress 2(3):</strong></p> <p>Der Cyborg ignoriert jedes Mal, wenn dieses Implantat eingebaut wird, 1 Punkt Abzug durch Erschöpfung oder Wunden.</p>"
+   "description": "<p><strong>Stress 2(3):</strong></p> <p>Der Cyborg ignoriert jedes Mal, wenn dieses Implantat eingebaut wird, 1 Punkt Abzug durch <em>Erschöpfung</em> oder <em>Wunden</em>.</p>"
   },
   "VxuRABAnCOWcp008": {
    "name": "Redundante Organe (c)",
-   "description": "<p><strong>Stress 1(1):</strong></p> <p>Der Cyborg verfügt über mehrere Systeme, die Schäden an einem Organ oder Blutverlust übernehmen oder regulieren können. Angesagte Ziele auf die Organe oder den Kopf richten keinen zusätzlichen Schaden an.</p>",
+   "description": "<p><strong>Stress 1(1):</strong></p> <p>Der Cyborg verfügt über mehrere Systeme, die Schäden an einem Organ oder Blutverlust übernehmen oder regulieren können. <em>Angesagte Ziele</em> auf die Organe oder den Kopf richten keinen zusätzlichen Schaden an.</p>",
    "effects": {
     "Redundant Organs (Strain)": {
      "name": "Redundante Organe (Stress)"
@@ -1935,7 +1935,7 @@
   },
   "VxuRABAnCOWcp009": {
    "name": "Bedrohungseinschätzer (c)",
-   "description": "<p><strong>Stress 2(1):</strong></p> <p>Mikrosensoren und verbesserte neuronale Sequenzer verleihen dem Charakter das Talent Sechster Sinn.</p>",
+   "description": "<p><strong>Stress 2(1):</strong></p> <p>Mikrosensoren und verbesserte neuronale Sequenzer verleihen dem Charakter das Talent <em>Sechster Sinn</em>.</p>",
    "effects": {
     "Threat Analyzer (Strain)": {
      "name": "Bedrohungseinschätzer (Stress)"
@@ -1960,7 +1960,7 @@
   },
   "wjUOiGRyuq8vp000": {
    "name": "Luftfahrzeug (Düsen)",
-   "description": "<p>Das Flugzeug verwendet Düsen oder ein anderes Schubsystem, das kein Schweben ermöglicht. Die minimale Geschwindigkeit beträgt 193 km/h oder es gerät Außer Kontrolle. Höchstgeschwindigkeit „13“</p>",
+   "description": "<p>Das Flugzeug verwendet Düsen oder ein anderes Schubsystem, das kein Schweben ermöglicht. Die minimale Geschwindigkeit beträgt 193 km/h oder es gerät <em>Außer Kontrolle</em>. Höchstgeschwindigkeit „13“</p>",
    "effects": {
     "Aircraft, Jet": {
      "name": "Luftfahrzeug (Düsen)"
@@ -1969,7 +1969,7 @@
   },
   "wjUOiGRyuq8vp001": {
    "name": "Luftfahrzeug (Propeller)",
-   "description": "<p>Das Flugzeug nutzt Propeller oder ein anderes Antriebssystem, das kein Schweben ermöglicht. Die minimale Geschwindigkeit beträgt 96 km/h oder es gerät Außer Kontrolle. Höchstgeschwindigkeit „11“</p>",
+   "description": "<p>Das Flugzeug nutzt Propeller oder ein anderes Antriebssystem, das kein Schweben ermöglicht. Die minimale Geschwindigkeit beträgt 96 km/h oder es gerät <em>Außer Kontrolle</em>. Höchstgeschwindigkeit „11“</p>",
    "effects": {
     "Aircraft, Turboprop": {
      "name": "Luftfahrzeug (Propeller)"
@@ -1996,7 +1996,7 @@
   },
   "wjUOiGRyuq8vp004": {
    "name": "Kettenfahrzeug",
-   "description": "<p>Das Fahrzeug hat Ketten anstelle von Rädern. Es ignoriert alle Effekte durch Schwieriges Gelände.</p>",
+   "description": "<p>Das Fahrzeug hat Ketten anstelle von Rädern. Es ignoriert alle Effekte durch <em>Schwieriges Gelände</em>.</p>",
    "effects": {
     "Tracked": {
      "name": "Kettenfahrzeug"
@@ -2040,7 +2040,7 @@
   },
   "zk2PR9kpoREN9000": {
    "name": "Springer (c)",
-   "description": "<p><strong>Stress 2(1):</strong></p> <p>Der Held kann 8\" (16 Meter) horizontal oder 4\" (8 Meter) vertikal springen. Dies fügt +2 Schaden hinzu, wenn ein Rücksichtsloser Angriff in Verbindung mit einem Sprung ausgeführt wird.</p>",
+   "description": "<p><strong>Stress 2(1):</strong></p> <p>Der Held kann 8\" (16 Meter) horizontal oder 4\" (8 Meter) vertikal springen. Dies fügt +2 Schaden hinzu, wenn ein <em>Rücksichtsloser Angriff</em> in Verbindung mit einem Sprung ausgeführt wird.</p>",
    "effects": {
     "Leaper (Strain)": {
      "name": "Springer (Stress)"

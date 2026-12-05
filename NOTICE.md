@@ -58,7 +58,9 @@ angenommen (Fan-Lizenz, Punkt 7). Die Lizenz ist widerruflich (Punkt 8).
 > einen bestimmten Zweck.
 
 **Pflicht-Logo:** Das offizielle „Savage Worlds Fanprodukt"-Logo wurde in
-unveränderter Dimension gut sichtbar in der README eingebunden.
+unveränderter Dimension gut sichtbar in der README eingebunden. Im Spiel
+stehen Logo und Pflichthinweis im Impressum des Regelkompendiums (Journal
+„Impressum", Seite „Impressum").
 
 PNG: https://ulisses-spiele.de/wp-content/uploads/2023/06/Savage-Worlds-Fanprodukt-Logo.png
 
@@ -79,6 +81,10 @@ Separat zu installieren, **nicht** mitgeliefert:
 - **swade-scifi-companion** – das (englische) kostenpflichtige Originalmodul
   von Pinnacle, dessen Compendium-Einträge zur Laufzeit übersetzt werden. Vom
   Nutzer selbst zu besitzen; ohne dieses Modul ist die Übersetzung wirkungslos.
+  Das Begrüßungsfenster bindet zur Laufzeit den Fensterhintergrund und – als
+  Schattenumriss beim Schließen – sechs Bilder (drei Fahrzeug-Token, drei
+  Figuren) aus der dortigen Installation ein; keine dieser Dateien wird
+  mitgeliefert.
 - **Arga's SWADE Translation (German)** (`argas-swade-translation-german`) –
   die deutsche Übersetzung des SWADE-Grundregelwerks; eigenes Repository mit
   eigenem Rechtehinweis. Setzt seinerseits **swade-core-rules** (kostenpflichtig,

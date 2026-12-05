@@ -57,7 +57,7 @@
     },
     "HXMOMBZMoKnl6001": {
       "name": "Eindämmungsanzug",
-      "description": "<p><em><strong>Anmerkungen:</strong></em> Eindämmungsanzüge ermöglichen es Energiewesen, Waffen und Ausrüstung normal zu benutzen. Der Anzug ist nicht luftdicht und kleinere Verletzungen verursachen keine kurzfristigen Probleme, aber jedes Mal, wenn der Träger Wunden erleidet, wirf 1W6 und addiere die Anzahl der Wunden, die durch diesen Angriff verursacht wurden. Wenn das Ergebnis 7 oder höher ist, funktioniert der Anzug nicht mehr.</p>"
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Eindämmungsanzüge ermöglichen es Energiewesen, Waffen und Ausrüstung normal zu benutzen. Der Anzug ist nicht luftdicht und kleinere Verletzungen verursachen keine kurzfristigen Probleme, aber jedes Mal, wenn der Träger <em>Wunden</em> erleidet, wirf 1W6 und addiere die Anzahl der Wunden, die durch diesen Angriff verursacht wurden. Wenn das Ergebnis 7 oder höher ist, funktioniert der Anzug nicht mehr.</p>"
     },
     "jWMRH2R2e0eb3001": {
       "name": "Tiefseetaucheranzug (Klasse II)",
@@ -97,7 +97,7 @@
     },
     "HXMOMBZMoKnl6006": {
       "name": "Kraftfeld, Persönlich",
-      "description": "<p><em><strong>Anmerkungen:</strong></em> Wird normalerweise von einem Gürtel oder einer Uhr projiziert und ist so gebaut, dass es ein Wesen der Größe 2 oder weniger umgibt. Kraftfelder sind kumulativ zu getragener Rüstung und können als begrenzte freie Aktion aktiviert oder deaktiviert werden. Erleidet der Benutzer drei oder mehr Wunden durch einen Treffer, ist die Batterie verbraucht und muss aufgeladen werden.</p>"
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Wird normalerweise von einem Gürtel oder einer Uhr projiziert und ist so gebaut, dass es ein Wesen der Größe 2 oder weniger umgibt. Kraftfelder sind kumulativ zu getragener Rüstung und können als begrenzte freie Aktion aktiviert oder deaktiviert werden. Erleidet der Benutzer drei oder mehr <em>Wunden</em> durch einen Treffer, ist die Batterie verbraucht und muss aufgeladen werden.</p>"
     },
     "HXMOMBZMoKnl6002": {
       "name": "Infanterie-Kampfanzugshelm",
@@ -109,7 +109,7 @@
     },
     "jWMRH2R2e0eb3007": {
       "name": "Marathonrüstung (Klasse I)",
-      "description": "<p>Mods:</span> 3× Erhöhte Bewegungsweite, Panzerung, Zerbrechlich.</p></p>",
+      "description": "<p><span>Mods:</span> 3× Erhöhte Bewegungsweite, Panzerung, Zerbrechlich.</p>",
       "effects": {
         "Longstrider Suit (Worn)": {
           "name": "Marathonrüstung (getragen)"
@@ -145,7 +145,7 @@
     },
     "NbbLARxw43AaF5uF": {
       "name": "Schilddrohne",
-      "description": "<p><strong>Anmerkungen:</strong> Wird als begrenzte freie Aktion aktiviert, woraufhin sie schwebt und den Träger schützt, als ob er einen eigenen Schild tragen würde. Es können mehrere Drohnen eingesetzt werden, doch die Effekte sind nicht kumulativ. Mehr als eine Schilddrohne zu nutzen, schützt aber vor allen Angriffen auf einer einzigen Aktionskarte und nicht nur vor der Hälfte.</p>"
+      "description": "<p><strong><em>Anmerkungen</em>:</strong> Wird als begrenzte freie Aktion aktiviert, woraufhin sie schwebt und den Träger schützt, als ob er einen eigenen Schild tragen würde. Es können mehrere Drohnen eingesetzt werden, doch die Effekte sind nicht kumulativ. Mehr als eine Schilddrohne zu nutzen, schützt aber vor allen Angriffen auf einer einzigen Aktionskarte und nicht nur vor der Hälfte.</p>"
     },
     "HXMOMBZMoKnl6004": {
       "name": "Smart Sleeve",
@@ -157,11 +157,11 @@
     },
     "HXMOMBZMoKnl6008": {
       "name": "Raumanzug, Gepanzerter",
-      "description": "<p><em><strong>Anmerkungen:</strong></em> Versiegelung, Ganzkörper. Schützt vor dem Vakuum des Weltraums und liefert 24 Stunden Luft. Wenn der Träger eine Wunde erleidet, ohne dass diese Weggesteckt wird, verliert der Anzug ohne einen Klebeflicken seine Versiegelung (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02commongear0000]{Alltägliche Ausrüstung}).</p>"
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Versiegelung, Ganzkörper. Schützt vor dem Vakuum des Weltraums und liefert 24 Stunden Luft. Wenn der Träger eine <em>Wunde</em> erleidet, ohne dass diese Weggesteckt wird, verliert der Anzug ohne einen Klebeflicken seine Versiegelung (siehe @UUID[Compendium.swade-scifi-companion.book.JournalEntry.scificom02gear00.JournalEntryPage.02commongear0000]{Alltägliche Ausrüstung}).</p>"
     },
     "HXMOMBZMoKnl6009": {
       "name": "Raumanzug, Kampf-",
-      "description": "<p><em><strong>Anmerkungen:</strong></em> Versiegelung, Ganzkörper. Schützt vor dem Vakuum des Weltraums und liefert 48 Stunden Luft. Es schließt Risse von Wunden selbst, ohne seine Versiegelung zu verlieren.</p>"
+      "description": "<p><em><strong>Anmerkungen:</strong></em> Versiegelung, Ganzkörper. Schützt vor dem Vakuum des Weltraums und liefert 48 Stunden Luft. Es schließt Risse von <em>Wunden</em> selbst, ohne seine Versiegelung zu verlieren.</p>"
     },
     "HXMOMBZMoKnl6005": {
       "name": "Synthetikgewebe-Anzug",
