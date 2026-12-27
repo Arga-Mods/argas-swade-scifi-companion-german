@@ -2889,7 +2889,7 @@
             },
             "2et9h9rnoQ9JF005": {
               "name": "Datenbuchse (c)",
-              "description": "<p><strong>Stress -(1):</strong></p> <p>Ein Kabel oder anderer Anschluss ermöglicht es Hackern, sich direkt mit den üblichen elektronischen Geräten zu verbinden. Das Verbinden ist eine begrenzte freie Aktion und gewährt eine Wiederholung einer misslungenen Elektronik- oder Hackenprobe.</p>",
+              "description": "<p><strong>Stress 1(1):</strong></p> <p>Ein Kabel oder anderer Anschluss ermöglicht es Hackern, sich direkt mit den üblichen elektronischen Geräten zu verbinden. Das Verbinden ist eine begrenzte freie Aktion und gewährt eine Wiederholung einer misslungenen Elektronik- oder Hackenprobe.</p>",
               "effects": {
                 "SciFiStrainValue": {
                   "name": "Ersatzgliedmaße (Stress)"
@@ -3666,7 +3666,7 @@
             },
             "2et9h9rnoQ9JF005": {
               "name": "Datenbuchse (c)",
-              "description": "<p><strong>Stress -(1):</strong></p> <p>Ein Kabel oder anderer Anschluss ermöglicht es Hackern, sich direkt mit den üblichen elektronischen Geräten zu verbinden. Das Verbinden ist eine begrenzte freie Aktion und gewährt eine Wiederholung einer misslungenen Elektronik- oder Hackenprobe.</p>",
+              "description": "<p><strong>Stress 1(1):</strong></p> <p>Ein Kabel oder anderer Anschluss ermöglicht es Hackern, sich direkt mit den üblichen elektronischen Geräten zu verbinden. Das Verbinden ist eine begrenzte freie Aktion und gewährt eine Wiederholung einer misslungenen Elektronik- oder Hackenprobe.</p>",
               "effects": {
                 "SciFiStrainValue": {
                   "name": "Ersatzgliedmaße (Stress)"

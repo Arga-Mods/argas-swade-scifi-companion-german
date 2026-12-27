@@ -63,7 +63,7 @@
           "description": "<article class=\"swadesfc\"><p><strong>Systemüberlastung:</strong> Die körperliche oder geistige Widerstandsfähigkeit des Patienten nimmt ab. Er verringert seine <em>Willenskraft</em> oder <em>Konstitution</em> nach seiner Wahl um einen Würfeltyp. </p></article>"
         },
         "4rUO4aDuAdDUz001": {
-          "description": "<article class=\"swadesfc\"><p><strong>Neurale Interferenz:</strong> Das Implantat stört die Nerven, Synapsen oder Gedanken des Charakters. Er erhält das Handicap <em>Zögerlich</em>. </p></article>"
+          "description": "<article class=\"swadesfc\"><p><strong>Neurale Interferenz:</strong> Das Implantat stört die Nerven, Synapsen oder Gedanken des Charakters. Er erhält das Handicap <em>@UUID[Compendium.swade-core-rules.swade-hindrances.Item.9499wdSSb248z9gq]{Zögerlich}</em>. </p></article>"
         },
         "4rUO4aDuAdDUz002": {
           "description": "<article class=\"swadesfc\"><p><strong>Neuraler Block:</strong> Der „Kampf-oder-Flucht“-Instinkt des Charakters ist beeinträchtigt. Er zieht -2 von Willenskraftproben ab, um sich von <em>Angeschlagen</em> zu erholen. </p></article>"
@@ -81,10 +81,10 @@
           "description": "<article class=\"swadesfc\"><p><strong>Migräne:</strong> Das Implantat verursacht starke Kopfschmerzen. Jeder <em>Kritische Fehlschlag</em> verursacht eine Stufe <em>Erschöpfung</em> (die nicht zu <em>Ausgeschaltet</em> führen kann) für einen Tag. </p></article>"
         },
         "4rUO4aDuAdDUz007": {
-          "description": "<article class=\"swadesfc\"><p><strong>Paranoia:</strong> Das Implantat lässt das Opfer nervös und paranoid werden. Es erhält das Handicap <em>Misstrauisch</em> (schwer). </p></article>"
+          "description": "<article class=\"swadesfc\"><p><strong>Paranoia:</strong> Das Implantat lässt das Opfer nervös und paranoid werden. Es erhält das Handicap <em>@UUID[Compendium.swade-core-rules.swade-hindrances.Item.IxJZwBvTgn81YW9q]{Misstrauisch}</em> (schwer). </p></article>"
         },
         "4rUO4aDuAdDUz008": {
-          "description": "<article class=\"swadesfc\"><p><strong>Erhöhtes Feedback:</strong> Die Signale sind zu intensiv für das Nervensystem dieses Helden. Er wird reizbar, emotional oder übermäßig empfindlich und erhält das Handicap <em>Dünnhäutig</em> (schwer). </p></article>"
+          "description": "<article class=\"swadesfc\"><p><strong>Erhöhtes Feedback:</strong> Die Signale sind zu intensiv für das Nervensystem dieses Helden. Er wird reizbar, emotional oder übermäßig empfindlich und erhält das Handicap <em>@UUID[Compendium.swade-core-rules.swade-hindrances.Item.o4oifIiqk0rBJBFj]{Dünnhäutig}</em> (schwer). </p></article>"
         },
         "4rUO4aDuAdDUz009": {
           "description": "<article class=\"swadesfc\"><p><strong>Gedächtnisverlust:</strong> Das Kurz- oder Langzeitgedächtnis (wähle eins) des Charakters wird lückenhaft und unzuverlässig. Abgesehen von den Auswirkungen auf das Rollenspiel (er vergisst Versammlungszeiten, wie man neue Ausrüstung benutzt, etc.), erleiden Proben auf <em>Verstand</em> und <em>Allgemeinwissen</em> einen Abzug von -2. </p></article>"

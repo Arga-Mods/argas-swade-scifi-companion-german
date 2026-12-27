@@ -336,6 +336,8 @@ const argaActionNameByEn = {
     "Target on Different Planet+": "Ziel auf anderem Planeten+",
     "Oppose Telekinesis": "Widerstehen (Telekinese)",
     "Power": "Mächtig",
+    "Power (Raise)": "Mächtig (Steigerung)",
+    "Bash (Raise)": "Hieb (Steigerung)",
     "Oppose Squeeze": "Widerstehen (Telekinetischer Druck)",
     "New Action": "Neue Aktion",
     "3RB": "3F",
@@ -2151,6 +2153,21 @@ Hooks.once('babele.init', (babele) => {
         "Clothing": "Ausrüstung, Kleidung",                   // = "Gear, Clothing"
         "Firearms Accessories": "Ausrüstung, Feuerwaffenzubehör", // = "Gear, Firearms Accessories"
         "Weapons, Grenade Launchers": "Granatwerfer",         // = "Grenades Launchers"
+        // Kurzformen der Setting-Talentkategorien, gebildet wie die
+        // Kern-Kategorien darüber (Langform ohne „-talente“).
+        "Chaplain": "Kaplan",
+        "Chronomancer": "Chronomant",
+        "Cyberware": "Cyberware",
+        "Gravlock": "Gravitationshexer",
+        "Hard-Light Controller": "Hartlichtformer",
+        "Legendary": "Legendär",
+        "Mystic": "Mystiker",
+        "Psyker": "Psioniker",
+        "Shepherd": "Hirte",
+        "Shifter": "Wandler",
+        "Star Knight": "Sternenritter",
+        "Technomancer": "Technomancer",
+        "Warper": "Former",
         // Spezial- und Abstammungsfähigkeiten (abilities, bestiary).
         "Special Abilities": "Spezialfähigkeiten",
         "Special Ability": "Spezialfähigkeit",
@@ -2267,6 +2284,8 @@ Hooks.once('babele.init', (babele) => {
       if (typeof uebersetzung === 'string' && uebersetzung) return uebersetzung;
       if (typeof range !== 'string' || !range) return undefined;
       const ersetzt = range
+        // Würfelbezug „@Sma“ (im powers-Pack bei Telekinese) wie „Sm“ anzeigen
+        .replace(/@[Ss]ma\b/g, "Verstand")
         .replace(/\bSmarts\b/g, "Verstand")
         .replace(/\bSm\b/g, "Verstand")
         .replace(/\bSight\b/g, "Sicht")

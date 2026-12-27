@@ -61,7 +61,7 @@
   },
   "2et9h9rnoQ9JF005": {
    "name": "Datenbuchse (c)",
-   "description": "<p><strong>Stress -(1):</strong></p> <p>Ein Kabel oder anderer Anschluss ermöglicht es Hackern, sich direkt mit den üblichen elektronischen Geräten zu verbinden. Das Verbinden ist eine begrenzte freie Aktion und gewährt eine Wiederholung einer misslungenen Elektronik- oder Hackenprobe.</p>",
+   "description": "<p><strong>Stress 1(1):</strong></p> <p>Ein Kabel oder anderer Anschluss ermöglicht es Hackern, sich direkt mit den üblichen elektronischen Geräten zu verbinden. Das Verbinden ist eine begrenzte freie Aktion und gewährt eine Wiederholung einer misslungenen Elektronik- oder Hackenprobe.</p>",
    "effects": {
     "Data Jack (Strain)": {
      "name": "Datenbuchse (Stress)"
@@ -1005,7 +1005,7 @@
   },
   "ddJIDPXk7pDB5017": {
    "name": "Verstärkte Sicht (r)",
-   "description": "<p>Eine 50-fache Vergrößerung und eine lichtverstärkende Optik heben Beleuchtungsabzüge von bis zu 4 Punkten auf und erhöhen die optischen Wahrnehmungsproben um +2, wenn sie als Aktion gewürfelt werden.</p>",
+   "description": "<p><strong>Mods: -(1)</strong></p> <p>Eine 50-fache Vergrößerung und eine lichtverstärkende Optik heben Beleuchtungsabzüge von bis zu 4 Punkten auf und erhöhen die optischen Wahrnehmungsproben um +2, wenn sie als Aktion gewürfelt werden.</p>",
    "effects": {
     "Enhanced Vision": {
      "name": "Verstärkte Sicht"
@@ -1050,7 +1050,7 @@
   },
   "ddJIDPXk7pDB5027": {
    "name": "Panzerung (r)",
-   "description": "<p>Erhöht die Panzerung des Roboters jedes Mal um +2, bis zu dem Maximum von +10.</p>"
+   "description": "<p><strong>Mods: 1(5)</strong></p> <p>Erhöht die Panzerung des Roboters jedes Mal um +2, bis zu dem Maximum von +10.</p>"
   },
   "ddJIDPXk7pDB5028": {
    "name": "EMP-Abschirmung (r)",
@@ -1255,7 +1255,12 @@
   },
   "ESIFR5wngTxUP006": {
    "name": "Reichweite (c)",
-   "description": "<p><strong>Stress 2(1):</strong></p> <p>Die Gliedmaßen des Cyborgs sind verlängerbar und haben jedes Mal, wenn dieses Implantat eingebaut wird, eine zusätzliche Reichweite von 1\" (2 Meter).</p>"
+   "description": "<p><strong>Stress 1(3):</strong></p> <p>Die Gliedmaßen des Cyborgs sind verlängerbar und haben jedes Mal, wenn dieses Implantat eingebaut wird, eine zusätzliche Reichweite von 1\" (2 Meter).</p>",
+   "effects": {
+    "Reach (Strain)": {
+     "name": "Reichweite (Stress)"
+    }
+   }
   },
   "ESIFR5wngTxUP007": {
    "name": "Zielsystem (c)",
@@ -1888,7 +1893,7 @@
   },
   "VxuRABAnCOWcp003": {
    "name": "Kampfsicht (c)",
-   "description": "<p><strong>Stress 2(1):</strong></p> <p>Erweiterte periphere Sicht und Bedrohungsanalyse entfernen 1 Punkt Überzahlbonus, oder bis zu 2 Punkte, wenn es zweimal installiert wird.</p>",
+   "description": "<p><strong>Stress 1(2):</strong></p> <p>Erweiterte periphere Sicht und Bedrohungsanalyse entfernen 1 Punkt Überzahlbonus, oder bis zu 2 Punkte, wenn es zweimal installiert wird.</p>",
    "effects": {
     "Combat Vision (Strain)": {
      "name": "Kampfsicht (Stress)"

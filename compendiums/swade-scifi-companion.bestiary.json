@@ -5691,7 +5691,7 @@
         },
         "Data Jack (c)": {
           "name": "Datenbuchse (c)",
-          "description": "<p><strong>Stress -(1):</strong></p> <p>Ein Kabel oder anderer Anschluss ermöglicht es Hackern, sich direkt mit den üblichen elektronischen Geräten zu verbinden. Das Verbinden ist eine begrenzte freie Aktion und gewährt eine Wiederholung einer misslungenen Elektronik- oder Hackenprobe.</p>",
+          "description": "<p><strong>Stress 1(1):</strong></p> <p>Ein Kabel oder anderer Anschluss ermöglicht es Hackern, sich direkt mit den üblichen elektronischen Geräten zu verbinden. Das Verbinden ist eine begrenzte freie Aktion und gewährt eine Wiederholung einer misslungenen Elektronik- oder Hackenprobe.</p>",
           "effects": {
             "Data Jack (Strain)": {
               "name": "Datenbuchse (Stress)"
